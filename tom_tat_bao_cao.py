@@ -844,13 +844,22 @@ def run(args):
         log(f"-> Cần tóm tắt lần này: {len(jobs)}")
         workers = 2 if provider == "gemini" else WORKERS
         done = 0
+        han = time.time() + args.toi_da_phut * 60 if args.toi_da_phut else 0
+
+        def lam(k):
+            if han and time.time() > han:          # hết giờ: bỏ qua, để lần chạy sau làm tiếp
+                return None
+            return summarize_one(k, reports[k], provider)
+
         with ThreadPoolExecutor(max_workers=workers) as ex:
-            futs = {ex.submit(summarize_one, k, reports[k], provider): k for k in jobs}
+            futs = {ex.submit(lam, k): k for k in jobs}
             for f in as_completed(futs):
                 k = futs[f]
                 r = reports[k]
                 try:
                     s = f.result()
+                    if s is None:
+                        continue
                 except Exception as e:
                     s = {"url": k, "doc": doc_url(r), "error": f"lỗi: {e}"[:200],
                          "done": datetime.now().strftime("%Y-%m-%d %H:%M"), "v": SUMMARY_VERSION}
@@ -865,6 +874,8 @@ def run(args):
                 log(f"  [{done}/{len(jobs)}] {r.get('source')} {r.get('ticker') or ''} {r.get('date')} – {mark}")
                 if done % 10 == 0:
                     save_db(db)
+        if han and time.time() > han:
+            log(f"-> Hết {args.toi_da_phut} phút: dừng ở {done}/{len(jobs)}, lần sau làm tiếp.")
         db["updated"] = datetime.now().strftime("%H:%M %d/%m/%Y")
         save_db(db)
     build_html(reports, db)
@@ -1154,6 +1165,8 @@ def main():
     ap.add_argument("--kho", default=os.getenv("GITHUB_REPOSITORY") or DEFAULT_REPO,
                     help="kho GitHub lấy reports.json khi máy không có")
     ap.add_argument("--file", default="", help="tóm tắt thử 1 file PDF trên máy rồi in ra")
+    ap.add_argument("--toi-da-phut", type=int, default=0,
+                    help="dừng nhận báo cáo mới sau N phút (lưu kết quả, lần sau làm tiếp)")
     ap.add_argument("--every", type=int, default=0, help="chạy lặp lại mỗi N phút")
     ap.add_argument("--no-open", action="store_true", help="không tự mở trình duyệt")
     args = ap.parse_args()

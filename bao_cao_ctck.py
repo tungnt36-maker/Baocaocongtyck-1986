@@ -2306,6 +2306,7 @@ def _online_status(msg):
 def _publish_from_github_actions():
     """Chạy trên máy chủ GitHub (GitHub Actions): ghi index.html + kho vào chính kho này rồi đẩy lên.
     Mỗi lần đẩy THAY THẾ toàn bộ lịch sử bằng đúng 1 bản mới nhất -> kho không phình theo thời gian."""
+    import os
     import subprocess
     import shutil
 
@@ -2327,6 +2328,10 @@ def _publish_from_github_actions():
             for src in (dbg / f"{name}.png", dbg / f"{name}.html", f):
                 if src.exists() and src.stat().st_size < 3_000_000:
                     shutil.copyfile(src, cd / src.name)
+    if os.environ.get("BCCK_KHONG_DAY") == "1":
+        # workflow tự commit + đẩy (kèm phần tóm tắt) ở bước sau -> ở đây chỉ ghi file
+        print("=> Đã ghi index.html + reports.json (workflow sẽ tự đưa lên).")
+        return True
     git("add", "-A", "chan_doan")
     git("add", "index.html", "reports.json")
     tree = git("write-tree").stdout.strip()

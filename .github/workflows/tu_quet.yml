@@ -25,12 +25,14 @@ concurrency:
 jobs:
   quet:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     env:
       TZ: Asia/Ho_Chi_Minh   # ngày giờ theo giờ Việt Nam
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # luôn lấy bản mới nhất (không ghi đè phần tóm tắt)
 
       - uses: actions/setup-python@v5
         with:
@@ -44,24 +46,43 @@ jobs:
             echo "Loi cai dat, thu lai lan $((i+1))..."; sleep 30
           done
 
-      - name: Cau hinh git
-        run: |
-          git config user.name  "tu-quet-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      - name: Quet va dua len mang (loi thi doi 2 phut quet lai)
+      - name: Quet bao cao (loi thi doi 2 phut quet lai)
+        id: quet
         timeout-minutes: 100
+        env:
+          BCCK_KHONG_DAY: "1"     # chỉ ghi file, bước cuối mới đẩy lên 1 lần cùng phần tóm tắt
         run: |
           python bao_cao_ctck.py --no-open || { echo "Lan 1 loi - doi 2 phut quet lai"; sleep 120; python bao_cao_ctck.py --no-open; }
 
-      - name: Giu lich luon song + ghi trang thai (chay ca khi quet loi)
+      - name: Tom tat luon bao cao moi
+        if: always()
+        timeout-minutes: 60
+        continue-on-error: true
+        run: python tom_tat_bao_cao.py --no-open --so-luong 80 --toi-da-phut 45
+
+      - name: Dua len mang 1 lan (thu lai neu bi chen)
         if: always()
         run: |
-          echo "{\"lan_chay\": \"$(date '+%H:%M %d/%m/%Y')\", \"ket_qua\": \"${{ job.status }}\"}" > trang_thai.json
-          git add trang_thai.json
-          T=$(git write-tree)
-          C=$(git commit-tree "$T" -m "Trang thai $(date '+%H:%M %d/%m/%Y'): ${{ job.status }}")
-          for i in 1 2 3; do git push --force origin "$C:refs/heads/${GITHUB_REF_NAME}" && break; sleep 10; done
+          git config user.name  "tu-quet-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "{\"lan_chay\": \"$(date '+%H:%M %d/%m/%Y')\", \"ket_qua\": \"${{ steps.quet.outcome }}\"}" > trang_thai.json
+          FILES="index.html reports.json tom_tat.json tom_tat.html trang_thai.json"
+          mkdir -p /tmp/out && cp -f $FILES /tmp/out/ 2>/dev/null || true
+          rm -rf /tmp/out/chan_doan; [ -d chan_doan ] && cp -r chan_doan /tmp/out/
+          BR="${{ github.event.repository.default_branch }}"
+          for i in 1 2 3 4; do
+            git add -A chan_doan 2>/dev/null || true
+            git add $FILES
+            git diff --cached --quiet && { echo "Khong co gi moi"; exit 0; }
+            git commit -q -m "Quet + tom tat $(date '+%H:%M %d/%m/%Y')"
+            git push origin "HEAD:$BR" && exit 0
+            echo "Bi chen - lay ban moi nhat roi thu lai"; sleep 15
+            git fetch -q --depth=1 origin "$BR" && git reset -q --hard "origin/$BR"
+            cp -f /tmp/out/* . 2>/dev/null || true
+            rm -rf chan_doan; [ -d /tmp/out/chan_doan ] && cp -r /tmp/out/chan_doan .
+            python tom_tat_bao_cao.py --chi-html --no-open || true
+          done
+          exit 1
 
       - name: Luu nhat ky (xem khi loi)
         if: always()
@@ -70,6 +91,7 @@ jobs:
           name: nhat-ky
           path: |
             nhat_ky.txt
+            nhat_ky_tom_tat.txt
             debug/*_lay_duoc.txt
           retention-days: 7
           if-no-files-found: ignore
