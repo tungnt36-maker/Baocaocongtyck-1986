@@ -54,11 +54,11 @@ jobs:
         run: |
           python bao_cao_ctck.py --no-open || { echo "Lan 1 loi - doi 2 phut quet lai"; sleep 120; python bao_cao_ctck.py --no-open; }
 
-      - name: Tom tat luon bao cao moi
+      - name: Tom tat luon bao cao moi (7 ngay gan day; phan ton do "Tu tom tat" lam)
         if: always()
         timeout-minutes: 60
         continue-on-error: true
-        run: python tom_tat_bao_cao.py --no-open --so-luong 80 --toi-da-phut 45
+        run: python tom_tat_bao_cao.py --no-open --so-luong 80 --ngay 7 --toi-da-phut 45
 
       - name: Dua len mang 1 lan (thu lai neu bi chen)
         if: always()
@@ -78,9 +78,9 @@ jobs:
             git push origin "HEAD:$BR" && exit 0
             echo "Bi chen - lay ban moi nhat roi thu lai"; sleep 15
             git fetch -q --depth=1 origin "$BR" && git reset -q --hard "origin/$BR"
-            cp -f /tmp/out/* . 2>/dev/null || true
+            cp -f /tmp/out/index.html /tmp/out/reports.json /tmp/out/trang_thai.json . 2>/dev/null || true
             rm -rf chan_doan; [ -d /tmp/out/chan_doan ] && cp -r /tmp/out/chan_doan .
-            python tom_tat_bao_cao.py --chi-html --no-open || true
+            python tom_tat_bao_cao.py --gop-tu /tmp/out/tom_tat.json --no-open || true
           done
           exit 1
 

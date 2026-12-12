@@ -146,6 +146,30 @@ def save_db(db: dict):
     tmp.replace(DB_FILE)
 
 
+def merge_db(file: str):
+    """Gộp tom_tat.json của 1 lần chạy khác vào bản hiện tại: mỗi báo cáo giữ bản tốt hơn
+    (có tóm tắt > lỗi; cùng loại thì bản mới hơn). Dùng khi 2 lần chạy đẩy lên gần nhau."""
+    db = load_db()
+    try:
+        other = json.loads(Path(file).read_text(encoding="utf-8"))
+    except Exception as e:
+        log("Không gộp được", file, e)
+        return
+    S = db.setdefault("summaries", {})
+    n = 0
+    for k, v in (other.get("summaries") or {}).items():
+        cur = S.get(k)
+        if cur is None:
+            S[k] = v; n += 1
+            continue
+        rank = lambda x: (0 if x.get("error") else 1, 1 if x.get("ai") else 0, x.get("done") or "")
+        if rank(v) > rank(cur):
+            S[k] = v; n += 1
+    db["updated"] = datetime.now().strftime("%H:%M %d/%m/%Y")
+    save_db(db)
+    log(f"Đã gộp {n} bản tóm tắt từ {file}")
+
+
 JUNK_LINK = re.compile(
     r"ruiro|rui-ro|rủi ro|disclaimer|dieu-?khoan|điều khoản|congbo|cong-bo|chinh.?sach|chính sách|"
     r"du.?lieu.?ca.?nhan|dữ liệu cá nhân|bao-?mat|privacy|bieu-?phi|huong-?dan|terms", re.I)
@@ -1167,10 +1191,16 @@ def main():
     ap.add_argument("--file", default="", help="tóm tắt thử 1 file PDF trên máy rồi in ra")
     ap.add_argument("--toi-da-phut", type=int, default=0,
                     help="dừng nhận báo cáo mới sau N phút (lưu kết quả, lần sau làm tiếp)")
+    ap.add_argument("--gop-tu", default="", help="gộp tom_tat.json của lần chạy khác vào rồi dựng lại trang")
     ap.add_argument("--every", type=int, default=0, help="chạy lặp lại mỗi N phút")
     ap.add_argument("--no-open", action="store_true", help="không tự mở trình duyệt")
     args = ap.parse_args()
 
+    if args.gop_tu:
+        merge_db(args.gop_tu)
+        args.chi_html = True
+        run(args)
+        return
     if args.file:
         data = Path(args.file).read_bytes()
         text, n = pdf_text(data) if data[:4] == b"%PDF" else (Path(args.file).read_text(encoding="utf-8"), 0)
