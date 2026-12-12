@@ -10,7 +10,7 @@ on:
     inputs:
       so_luong:
         description: "Số báo cáo tóm tắt lần này"
-        default: "150"
+        default: "900"
       ma:
         description: "Chỉ làm các mã (vd: HPG,FPT) – để trống = tất cả"
         default: ""
@@ -64,7 +64,7 @@ jobs:
       - name: Tai va tom tat
         timeout-minutes: 330
         run: |
-          ARGS="--no-open --so-luong ${{ github.event.inputs.so_luong || '150' }} --toi-da-phut 300"
+          ARGS="--no-open --so-luong ${{ github.event.inputs.so_luong || '900' }} --toi-da-phut 300"
           [ -n "${{ github.event.inputs.ma }}" ] && ARGS="$ARGS --ma ${{ github.event.inputs.ma }}"
           [ "${{ github.event.inputs.lam_lai }}" = "yes" ] && ARGS="$ARGS --lam-lai"
           python tom_tat_bao_cao.py $ARGS

@@ -603,6 +603,7 @@ Mỗi mảng tối đa 4 ý, mỗi ý tối đa 35 từ.
 
 GEMINI_KEYS: list[str] = []
 _gk = {"i": 0}
+_ai_het = {"lan": 0}     # số lần liên tiếp mọi khoá đều báo hết lượt (429)
 
 
 def gemini_keys() -> list[str]:
@@ -685,6 +686,8 @@ def ai_summary(text: str, meta: dict, provider: str) -> dict:
                            kind=KIND_NAME.get(meta.get("kind"), "Doanh nghiệp"),
                            ticker=meta.get("ticker") or "-", title=meta.get("title", ""),
                            text=clean_for_ai(text))
+    if _ai_het["lan"] >= 3:                    # AI đã hết lượt cả lần chạy -> dùng luật ngay, khỏi chờ
+        raise RuntimeError("AI hết lượt trong lần chạy này")
     for attempt in range(4):
         try:
             if provider == "gemini":
@@ -700,9 +703,14 @@ def ai_summary(text: str, meta: dict, provider: str) -> dict:
                     if r.status_code not in (429, 403):
                         break
                     _gk["i"] += 1
+                if r.status_code == 429:
+                    _ai_het["lan"] += 1
+                    if _ai_het["lan"] >= 3:
+                        raise RuntimeError("AI hết lượt trong lần chạy này")
                 if r.status_code in (429, 403, 500, 503):
                     raise RuntimeError(f"HTTP {r.status_code}")
                 r.raise_for_status()
+                _ai_het["lan"] = 0
                 out = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             elif provider == "claude":
                 model = (os.getenv("ANTHROPIC_MODEL") or "claude-haiku-5-5")
@@ -735,6 +743,8 @@ def ai_summary(text: str, meta: dict, provider: str) -> dict:
             d["cach"] = f"AI ({provider}: {model})"
             return d
         except (RuntimeError, requests.RequestException, KeyError, ValueError) as e:
+            if _ai_het["lan"] >= 3:
+                raise
             wait = 15 * (attempt + 1)
             log(f"   AI lỗi ({e}) – thử lại sau {wait}s")
             time.sleep(wait)
