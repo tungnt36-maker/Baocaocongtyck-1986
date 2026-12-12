@@ -1,0 +1,22 @@
+{
+ "name": "Báo cáo phân tích CTCK",
+ "short_name": "Báo cáo CK",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#5b21b6",
+ "theme_color": "#5b21b6",
+ "lang": "vi",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

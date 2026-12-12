@@ -1,0 +1,103 @@
+# Tự tải + tự tóm tắt báo cáo CTCK trên máy chủ GitHub (không cần máy tính ở nhà)
+# Chạy ngay sau mỗi lần "Tu quet bao cao" xong, có thêm lịch dự phòng và nút bấm tay.
+name: Tu tom tat bao cao
+
+on:
+  workflow_run:
+    workflows: ["Tu quet bao cao"]
+    types: [completed]
+  schedule:
+    - cron: "37 2 * * *"      # 09:37 giờ VN (dự phòng)
+    - cron: "37 10 * * *"     # 17:37 giờ VN (dự phòng)
+  workflow_dispatch:
+    inputs:
+      so_luong:
+        description: "Số báo cáo tóm tắt lần này"
+        default: "60"
+      ma:
+        description: "Chỉ làm các mã (vd: HPG,FPT) – để trống = tất cả"
+        default: ""
+      lam_lai:
+        description: "Tóm tắt lại cả báo cáo đã làm (yes/no)"
+        default: "no"
+  push:
+    paths:
+      - "tom_tat_bao_cao.py"
+      - ".github/workflows/tom_tat.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tu-quet               # dùng chung nhóm với bước quét -> không bao giờ chạy chồng nhau
+  cancel-in-progress: false
+
+jobs:
+  tom-tat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Asia/Ho_Chi_Minh
+      PYTHONIOENCODING: utf-8
+      # Khoá AI (không bắt buộc). Đặt ở: Settings -> Secrets and variables -> Actions
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+      OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # luôn lấy bản mới nhất (vừa quét xong)
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Cai thu vien
+        run: |
+          for i in 1 2 3; do
+            pip install -r requirements.txt && python -m playwright install --with-deps chromium && break
+            echo "Loi cai dat, thu lai..."; sleep 30
+          done
+
+      - name: Tai va tom tat
+        timeout-minutes: 75
+        run: |
+          ARGS="--no-open --so-luong ${{ github.event.inputs.so_luong || '60' }}"
+          [ -n "${{ github.event.inputs.ma }}" ] && ARGS="$ARGS --ma ${{ github.event.inputs.ma }}"
+          [ "${{ github.event.inputs.lam_lai }}" = "yes" ] && ARGS="$ARGS --lam-lai"
+          python tom_tat_bao_cao.py $ARGS
+
+      - name: Dua ket qua len (thu lai neu bi chen)
+        if: always()
+        run: |
+          git config user.name  "tu-tom-tat-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/out
+          cp -f tom_tat.json tom_tat.html /tmp/out/ 2>/dev/null || exit 0
+          [ -f index.html ] && cp -f index.html /tmp/out/
+          BR="${{ github.event.repository.default_branch }}"
+          for i in 1 2 3 4; do
+            git add tom_tat.json tom_tat.html index.html
+            git diff --cached --quiet && { echo "Khong co gi moi"; exit 0; }
+            git commit -q -m "Tom tat $(date '+%H:%M %d/%m/%Y')"
+            git push origin "HEAD:$BR" && exit 0
+            echo "Bi chen - lay ban moi nhat roi thu lai"; sleep 15
+            git fetch -q origin "$BR" && git reset -q --hard "origin/$BR"
+            cp -f /tmp/out/tom_tat.json /tmp/out/tom_tat.html .
+            python tom_tat_bao_cao.py --chi-html --no-open || true
+          done
+          exit 1
+
+      - name: Luu nhat ky
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhat-ky-tom-tat
+          path: nhat_ky_tom_tat.txt
+          retention-days: 7
+          if-no-files-found: ignore
