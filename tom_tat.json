@@ -419,10 +419,12 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/tlg-kokuyo-se-chiem-da-so-ghe-trong-hdqt-tu-thang-01-2027-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/tlg-kokuyo-se-chiem-da-so-ghe-trong-hdqt-tu-thang-01-2027-bao-cao-dhcd-bat-thuong",
    "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/tlg-kokuyo-se-chiem-da-so-ghe-trong-hdqt-tu-thang-01-2027-bao-cao-dhcd-bat-thuong",
-   "done": "2026-12-13 21:32",
+   "done": "2026-12-14 02:06",
    "v": 3,
-   "ket_luan": "",
-   "y_chinh": [],
+   "ket_luan": "Theo nội dung từ ĐHCĐ bất thường, Kokuyo sẽ chính thức chiếm đa số ghế trong Hội đồng Quản trị của TLG từ tháng 01/2027.",
+   "y_chinh": [
+    "Kokuyo sẽ chiếm đa số ghế trong HĐQT TLG từ tháng 01/2027 theo nghị quyết ĐHCĐ bất thường."
+   ],
    "dinh_gia": {
     "khuyen_nghi": "Khả quan",
     "gia_muc_tieu": null,
@@ -431,20 +433,21 @@
     "phuong_phap": null,
     "nhan_xet": []
    },
-   "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "xu_huong": "Trung tính",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [],
    "hien_tai": [],
    "kho_khan": [],
    "tac_dong": [],
    "trien_vong": [],
    "du_an": [],
-   "tin_moi": [],
-   "diem_xu_huong": 100,
+   "tin_moi": [
+    "TLG tổ chức ĐHCĐ bất thường thông qua việc Kokuyo chiếm đa số ghế HĐQT từ tháng 01/2027."
+   ],
    "pages": 0,
    "from": "web",
    "chars": 869,
-   "ai": false
+   "ai": true
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/gvr-kha-quan-14-4-thu-nhap-tu-den-bu-dat-du-kien-se-duy-tri-loi-nhuan-nam-2027-cap-nhat": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/gvr-kha-quan-14-4-thu-nhap-tu-den-bu-dat-du-kien-se-duy-tri-loi-nhuan-nam-2027-cap-nhat",
@@ -49129,5 +49132,5 @@
    "ai": false
   }
  },
- "updated": "21:35 13/12/2026"
+ "updated": "02:07 14/12/2026"
 }
