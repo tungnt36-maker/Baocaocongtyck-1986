@@ -3,120 +3,131 @@
   "https://www.mbs.com.vn/vhm-bcpt-trien-vong-dai-han-tich-cuc-nho-mo-hinh-tod/": {
    "url": "https://www.mbs.com.vn/vhm-bcpt-trien-vong-dai-han-tich-cuc-nho-mo-hinh-tod/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/VHM_BCPT_20261210.pdf",
-   "done": "2026-12-13 12:19",
+   "done": "2026-12-13 21:29",
    "v": 3,
-   "ket_luan": "Chúng tôi kỳ vọng thị trường BĐS sẽ phục hồi nhẹ trong năm 2028 sau hai năm khó khăn.",
+   "ket_luan": "MBS khuyến nghị KHẢ QUAN đối với VHM với giá mục tiêu 70,000 đồng/CP nhờ vị thế dẫn đầu, tiên phong phát triển mô hình TOD và quỹ đất lớn hỗ trợ tăng trưởng dài hạn.",
    "y_chinh": [
-    "Chúng tôi khuyến nghị KHẢ QUAN với giá mục tiêu là 70,000 đồng/CP.",
-    "Rủi ro: (1) NHNN duy trì chính sách thắt chặt tín dụng vào BĐS (2) lãi suất neo cao trong thời gian dài ảnh hưởng đến tiến độ xây dựng và bán hàng (3) chi phí đầu tư tăng cao.",
-    "Nguyên nhân thay đổi chính từ tăng định giá mảng BĐS thêm 23% do (1) tăng định giá dự án Global Gate Hạ Long, Sài Gòn Park do giá bán thực tế cao hơn so với ước tính trước đây của chúng tôi và dự án Vinhomes Cam Ranh, Vinhomes Cam Lâm theo tình hình triển khai thực tế và chi phí đầu tư thực hiện và (2) bổ sung định giá dự án Global Centre.",
-    "Sang năm 2027-28, chúng tôi cho rằng hoạt động bán lẻ sẽ chiếm tỷ trọng cao hơn trong doanh số bán hàng nhờ việc đưa ra (1) nhiều chính sách mua nhà ưu đãi như áp dụng tỷ lệ chiết khấu cho khách mua thanh toán và về ở sớm hay áp dụng lãi suất cố định từ 3% đến 9%/năm với thời hạn lên tới 5 năm và (2) sản phẩm phù hợp với nhu cầu ở thực và vừa túi tiền."
+    "Khuyến nghị KHẢ QUAN với giá mục tiêu 70,000 đồng/CP, tiềm năng tăng giá 27% so với thị giá 55,000 đồng/CP.",
+    "Dự phóng LN ròng 2026 đạt đỉnh 76,464 tỷ đồng (+83% svck), trước khi điều chỉnh về 60,640 tỷ đồng (-21% svck) năm 2027 và 66,989 tỷ đồng (+10% svck) năm 2028.",
+    "Mô hình TOD tạo động lực mới qua các dự án lớn như Global Gate Hạ Long, Green Paradise và Global Centre.",
+    "VHM được thêm vào rổ FTSE Global All-Cap, kỳ vọng thu hút dòng vốn ngoại hỗ trợ thanh khoản."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Khả quan",
     "gia_muc_tieu": 70000,
     "gia_hien_tai": 55000,
     "upside": 27.3,
-    "phuong_phap": "DCF, P/E, P/B, RNAV/NAV",
+    "phuong_phap": "RNAV (BĐS nhà ở) + DCF (BĐS KCN và khác)",
     "nhan_xet": [
-     "Chúng tôi khuyến nghị KHẢ QUAN với giá mục tiêu là 70,000 đồng/CP.",
-     "Chúng tôi tăng giá mục tiêu thêm 20% so với báo cáo trước đó, sau điều chỉnh, giá mục tiêu mới của cổ phiếu VHM là 70,000 đồng/CP."
+     "Tăng giá mục tiêu 20% lên 70,000 đồng/CP do nâng định giá mảng BĐS thêm 23%.",
+     "Định giá tăng nhờ giá bán thực tế cao hơn tại Hạ Long, Sài Gòn Park và bổ sung dự án Global Centre.",
+     "P/B forward ở mức 1.4x, thấp hơn trung bình 5 năm (1.6x), hấp dẫn để tích lũy dài hạn."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Dự án đóng góp chính trong doanh thu bán BĐS 9T26 là Green Paradise (27%), Global Gate Hạ Long (26%), Sài Gòn Park (16%), OCP2 (15%) và OCP3 (9%)."
+    "9T2026 ghi nhận doanh thu 202,586 tỷ đồng (+302% svck) và LN ròng 71,381 tỷ đồng (+396% svck).",
+    "Dự phóng năm 2026: Doanh thu thuần đạt 239,634 tỷ đồng (+56% svck), LN ròng đạt 76,464 tỷ đồng (+83% svck).",
+    "Dự phóng năm 2027: Doanh thu thuần 206,655 tỷ đồng (-14% svck), LN ròng 60,640 tỷ đồng (-21% svck).",
+    "Dự phóng năm 2028: Doanh thu thuần 237,843 tỷ đồng (+15% svck), LN ròng 66,989 tỷ đồng (+10% svck)."
    ],
    "hien_tai": [
-    "Lũy kế 9T26, doanh số bán hàng ghi nhận mức tăng trưởng 35% svck, chủ yếu được đóng góp bởi Green Paradise (28%), Sài Gòn Park (27%) và Global Gate Hạ Long (25%).",
-    "Hoạt động bán lẻ đóng góp đến 81% doanh số bán hàng Q3/26, dự án đóng góp chính gồm Sài Gòn Park, Global Gate Hạ Long, Green City và Green Paradise."
+    "Doanh số chưa ghi nhận cuối Q3/2026 đạt 185.6 nghìn tỷ đồng, tạo bộ đệm doanh thu cho 2027.",
+    "Doanh số bán buôn chiếm 61% trong 9T2026 thông qua hợp tác với CapitaLand, Masterise, Samty.",
+    "Nợ vay tại thời điểm định giá ở mức 240,622 tỷ đồng; tiền và tương đương tiền đạt 39,530 tỷ đồng."
    ],
    "kho_khan": [
-    "Thị trường BĐS đang chịu nhiều áp lực từ chính sách tín dụng thắt chặt, lãi suất vay mua nhà cao kéo dài khiến thanh khoản thị trường suy giảm.",
-    "Giá cổ phiếu có dấu hiệu phục hồi sau đợt giảm mạnh vừa qua, đã phản ánh phần lớn lo ngại của nhà đầu tư trong giai đoạn thị trường BĐS khó khăn.",
-    "NHNN duy trì chính sách tín dụng thắt chặt đối với ngành BĐS khiến huy động vốn gặp khó khăn, tiến độ xây dựng dự án chậm lại;"
+    "NHNN duy trì chính sách thắt chặt tín dụng vào BĐS làm chậm tiến độ xây dựng và huy động vốn.",
+    "Mặt bằng lãi suất neo cao kéo dài làm suy giảm nhu cầu và khả năng hấp thụ của người mua.",
+    "Rủi ro chi phí xây dựng tăng cao do giá dầu neo cao và nguy cơ thiếu hụt vật liệu."
    ],
    "tac_dong": [
-    "Sang năm 2027-28, chúng tôi cho rằng hoạt động bán lẻ sẽ chiếm tỷ trọng cao hơn trong doanh số bán hàng nhờ việc đưa ra (1) nhiều chính sách mua nhà ưu đãi như áp dụng tỷ lệ chiết khấu cho khách mua thanh toán và về ở sớm hay áp dụng lãi suất cố định từ 3% đến 9%/năm với thời hạn lên tới 5 năm và (2) sản phẩm phù hợp với nhu cầu ở thực và vừa túi tiền.",
-    "Rủi ro: (1) NHNN duy trì chính sách thắt chặt tín dụng vào BĐS (2) lãi suất neo cao trong thời gian dài ảnh hưởng đến tiến độ xây dựng và bán hàng (3) chi phí đầu tư tăng cao.",
-    "Nguyên nhân thay đổi chính từ tăng định giá mảng BĐS thêm 23% do (1) tăng định giá dự án Global Gate Hạ Long, Sài Gòn Park do giá bán thực tế cao hơn so với ước tính trước đây của chúng tôi và dự án Vinhomes Cam Ranh, Vinhomes Cam Lâm theo tình hình triển khai thực tế và chi phí đầu tư thực hiện và (2) bổ sung định giá dự án Global Centre."
+    "Chính sách tín dụng thắt chặt và lãi suất vay mua nhà cao gây áp lực lên thanh khoản thị trường.",
+    "Đẩy mạnh chính sách bán lẻ ưu đãi lãi suất cố định 3-9%/năm kéo dài tới 5 năm.",
+    "Hạ tầng giao thông kết nối metro và cao tốc thúc đẩy mạnh giá trị các đại dự án TOD."
    ],
    "trien_vong": [
-    "Nhờ đó, doanh thu bán BĐS được kỳ vọng phục hồi, trên cơ sở thận trọng chúng tôi dự phóng doanh thu năm 2028 tăng nhẹ 3% svck.",
-    "Chúng tôi kỳ vọng thị trường BĐS sẽ phục hồi nhẹ trong năm 2028 sau hai năm khó khăn.",
-    "Qua đó, chúng tôi dự phóng doanh số bán hàng năm 2027-28 sẽ thấp hơn năm 2026 nhưng vẫn ở mức cao, đạt khoảng 200 nghìn tỷ đồng mỗi năm nhờ bán các đại dự án."
+    "Thị trường BĐS dự kiến phục hồi nhẹ trong năm 2028 sau giai đoạn khó khăn 2027.",
+    "Doanh số bán hàng 2027-2028 duy trì mức cao khoảng 200 nghìn tỷ đồng mỗi năm.",
+    "Mô hình TOD tại Hạ Long, Cần Giờ, Ngọc Hồi đóng vai trò nguồn thu chính giai đoạn 2026-2030."
    ],
    "du_an": [
-    "Dự án mở rộng Quốc lộ 1A, tăng cường kết nối với trung tâm TP Hà Nội, đang được xây dựng.",
-    "Dự án Global Gate Hạ Long (4,100 ha) được mở bán vào tháng 5/2026, mới mở bán phân khu Vịnh Thiên Đường với giá bán dao động quanh 90-110 triệu đồng/m2.",
-    "Dự án được khởi công vào cuối năm 2025, dự kiến đưa vào vận hành vào cuối năm 2029."
+    "Green Paradise (2,870 ha, 466 nghìn tỷ đồng): Đang xây thấp tầng, dự kiến bàn giao từ Q4/2026.",
+    "Global Gate Hạ Long (4,120 ha, 457 nghìn tỷ đồng): Bắt đầu bàn giao từ năm 2027.",
+    "Sài Gòn Park (880 ha): Hoàn thiện nhà mẫu Q4/2026, bàn giao phân khu đầu tiên 2027-2028.",
+    "Hợp tác đầu tư đường sắt tốc độ cao Bến Thành - Cần Giờ và Hà Nội - Quảng Ninh vận hành 2029."
    ],
    "tin_moi": [
-    "Chi phí tài chính tăng mạnh do LN chia sẻ cho các đối tác tham gia thực hiện dự án theo hợp đồng BCC tăng."
+    "VHM chính thức lọt vào danh mục 27 cổ phiếu thuộc rổ chỉ số FTSE Global All-Cap."
    ],
-   "diem_xu_huong": 9,
    "pages": 12,
    "from": "pdf",
    "chars": 29738,
-   "ai": false
+   "ai": true
   },
   "https://masvn.com/api/attachment/file/1796783994968-20261209BID_VN.pdf": {
    "url": "https://masvn.com/api/attachment/file/1796783994968-20261209BID_VN.pdf",
    "doc": "https://masvn.com/api/attachment/file/1796783994968-20261209BID_VN.pdf",
-   "done": "2026-12-13 12:19",
+   "done": "2026-12-13 21:30",
    "v": 3,
-   "ket_luan": "Theo ban lãnh đạo, khoảng 65% dư nợ cho vay mua nhà 341 nghìn tỷ vẫn đang hưởng lãi suất ưu đãi và sẽ sớm kết thúc thời gian ưu đãi, hỗ trợ NIM phục hồi trong 2027F.",
+   "ket_luan": "MAS nâng khuyến nghị BID lên Mua với giá mục tiêu 31,900 đồng/cp (tiềm năng tăng 30.2%) nhờ định giá đã chiết khấu sâu và kỳ vọng biên lãi ròng (NIM) sẽ tạo đáy và phục hồi từ năm 2027.",
    "y_chinh": [
-    "Định giá: Chúng tôi nâng khuyến nghị đối với BID lên Mua với GMT điều chỉnh xuống 31,900 đồng/CP (-11.1% so với 35,901 đồng/CP sau điều chỉnh cổ tức), với lợi nhuận kỳ vọng đạt 30.2% nhờ đợt điều chỉnh của cổ phiếu gần đây.",
-    "NIM gần đáy: NIM 12T đi ngang svck. ở mức 2.22% trong Q3/26 (Q3/25: 2.21%), dù CoF tăng nhanh hơn lợi suất tài sản trong các quý gần đây.",
-    "Lợi thế đặc trưng: Danh mục cho vay tăng 8.0% sv.25 trong 9T26, dẫn dắt bởi KHDN (+10.8% sv.25); chúng tôi dự phóng tăng trưởng cho vay 2026F/27F đạt 12.6%/11.5%, tương đương dư nợ Q4/26 tăng 4.3% sv. quý trước.",
-    "Với biên lãi mỏng, CPDP chiếm khoảng 37–39% LN trước dự phòng, nên mỗi 10đcb chi phí tín dụng 2027F tăng thêm có thể tác động giảm đến 6% LNTT, trong khi BPNX thấp khiến dư địa điều tiết lợi nhuận hạn chế."
+    "Nâng khuyến nghị lên Mua nhưng hạ giá mục tiêu 11.1% xuống 31,900 đồng/cp do điều chỉnh giảm dự phóng lợi nhuận 2027F và tăng chi phí vốn chủ sở hữu lên 13.2%.",
+    "NIM 12 tháng đi ngang ở mức 2.22% trong Q3/26 và dự kiến phục hồi lên 2.27% vào năm 2027F khi 65% dư nợ cho vay mua nhà hết thời gian ưu đãi.",
+    "Tăng trưởng tín dụng 9T26 đạt 8.0% sv.25, dự phóng cả năm 2026F/27F đạt 12.6%/11.5% nhờ đẩy mạnh giải ngân vốn đầu tư công.",
+    "Chất lượng tài sản suy giảm với TLNX tăng lên 1.85% và tỷ lệ bao phủ nợ xấu giảm nhanh xuống 73.4% tại Q3/26."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 31900,
-    "gia_hien_tai": null,
+    "gia_hien_tai": 24500,
     "upside": 30.2,
-    "phuong_phap": "P/E, P/B",
+    "phuong_phap": "50% Thu nhập thặng dư (RI) + 50% P/B",
     "nhan_xet": [
-     "Định giá: Chúng tôi nâng khuyến nghị đối với BID lên Mua với GMT điều chỉnh xuống 31,900 đồng/CP (-11.1% so với 35,901 đồng/CP sau điều chỉnh cổ tức), với lợi nhuận kỳ vọng đạt 30.2% nhờ đợt điều chỉnh của cổ phiếu gần đây.",
-     "Ghi chú: Giá trị hợp lý theo RI = BVPS cuối 2026F + PV RI (2027–31F) + PV giá trị cuối kỳ; hệ số chiết khấu tính tại 31/12/2026."
+     "P/B hiện tại là 1.14x, thấp hơn mức -2 độ lệch chuẩn so với bình quân 5 năm (2.0x).",
+     "Giá mục tiêu tương ứng P/B dự phóng 2026F là 1.42x và P/B 2027F là 1.24x.",
+     "Hạ giá mục tiêu do giảm 8.1% dự phóng lợi nhuận 2027F, tăng vốn cổ phần và nâng chi phí vốn chủ lên 13.2%."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "NIM gần đáy: NIM 12T đi ngang svck. ở mức 2.22% trong Q3/26 (Q3/25: 2.21%), dù CoF tăng nhanh hơn lợi suất tài sản trong các quý gần đây.",
-    "Với biên lãi mỏng, CPDP chiếm khoảng 37–39% LN trước dự phòng, nên mỗi 10đcb chi phí tín dụng 2027F tăng thêm có thể tác động giảm đến 6% LNTT, trong khi BPNX thấp khiến dư địa điều tiết lợi nhuận hạn chế.",
-    "NIM 12T 2.22% tại Q3/26; biên lãi mỏng khiến lợi nhuận phụ thuộc biến động chi phí tín dụng"
+    "LNTT năm 2025 đạt 37,801 tỷ đồng, LNST thuộc CĐ mẹ đạt 29,895 tỷ đồng.",
+    "Dự phóng năm 2026F: LNTT đạt 40,714 tỷ đồng (+7.7% svck), LNST CĐ mẹ đạt 32,028 tỷ đồng (+7.1% svck).",
+    "Dự phóng năm 2027F: LNTT đạt 44,019 tỷ đồng (+8.1% svck), LNST CĐ mẹ đạt 34,670 tỷ đồng (+8.2% svck)."
    ],
    "hien_tai": [
-    "Chất lượng tài sản yếu hơn cũng tác động phần nào đến biên lãi, với TLNX tăng lên 1.85% tại Q3/26 và BPNX 73.4%, so với 0.71%/243% của VCB và 1.20%/160% của CTG, trong khi tăng trưởng cho vay tương đương (9T26: +8.0% sv.25 so với +8.5%/+7.5%).",
-    "BID hiện đang giao dịch ở mức 1.14x GTSS, thấp hơn mức -2đlc so với bình quân 5 năm 2.0x;"
+    "Tăng trưởng cho vay 9T26 đạt 8.0% sv.25, chủ yếu nhờ KHDN (+10.8%) trong khi bán lẻ tăng chậm (+4.7%).",
+    "NIM 12T ở mức 2.22%, thấp hơn VCB và CTG do tỷ lệ CASA thấp hơn (20.6%) và CoF cao (4.64%).",
+    "Nợ xấu tăng với TLNX đạt 1.85%, nợ nhóm 2 ở mức 1.54% và BPNX sụt giảm còn 73.4% trong Q3/26.",
+    "LDR theo Thông tư 22 tại Q3/26 ước đạt 82.4%."
    ],
    "kho_khan": [
-    "2027F tăng svck. khi xóa nợ và CPDP tăng theo dư nợ; rủi ro tăng nếu nợ xấu phát sinh duy trì mức cao",
-    "Rủi ro chính: Bộ đệm dự phòng giảm nhanh trong kỳ.",
-    "Giá và giá trị của các khoản đầu tư được đề cập trong báo cáo này và thu nhập từ chúng có thể giảm giá hoặc tăng giá, và các nhà đầu tư có thể phải chịu lỗ cho các khoản đầu tư."
+    "Bộ đệm dự phòng giảm nhanh xuống 73.4%, thấp hơn nhiều mục tiêu 85% của ban lãnh đạo, làm hạn chế dư địa điều tiết lợi nhuận.",
+    "Biên lãi mỏng khiến độ nhạy chi phí tín dụng cao: mỗi 10 điểm cơ bản chi phí tín dụng tăng thêm có thể làm giảm 6% LNTT.",
+    "Chi phí vốn CoF tăng nhanh hơn lợi suất sinh lời của tài sản trong các quý gần đây."
    ],
    "tac_dong": [
-    "Dù GDP 9T26 tăng 9.0% svck., tăng trưởng chủ yếu đến từ đầu tư và nhóm FDI điện tử, trong khi tiêu dùng và các ngành thâm dụng lao động tăng trưởng còn chậm; nếu đà tăng này không đạt tác động lan tỏa đến các thực thể kinh tế nhỏ, dự phóng TLNX (1.74%/1.73%) và chi phí tín dụng (0.87%/0.94%) 2026F/27F có phần tương đối lạc quan.",
-    "Thu nhập ngoài lãi 9T26 giảm 1.4% svck. do lãi giao dịch giảm 33.9%, hỗ trợ phần nào nhờ thu hồi nợ tăng (+1.0 nghìn tỷ) và NSI (+5.5%).",
-    "Là NH TMCP nhà nước, BID có lợi thế cho vay các dự án đầu tư công khi giải ngân tăng tốc: 11T26 đã giải ngân 83.5% kế hoạch 2026, và còn khoảng 160 nghìn tỷ cho tháng 12."
+    "Quyết định 1743/QĐ-NHNN cho phép tính 50% tiền gửi KBNN vào LDR đến tháng 7/2028, giúp mở rộng thanh khoản.",
+    "Khoảng 65% dư nợ cho vay mua nhà (341 nghìn tỷ đồng) sắp hết hạn ưu đãi lãi suất, giúp cải thiện lợi suất cho vay.",
+    "Giải ngân đầu tư công tăng tốc (11T26 đạt 83.5% kế hoạch) tạo lợi thế tín dụng lớn cho ngân hàng quốc doanh như BID."
    ],
    "trien_vong": [
-    "Theo ban lãnh đạo, khoảng 65% dư nợ cho vay mua nhà 341 nghìn tỷ vẫn đang hưởng lãi suất ưu đãi và sẽ sớm kết thúc thời gian ưu đãi, hỗ trợ NIM phục hồi trong 2027F.",
-    "Chúng tôi dự phóng NIM BID tăng 13đcb lên 2.27% trong 2027F, trong khi NIM VCB và CTG giảm nhẹ (3.00%/2.92%).",
-    "GMT giảm do lợi nhuận 2027F thấp hơn (-8.1%) do điều chỉnh giảm kỳ vọng NIM, VCSH tăng sau đợt tăng vốn 2026 và chi phí VCSH tăng lên 13.2% (từ 12.6%)."
+    "NIM dự báo tạo đáy ở mức 2.14% năm 2026F và phục hồi lên 2.27% trong năm 2027F.",
+    "Tăng trưởng cho vay kỳ vọng duy trì mức khả quan 12.6% năm 2026F và 11.5% năm 2027F.",
+    "Tỷ lệ CIR được kiểm soát tốt quanh mức 33.0% năm 2026F và 32.6% năm 2027F."
    ],
-   "du_an": [],
-   "tin_moi": [],
-   "diem_xu_huong": -4,
+   "du_an": [
+    "Hoàn tất kế hoạch tăng vốn điều lệ lên 77,782 tỷ đồng trong năm 2026."
+   ],
+   "tin_moi": [
+    "NHNN ban hành Quyết định 1743/QĐ-NHNN nới tỷ lệ tính tiền gửi Kho bạc Nhà nước vào LDR từ 20% lên 50%."
+   ],
    "pages": 7,
    "from": "pdf",
    "chars": 25780,
-   "ai": false
+   "ai": true
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/vinfast-auto-ltd-nasdaq-vfs-3q26-earnings-call-takeaway": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/vinfast-auto-ltd-nasdaq-vfs-3q26-earnings-call-takeaway",
@@ -137,117 +148,120 @@
   "https://masvn.com/api/attachment/file/1796713896992-VN_CTR_Mua_MAS_3Q26VN-20261207_Forecastreview_RS.pdf": {
    "url": "https://masvn.com/api/attachment/file/1796713896992-VN_CTR_Mua_MAS_3Q26VN-20261207_Forecastreview_RS.pdf",
    "doc": "https://masvn.com/api/attachment/file/1796713896992-VN_CTR_Mua_MAS_3Q26VN-20261207_Forecastreview_RS.pdf",
-   "done": "2026-12-13 12:19",
+   "done": "2026-12-13 21:30",
    "v": 3,
-   "ket_luan": "Lũy kế 10T26, doanh thu và lợi nhuận trước thuế (LNTT) của CTR lần lượt đạt 13.759 tỷ đồng (+22% CK) và 704 tỷ đồng (+16% CK).",
+   "ket_luan": "MAS duy trì khuyến nghị Mua cho CTR nhưng hạ giá mục tiêu xuống 78.400 đồng/cp do tăng trưởng doanh thu đi kèm áp lực biên lợi nhuận từ chi phí vận hành gia tăng.",
    "y_chinh": [
-    "CTR hưởng lợi trực tiếp từ nhu cầu lắp đặt điện mặt trời áp mái lưu trữ của hộ dân (giảm chi phí điện) và xu hướng chuyển đổi xanh, đạt chuẩn ESG của khối doanh nghiệp/KCN.",
-    "Chúng tôi giữ khuyến nghị Mua đối với cổ phiếu nhưng điều chỉnh giá mục tiêu giảm về 78.400 đồng/cổ phiếu (từ mức 86.200 đồng/cổ phiếu).",
-    "Mảng xây dựng: Giá trị hợp đồng ký mới lũy kế 10T26 đạt 4.874 tỷ đồng (+17% CK), tạo nền doanh thu vững chắc cho năm 2027.",
-    "Về dài hạn, chiến lược tham gia lĩnh vực bất động sản, nhà ở xã hội (Viettel Home) sẽ mở ra không gian tăng trưởng mới."
+    "Giá trị hợp đồng ký mới mảng xây dựng 10T26 đạt 4.874 tỷ đồng (+17% CK), củng cố triển vọng doanh thu 2027.",
+    "Mảng giải pháp CNTT bứt phá nhờ năng lượng mặt trời với hợp đồng ký mới 10T26 đạt 1.857 tỷ đồng (+74% CK).",
+    "Doanh thu và LNTT 10T26 lần lượt đạt 13.759 tỷ đồng (+22% CK) và 704 tỷ đồng (+16% CK).",
+    "Chi phí nguyên vật liệu 9T26 tăng 33% CK lên 2.924 tỷ đồng, gây áp lực thu hẹp biên lợi nhuận gộp."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 78400,
-    "gia_hien_tai": null,
+    "gia_hien_tai": 58900,
     "upside": 33.0,
-    "phuong_phap": "DCF, P/E, P/B, EV/EBITDA",
+    "phuong_phap": "DCF 50% + P/E 50%",
     "nhan_xet": [
-     "Chúng tôi giữ khuyến nghị Mua đối với cổ phiếu nhưng điều chỉnh giá mục tiêu giảm về 78.400 đồng/cổ phiếu (từ mức 86.200 đồng/cổ phiếu).",
-     "Với PP DCF, tác động tăng giá từ việc điều chỉnh LNR 2026-27F +4-6% sv."
+     "Hạ giá mục tiêu từ 86.200 đồng về 78.400 đồng/cp do tăng WACC thêm 0,6%p.",
+     "Áp dụng P/E mục tiêu 14,1x (-0,5 độ lệch chuẩn so với TB 5 năm) trên EPS 2027F là 6.003 đồng.",
+     "Mức định giá phản ánh sự dịch chuyển cơ cấu doanh thu sang các mảng có biên lợi nhuận thấp hơn."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Lũy kế 10T26, doanh thu và lợi nhuận trước thuế (LNTT) của CTR lần lượt đạt 13.759 tỷ đồng (+22% CK) và 704 tỷ đồng (+16% CK).",
-    "Áp lực biên lợi nhuận do chi phí vận hành tăng cao: Chi phí nguyên vật liệu 9T26 tăng lên 2.924 tỷ đồng (+33% CK) làm giảm biên lãi gộp của CTR, có thể ảnh hưởng đến đà tăng trưởng lợi nhuận hoạt động kinh doanh.",
-    "Biên lợi nhuận gộp dự phóng gần như đi ngang ở mức 6,57% (so với 6,58% trước đây)."
+    "Lũy kế 10T26 doanh thu đạt 13.759 tỷ đồng (+22% CK) và LNTT đạt 704 tỷ đồng (+16% CK).",
+    "Dự phóng năm 2026 doanh thu đạt 16.612 tỷ đồng (+19% CK) và LNST đạt 655 tỷ đồng (+9% CK).",
+    "Dự phóng năm 2027 doanh thu đạt 19.708 tỷ đồng (+19% CK) và LNST đạt 769 tỷ đồng (+17% CK)."
    ],
    "hien_tai": [
-    "Mảng giải pháp CNTT tích hợp: Năng lượng mặt trời là điểm sáng với giá trị hợp đồng ký mới lũy kế 10T26 đạt 1.857 tỷ đồng (+74% CK).",
-    "*Nguyên nhân chí phí quản lý tăng trong 9T26 do dịch vụ mua ngoài tăng 15 tỷ đồng và trích lập dự phòng tăng 39 tỷ đồng so với 9T25."
+    "Khách hàng ngoài Viettel duy trì đà tăng trưởng mạnh 41% CK trong 10T26, chiếm 6.523 tỷ đồng doanh thu.",
+    "Doanh thu nhóm khách hàng Viettel phục hồi tích cực (+9% CK trong 10T26 so với mức giảm 4% cùng kỳ).",
+    "Doanh thu mảng Xây dựng và Giải pháp CNTT 10T26 tăng trưởng bứt phá lần lượt 35% CK và 51% CK."
    ],
    "kho_khan": [
-    "Rủi ro tăng trưởng mảng hạ tầng cho thuê và vận hành khai thác (VHKT): Tốc độ tăng trưởng cho thuê cơ sở hạ tầng (trạm BTS) có thể chậm hơn kỳ vọng nếu các nhà mạng vẫn ưu tiên sử dụng trạm BTS riêng của mỗi nhà mạng.",
-    "Giá và giá trị của các khoản đầu tư được đề cập trong báo cáo này và thu nhập từ chúng có thể giảm giá hoặc tăng giá, và các nhà đầu tư có thể phải chịu lỗ cho các khoản đầu tư."
+    "Áp lực biên lợi nhuận do chi phí nguyên vật liệu 9T26 tăng 33% CK lên 2.924 tỷ đồng.",
+    "Tốc độ cho thuê trạm BTS rủi ro chậm lại nếu các nhà mạng ưu tiên dùng trạm riêng.",
+    "Thị trường vận hành khai thác trong nước đã bão hòa, tăng trưởng phụ thuộc vào thị trường quốc tế."
    ],
    "tac_dong": [
-    "CTR hưởng lợi trực tiếp từ nhu cầu lắp đặt điện mặt trời áp mái lưu trữ của hộ dân (giảm chi phí điện) và xu hướng chuyển đổi xanh, đạt chuẩn ESG của khối doanh nghiệp/KCN.",
-    "Chi phí vốn chủ sở hữu 13,3% Cộng: Tiền và các khoản đầu tư ngắn hạn 5.119",
-    "Thuế thu nhập doanh nghiệp 20,0% Số lượng cổ phiếu (triệu) 128.12"
+    "Hưởng lợi từ nhu cầu lắp đặt điện mặt trời áp mái lưu trữ và xu hướng chuyển đổi xanh ESG.",
+    "Dịch chuyển cơ cấu sang mảng xây dựng khiến biên lợi nhuận chung của CTR bị thu hẹp."
    ],
    "trien_vong": [
-    "Mảng xây dựng: Giá trị hợp đồng ký mới lũy kế 10T26 đạt 4.874 tỷ đồng (+17% CK), tạo nền doanh thu vững chắc cho năm 2027.",
-    "Về dài hạn, chiến lược tham gia lĩnh vực bất động sản, nhà ở xã hội (Viettel Home) sẽ mở ra không gian tăng trưởng mới.",
-    "Mua : Lợi nhuận kỳ vọng từ 20% trở lên Tích Cực : Các yếu tố cơ bản thuận lợi hoặc đang cải thiện"
+    "Doanh thu dự báo tiếp tục duy trì đà tăng 19%/năm trong giai đoạn 2026-2027.",
+    "Chiến lược tham gia lĩnh vực bất động sản và nhà ở xã hội (Viettel Home) mở ra dư địa tăng trưởng dài hạn."
    ],
-   "du_an": [],
+   "du_an": [
+    "Chiến lược mở rộng tham gia lĩnh vực bất động sản và nhà ở xã hội (Viettel Home)."
+   ],
    "tin_moi": [],
-   "diem_xu_huong": 35,
    "pages": 7,
    "from": "pdf",
    "chars": 22973,
-   "ai": false
+   "ai": true
   },
   "https://masvn.com/api/attachment/file/1796712299562-VN_GEG_Mua_MAS_3Q26VN_20261207_Forecastreview_RS.pdf": {
    "url": "https://masvn.com/api/attachment/file/1796712299562-VN_GEG_Mua_MAS_3Q26VN_20261207_Forecastreview_RS.pdf",
    "doc": "https://masvn.com/api/attachment/file/1796712299562-VN_GEG_Mua_MAS_3Q26VN_20261207_Forecastreview_RS.pdf",
-   "done": "2026-12-13 12:20",
+   "done": "2026-12-13 21:31",
    "v": 3,
-   "ket_luan": "Dự phóng bao gồm kế hoạch mua lại 14,7 triệu cổ phiếu ưu đãi cổ tức, dự kiến từ 12/12/2026– 10/01/2027, với giá trị ước tính 161,7 tỷ đồng, ~29% tiền và đầu tư tài chính ngắn hạn cuối Q3/26.",
+   "ket_luan": "MAS duy trì khuyến nghị Mua cổ phiếu GEG với giá mục tiêu 14.900 đồng/cp, nhận định thị giá đang bị chiết khấu sâu trong khi triển vọng tăng trưởng công suất trung hạn vẫn rất tích cực.",
    "y_chinh": [
-    "Mở rộng dư địa dài hạn: Dự án điện mặt trời Tân Phú Đông và Tân Phước 1 (25MW/dự án), tổng vốn đầu tư lần lượt 470 tỷ đồng và 460 tỷ đồng, đã bắt đầu triển khai trong Q3/26.",
-    "Duy trì khuyến nghị Mua và giảm giá mục tiêu về 14.900 đồng/cp (từ 15.100 đồng/cp).",
-    "Diễn biến điều chỉnh tiêu cực của thị trường đưa thị giá GEG -17% YTD, tương ứng P/B 0,86, chiết khấu 37% sv.",
-    "Danh mục năng lượng tái tạo đa dạng: 9T26, sản lượng điện mặt trời đạt 336 triệu kWh (+14% CK), điện gió 485 triệu kWh (+1% CK), đóng góp lần lượt 765 tỷ đồng (+13% CK) và 1.046 tỷ đồng (+6% CK) doanh thu (điện gió loại trừ khoản hồi tố năm 2025)."
+    "Duy trì khuyến nghị Mua với giá mục tiêu 14.900 đồng/cp, tương ứng tiềm năng tăng giá 39%.",
+    "9T26 sản lượng điện mặt trời đạt 336 triệu kWh (+14% CK), điện gió đạt 485 triệu kWh (+1% CK), lần lượt mang lại 765 tỷ đồng và 1.046 tỷ đồng doanh thu.",
+    "Động lực mới từ điện gió VPL GĐ2 (30 MW) hoàn thành trong Q4/26 và điện mặt trời Đức Huệ 2 (49 MWp) phát điện từ 2H26.",
+    "Dự báo năm 2026 doanh thu đạt 2.751 tỷ đồng (+8% CK), LNST CĐCT đạt 418 tỷ đồng (LNTT cốt lõi tăng 31% CK nếu loại trừ bất thường năm 2025)."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 14900,
-    "gia_hien_tai": 17000.0,
+    "gia_hien_tai": 10850,
     "upside": 39.0,
-    "phuong_phap": "DCF, P/E, P/B, EV/EBITDA",
+    "phuong_phap": "DCF 50% (13.912 đồng) + P/B 50% (16.040 đồng)",
     "nhan_xet": [
-     "Duy trì khuyến nghị Mua và giảm giá mục tiêu về 14.900 đồng/cp (từ 15.100 đồng/cp).",
-     "Diễn biến điều chỉnh tiêu cực của thị trường đưa thị giá GEG -17% YTD, tương ứng P/B 0,86, chiết khấu 37% sv."
+     "Hạ nhẹ giá mục tiêu từ 15.100 xuống 14.900 đồng/cp do điều chỉnh P/B mục tiêu theo ROE ngành triệt tiêu đóng góp mới của VPL GĐ2.",
+     "P/B hiện tại ở mức 0,86x, chiết khấu 37% so với mức trung bình 5 năm, là cơ hội tích lũy hấp dẫn."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Danh mục năng lượng tái tạo đa dạng: 9T26, sản lượng điện mặt trời đạt 336 triệu kWh (+14% CK), điện gió 485 triệu kWh (+1% CK), đóng góp lần lượt 765 tỷ đồng (+13% CK) và 1.046 tỷ đồng (+6% CK) doanh thu (điện gió loại trừ khoản hồi tố năm 2025).",
-    "Gia tăng công suất 2026: DA điện gió VPL GĐ2 (30 MW) dự kiến hoàn thành trong Q4/26, trong khi điện mặt trời Đức Huệ 2 (49 MWp) đóng góp sản lượng từ 2H26, hỗ trợ tăng trưởng sản lượng và doanh thu (~ 13% tổng công suất 619 MW hiện tại)",
-    "2026 – Lợi nhuận cốt lõi phục hồi: Tổng sản lượng dự kiến đạt 1.344 triệu kWh (-1,4% sv."
+    "9T26: Doanh thu thuần đạt 2.069 tỷ đồng (-14% CK), LNST CĐCT đạt 325 tỷ đồng (-48% CK do thiếu thu nhập bất thường).",
+    "Dự phóng FY26: Doanh thu thuần 2.751 tỷ đồng (+8% CK), LNST CĐCT đạt 418 tỷ đồng (-41% CK), EPS đạt 1.014 đồng.",
+    "Dự phóng FY27: Doanh thu thuần đạt 3.171 tỷ đồng (+15% CK), LNST CĐCT phục hồi mạnh lên 573 tỷ đồng (+37% CK)."
    ],
    "hien_tai": [
-    "Dư nợ vay chịu lãi đạt 8.597 tỷ đồng cuối Q3/26 (+3% CK), trong đó vay dài hạn chiếm 7.791 tỷ đồng.",
-    "Phần bù rủi ro VCSH của Việt Nam 7,9% Giá trị hiện tại của giá trị cuối kỳ (tăng trưởng 0.5%) 11.102"
+    "Đang vận hành danh mục nguồn điện đa dạng với tổng công suất khoảng 619 MW.",
+    "Dư nợ vay chịu lãi cuối Q3/26 ở mức 8.597 tỷ đồng (+3% CK), trong đó nợ vay dài hạn chiếm 7.791 tỷ đồng.",
+    "Tỷ lệ nợ chịu lãi trên tổng tài sản duy trì ở mức cao khoảng 55%."
    ],
    "kho_khan": [
-    "Rủi ro thời tiết: Hiện tượng El Niño mạnh hơn dự kiến có thể tiếp tục gây áp lực lên sản lượng thủy điện.",
-    "Giá và giá trị của các khoản đầu tư được đề cập trong báo cáo này và thu nhập từ chúng có thể giảm giá hoặc tăng giá, và các nhà đầu tư có thể phải chịu lỗ cho các khoản đầu tư."
+    "Hiện tượng El Niño mạnh hơn kỳ vọng tiếp tục gây áp lực giảm sản lượng và hiệu quả mảng thủy điện.",
+    "Đòn bẩy tài chính cao làm phát sinh áp lực lớn về chi phí lãi vay và quản lý dòng tiền khi đầu tư mở rộng."
    ],
    "tac_dong": [
-    "Đòn bẩy tài chính và nhu cầu vốn phát sinh: Việc tiếp tục vay nợ để đầu tư các dự án mới có thể gia tăng áp lực chi phí lãi vay và dòng tiền.",
-    "Giá bán điện gió dự kiến tăng 5% CK (cũ: 8%).",
-    "Chi phí vốn chủ sở hữu 13,3% Cộng: Tiền và các khoản đầu tư ngắn hạn 504"
+    "El Niño làm giảm sản lượng thủy điện năm 2026 dự kiến xuống 300 triệu kWh (-20% CK), nhưng hỗ trợ tích cực cho điện mặt trời.",
+    "Tỷ lệ CapEx trên doanh thu năm 2026 tăng lên 54% phản ánh dòng vốn tập trung đầu tư dự án VPL giai đoạn 2."
    ],
    "trien_vong": [
-    "Dự phóng bao gồm kế hoạch mua lại 14,7 triệu cổ phiếu ưu đãi cổ tức, dự kiến từ 12/12/2026– 10/01/2027, với giá trị ước tính 161,7 tỷ đồng, ~29% tiền và đầu tư tài chính ngắn hạn cuối Q3/26.",
-    "DP trước sản lượng điện mặt trời lên mức 414 triệu kWh (+15% CK, bao gồm Đức Huệ 2) khi El Nino tác động mạnh hơn chúng tôi kỳ vọng; và duy trì điện gió đạt 630 triệu kWh (+4% CK).",
-    "Việc điều chỉnh P/B mục tiêu từ mức TB 5 năm qua mức tham chiếu P/B theo ROE của các công ty điện niêm yết, đã triệt tiêu tác động tích cực của việc bổ sung đóng góp sản lượng dự án điện gió VPL giai đoạn 2 (30 MW) từ 2027 và chuyển cơ sở định giá sang năm tiếp theo."
+    "Năm 2027, dự án VPL GĐ2 và Đức Huệ 2 đóng góp trọn vẹn sẽ thúc đẩy mạnh tăng trưởng doanh thu và giảm phụ thuộc vào thủy điện.",
+    "Dư địa tăng trưởng dài hạn còn đến từ hai dự án mới Tân Phú Đông và Tân Phước 1 chưa được phản ánh vào định giá."
    ],
    "du_an": [
-    "Mở rộng dư địa dài hạn: Dự án điện mặt trời Tân Phú Đông và Tân Phước 1 (25MW/dự án), tổng vốn đầu tư lần lượt 470 tỷ đồng và 460 tỷ đồng, đã bắt đầu triển khai trong Q3/26.",
-    "Tỷ lệ CapEx trên tổng doanh thu năm 2026 đạt 54% (dự phóng cũ: 6%), phản ánh vốn đầu tư dự án VPL giai đoạn 2."
+    "Điện gió VPL giai đoạn 2 (30 MW) dự kiến hoàn thành lắp đặt và vận hành trong Q4/26.",
+    "Điện mặt trời Đức Huệ 2 (49 MWp) bắt đầu đóng góp sản lượng từ nửa cuối năm 2026.",
+    "Dự án điện mặt trời Tân Phú Đông (25 MW, 470 tỷ đồng) và Tân Phước 1 (25 MW, 460 tỷ đồng) đã bắt đầu triển khai từ Q3/26."
    ],
-   "tin_moi": [],
-   "diem_xu_huong": 38,
+   "tin_moi": [
+    "Kế hoạch mua lại 14,7 triệu cổ phiếu ưu đãi cổ tức từ 12/12/2026 đến 10/01/2027 với giá trị ước tính 161,7 tỷ đồng (~29% tiền mặt cuối Q3/26)."
+   ],
    "pages": 7,
    "from": "pdf",
    "chars": 24215,
-   "ai": false
+   "ai": true
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/pvt-vn-outperform-tp-vnd-23250-short-term-dip-stable-outlook": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/pvt-vn-outperform-tp-vnd-23250-short-term-dip-stable-outlook",
@@ -268,60 +282,66 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_GMD_20261210.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_GMD_20261210.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_GMD_20261210.pdf",
-   "done": "2026-12-13 12:19",
+   "done": "2026-12-13 21:29",
    "v": 3,
-   "ket_luan": "Trong dài hạn, mặc dù tiếp tục hưởng lợi từ tăng trưởng nhu cầu vận tải container tại Hải Phòng, chúng tôi thận trọng hơn với tốc độ lấp đầy công suất của Nam Đình Vũ trước áp lực cạnh tranh từ các cảng nước sâu tại Lạch Huyện, dự phóng CAGR sản lượng đạt 6.2%/năm giai đoạn 2026–2030.",
+   "ket_luan": "KBSV duy trì khuyến nghị MUA cho GMD với giá mục tiêu 57,400 VND/cp (+17.1%) nhờ động lực tăng trưởng từ Gemalink, sự phục hồi của Nam Đình Vũ và mở rộng hệ sinh thái cảng - logistics.",
    "y_chinh": [
-    "Doanh thu thuần và LNST công ty mẹ của GMD trong 3Q2026 lần lượt đạt 2,210 tỷ VND (+42% yoy) và 444 tỷ VND (+41% yoy).",
-    "Chúng tôi duy trì khuyến nghị MUA đối với cổ phiếu GMD với giá mục tiêu 57,400 VND/cổ phiếu, cao hơn 17.1% so với mức giá đóng cửa ngày 09/12/2026.",
-    "Dư địa tăng trưởng dài hạn kỳ vọng tiếp tục được mở rộng với định hướng nâng tổng công suất cảng lên trên 4 triệu TEU/năm, mặc dù áp lực cạnh tranh tại Cái Mép có thể gia tăng sớm hơn dự kiến.",
-    "Sản lượng Gemalink và Nam Đình Vũ dự kiến đạt CAGR lần lượt 9.7% và 6.2% giai đoạn 2026–2030."
+    "3Q2026 ghi nhận doanh thu 2,210 tỷ VND (+42% yoy) và LNST công ty mẹ 444 tỷ VND (+41% yoy) nhờ hợp nhất mảng logistics và đóng góp từ Gemalink.",
+    "Gemalink tiếp tục dẫn dắt tăng trưởng với dự phóng CAGR sản lượng đạt 9.7%/năm giai đoạn 2026–2030 khi mở rộng các giai đoạn tiếp theo.",
+    "Sản lượng Nam Đình Vũ kỳ vọng phục hồi từ năm 2027 với CAGR sản lượng đạt 6.2%/năm giai đoạn 2026–2030 sau mức nền thấp năm 2026.",
+    "Dự phóng năm 2026 doanh thu đạt 7,742 tỷ VND (+30% yoy) và LNST mẹ đạt 2,565 tỷ VND (+46% yoy)."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 57400,
-    "gia_hien_tai": null,
-    "upside": null,
-    "phuong_phap": "DCF, P/E, P/B",
+    "gia_hien_tai": 49000,
+    "upside": 17.1,
+    "phuong_phap": "SOTP (FCFF cho mảng cốt lõi, SCS, Gemalink; P/B mảng cao su; BV mảng BĐS)",
     "nhan_xet": [
-     "Chúng tôi duy trì khuyến nghị MUA đối với cổ phiếu GMD với giá mục tiêu 57,400 VND/cổ phiếu, cao hơn 17.1% so với mức giá đóng cửa ngày 09/12/2026.",
-     "Khuyến nghị MUA – Giá mục tiêu 57,400 VND/cổ phiếu"
+     "Giá mục tiêu 57,400 VND/cp phản ánh tiềm năng tăng giá 17.1% so với giá đóng cửa ngày 09/12/2026.",
+     "Kịch bản cơ sở giả định CAGR giá dịch vụ phía Bắc/Nam giai đoạn 2026-2030 đạt 6.2%/7.4%."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Doanh thu thuần và LNST công ty mẹ của GMD trong 3Q2026 lần lượt đạt 2,210 tỷ VND (+42% yoy) và 444 tỷ VND (+41% yoy).",
-    "Lợi nhuận từ công ty LD, LK 297 349 17% 767 1,043 36% Tăng trưởng chủ yếu nhờ Gemalink đóng góp 281 tỷ VND (+35% yoy) với sản lượng hàng qua cảng 3Q2026 đạt 621 nghìn Teu (+22% yoy), bù đắp sự suy giảm lợi nhuận từ SCS (-6.7% yoy) và ảnh hưởng của việc thay đổi phạm vi hợp nhất sau thương vụ tái cấu trúc với CJ SG&A -319 -386 21% -733 -992 35%",
-    "Lũy kế 9M2026, GMD hoàn thành 83% kế hoạch doanh thu và 85% kế hoạch LNTT từ hoạt động kinh doanh chính năm 2026."
+    "3Q2026: Doanh thu 2,210 tỷ VND (+42% yoy), LNST công ty mẹ đạt 444 tỷ VND (+41% yoy).",
+    "Lũy kế 9M2026: Doanh thu đạt 5,424 tỷ VND, LNST công ty mẹ đạt 2,102 tỷ VND (+81% yoy), hoàn thành 106% KH LNTT cả năm.",
+    "Dự phóng 2026: Doanh thu 7,742 tỷ VND (+30% yoy), LNST mẹ 2,565 tỷ VND (+46% yoy).",
+    "Dự phóng 2027: Doanh thu 9,391 tỷ VND (+21% yoy), LNST mẹ 2,617 tỷ VND (+2% yoy)."
    ],
    "hien_tai": [
-    "Kết quả kinh doanh 3Q2026 tăng trưởng tích cực",
-    "Doanh nghiệp sở hữu chuỗi cảng dọc chiều dài Bắc – Trung – Nam, đa dạng loại hình từ cảng cạn đến cảng sông, cảng biển, đặc biệt là cảng nước sâu Gemalink có thể đón được tàu thế hệ Megaship lớn nhất hiện nay."
+    "Sản lượng Gemalink 9M2026 đạt 1.72 triệu TEU (+23% yoy), hoạt động vượt 153% công suất thiết kế giai đoạn 1.",
+    "Sản lượng Nam Đình Vũ 9M2026 đạt 1.02 triệu TEU (-9% yoy), đạt 68% công suất thiết kế.",
+    "Biên lợi nhuận gộp 3Q2026 giảm xuống 32% do hợp nhất mảng vận tải biển có biên thấp và chi phí Nam Đình Vũ 3."
    ],
    "kho_khan": [
-    "Giá dịch vụ bình quân dự kiến tăng 9% trong 2026 và chậm lại ở mức 5%/năm giai đoạn 2027–2030 trước áp lực cạnh tranh gia tăng tại Hải Phòng.",
-    "Dù vậy, tiến độ đưa các dự án này vào khai thác có thể chậm hơn kế hoạch do những vướng mắc về thủ tục pháp lý, mặt bằng và hạ tầng kết nối, qua đó tạo thêm thời gian để Gemalink hấp thụ công suất mới.",
-    "CTCP Tập đoàn Gemadept (GMD) Duy trì tăng trưởng trước áp lực cạnh tranh"
+    "MSC chuyển tuyến dịch vụ khỏi Nam Đình Vũ sang Lạch Huyện gây sụt giảm sản lượng 4 quý liên tiếp.",
+    "Áp lực cạnh tranh gia tăng từ các cảng nước sâu mới tại khu vực Lạch Huyện, Cái Mép và Cần Giờ.",
+    "Rủi ro suy yếu nhu cầu xuất khẩu tại Mỹ và nguy cơ dư cung tàu container ảnh hưởng giá cước vận tải."
    ],
-   "tac_dong": [],
+   "tac_dong": [
+    "Hợp nhất Gemadept Shipping và Mekong Logistics từ 30/06/2026 làm tăng mạnh quy mô doanh thu logistics.",
+    "Ghi nhận 609 tỷ VND thu nhập tài chính từ chuyển nhượng công ty liên doanh liên kết trong 2Q2026."
+   ],
    "trien_vong": [
-    "Trong dài hạn, mặc dù tiếp tục hưởng lợi từ tăng trưởng nhu cầu vận tải container tại Hải Phòng, chúng tôi thận trọng hơn với tốc độ lấp đầy công suất của Nam Đình Vũ trước áp lực cạnh tranh từ các cảng nước sâu tại Lạch Huyện, dự phóng CAGR sản lượng đạt 6.2%/năm giai đoạn 2026–2030.",
-    "Chúng tôi dự phóng CAGR sản lượng Gemalink đạt 9.7%/năm giai đoạn 2026",
-    "Tăng trưởng được kỳ vọng tăng tốc từ năm 2028 khi Gemalink giai đoạn 2 đi vào khai thác, đồng thời dư địa tăng trưởng dài hạn được mở rộng so với báo cáo trước với định hướng nâng tổng công suất cảng lên trên 4 triệu TEU/năm."
+    "Sản lượng Nam Đình Vũ dự kiến phục hồi từ năm 2027 nhờ mức nền thấp và bổ sung các tuyến dịch vụ mới.",
+    "Gemalink tăng tốc tăng trưởng từ 2028 khi giai đoạn 2 đi vào vận hành, hướng tới tổng công suất trên 4 triệu TEU.",
+    "Giá dịch vụ cảng kỳ vọng tăng ổn định: phía Bắc tăng khoảng 5%/năm, phía Nam tăng 7-8%/năm."
    ],
    "du_an": [
-    "Theo định hướng cập nhật tháng 11/2026, GMD dự kiến tiếp tục triển khai giai đoạn 3 với công suất khoảng 1.3 triệu TEU/năm, hướng tới vận hành từ cuối 2028 – đầu 2029, nâng tổng công suất toàn cảng lên trên 4 triệu TEU/năm và tổng mức đầu tư lên khoảng 1 tỷ USD.",
-    "Gemalink tiếp tục dẫn dắt tăng trưởng với dư địa mở rộng công suất trong dài hạn"
+    "Gemalink giai đoạn 2 (công suất 1.25 triệu TEU/năm) động thổ 04/2026, dự kiến vận hành đầu năm 2028.",
+    "Gemalink giai đoạn 3 (công suất 1.3 triệu TEU/năm) dự kiến vận hành cuối 2028 - đầu 2029.",
+    "Ưu tiên hoàn tất thoái vốn mảng cao su để ghi nhận khoản lợi nhuận bất thường."
    ],
    "tin_moi": [
-    "Thoái vốn cao su được ưu tiên hoàn thành, dự kiến đem lại lợi nhuận bất thường cho GMD mặc dù thời điểm hoàn tất chưa được xác định."
+    "Ký thỏa thuận hợp tác với CMA-CGM tháng 09/2026 về phát triển sà lan điện và trung tâm trung chuyển hàng hóa.",
+    "CMIT và TCTT đưa bến chung vào khai thác từ tháng 10/2026, bổ sung gần 900 nghìn TEU/năm cạnh tranh tại Cái Mép."
    ],
-   "diem_xu_huong": 12,
    "pages": 10,
    "from": "pdf",
    "chars": 25727,
-   "ai": false
+   "ai": true
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/hdg-vn-market-perform-tp-vnd-18000-near-term-headwinds-and-long-term-strategy": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/hdg-vn-market-perform-tp-vnd-18000-near-term-headwinds-and-long-term-strategy",
@@ -399,7 +419,7 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/tlg-kokuyo-se-chiem-da-so-ghe-trong-hdqt-tu-thang-01-2027-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/tlg-kokuyo-se-chiem-da-so-ghe-trong-hdqt-tu-thang-01-2027-bao-cao-dhcd-bat-thuong",
    "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/tlg-kokuyo-se-chiem-da-so-ghe-trong-hdqt-tu-thang-01-2027-bao-cao-dhcd-bat-thuong",
-   "done": "2026-12-13 00:13",
+   "done": "2026-12-13 21:32",
    "v": 3,
    "ket_luan": "",
    "y_chinh": [],
@@ -437,63 +457,69 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_ACB_Baocaocapnhat_122026.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_ACB_Baocaocapnhat_122026.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_ACB_Baocaocapnhat_122026.pdf",
-   "done": "2026-12-13 12:20",
+   "done": "2026-12-13 21:32",
    "v": 3,
-   "ket_luan": "Chúng tôi kỳ vọng ACB sẽ tận dụng tối đa hạn mức còn lại trong quý cuối năm, đưa tăng trưởng tín dụng cả năm 2026 đạt 13.8%, với động lực chính đến từ phân khúc KHDN nhờ xu hướng đẩy mạnh đầu tư công và dòng vốn FDI duy trì tích cực.",
+   "ket_luan": "KBSV duy trì khuyến nghị MUA cổ phiếu ACB với giá mục tiêu 25,150 VNĐ/cp nhờ kỳ vọng lợi nhuận phục hồi, NIM cải thiện và chất lượng tài sản vẫn trong tầm kiểm soát.",
    "y_chinh": [
-    "Chất lượng tài sản năm 2026 dự kiến suy giảm do nợ nhóm 2 gia tăng mạnh trong quý 3 trước tác động tiêu cực từ môi trường lãi suất cao, với dự báo tỷ lệ nợ xấu đạt 1.17%.",
-    "Dựa trên triển vọng kinh doanh của ngân hàng cũng như đánh giá các yếu tố rủi ro, chúng tôi tiếp tục duy trì khuyến nghị MUA với cổ phiếu ACB với giá mục tiêu 25,150 VNĐ/CP - tiềm năng tăng giá 25% so với giá đóng cửa ngày 04/12/2026.",
-    "NIM được kỳ vọng sẽ cải thiện trong 2026 và tiếp tục tăng nhẹ trong 2027",
-    "Sang năm 2027, chúng tôi kỳ vọng NIM tiếp tục tăng nhẹ, hỗ trợ bởi việc Fitch Ratings và Moody’s liên tiếp nâng hạng tín nhiệm, giúp ngân hàng tiếp cận nguồn vốn quốc tế với chi phí cạnh tranh hơn."
+    "Khuyến nghị MUA ACB với giá mục tiêu 25,150 VNĐ/cp, tiềm năng tăng giá 25% so với giá ngày 04/12/2026.",
+    "Tăng trưởng tín dụng năm 2026 dự báo đạt 13.8%, dẫn dắt bởi KHDN nhờ đầu tư công và FDI.",
+    "NIM dự kiến cải thiện lên 2.97% năm 2026 và 3.02% năm 2027 nhờ cơ cấu cho vay trung dài hạn.",
+    "Chất lượng tài sản chịu áp lực trong môi trường lãi suất cao nhưng NPL 2026F vẫn ở mức thấp 1.17%."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 25150,
-    "gia_hien_tai": null,
+    "gia_hien_tai": 20100,
     "upside": 25.0,
-    "phuong_phap": "P/B",
+    "phuong_phap": "Chiết khấu lợi nhuận thặng dư 50% + P/B 50%",
     "nhan_xet": [
-     "Dựa trên triển vọng kinh doanh của ngân hàng cũng như đánh giá các yếu tố rủi ro, chúng tôi tiếp tục duy trì khuyến nghị MUA với cổ phiếu ACB với giá mục tiêu 25,150 VNĐ/CP - tiềm năng tăng giá 25% so với giá đóng cửa ngày 04/12/2026.",
-     "Chúng tôi kết hợp 2 phương pháp định giá là P/B và Chiết khấu lợi nhuận thặng dư để tìm ra mức giá hợp lý cho cổ phiếu ACB."
+     "P/B mục tiêu năm 2027 được xác định ở mức 1.2x, phản ánh việc nâng hạng tín nhiệm quốc tế.",
+     "ACB đang giao dịch ở mức P/B 1.1x, thấp hơn mức trung bình 5 năm là 1.43x.",
+     "Rủi ro suy giảm chất lượng tài sản là yếu tố chính cần theo dõi đối với định giá."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Tăng trưởng tín dụng hợp nhất 9T2026 đạt 11.6% YTD với động lực chủ yếu đến từ phân khúc KHDN lớn, đặc biệt là nhóm FDI (+50% YTD), cùng sự cải thiện của NIM đã giúp thu nhập lãi thuần 3Q2026 thiết lập kỷ lục mới ở mức 8,195 tỷ đồng (+21.1% YoY).",
-    "Tuy nhiên, LNTT 3Q2026 chỉ tăng 9.2% YoY, thấp hơn nhiều so với mức tăng của thu nhập lãi thuần do (1) chi phí trích lập dự phòng ở mức cao (gấp 3.2 lần cùng kỳ), và (2) hoạt động kinh doanh chứng khoán ghi nhận lỗ khoảng 170 tỷ đồng và thu phí thuần giảm nhẹ (-0.5% YoY) khiến thu ngoài lãi chỉ cải thiện nhẹ (+5.4% YoY).",
-    "Thu nhập lãi thuần 6,770 7,785 8,195 21.1% 5.3% Tăng trưởng thu lãi thuần được hỗ trợ bởi sự cải thiện tích cực của NIM và quy mô tín dụng trong 3Q2026 so với cùng kỳ."
+    "3Q2026: Thu nhập lãi thuần đạt 8,195 tỷ đồng (+21.1% YoY), LNTT đạt 5,879 tỷ đồng (+9.2% YoY).",
+    "9T2026: LNTT đạt 16,614 tỷ đồng (+3.4% YoY), hoàn thành 74% kế hoạch năm.",
+    "Dự phóng 2026F: Thu nhập lãi thuần đạt 31,467 tỷ đồng (+17% YoY), LNST công ty mẹ đạt 17,844 tỷ đồng (+14.2% YoY).",
+    "Dự phóng 2027F: Thu nhập lãi thuần đạt 35,977 tỷ đồng (+14.3% YoY), LNST công ty mẹ đạt 20,663 tỷ đồng (+15.8% YoY)."
    ],
    "hien_tai": [
-    "Tăng trưởng tín dụng riêng lẻ của ACB tại thời điểm cuối quý 3 đạt 10.8% YTD, dần tiệm cận với hạn mức tín dụng được cấp (12%).",
-    "Hạ dự báo tăng trưởng tín dụng 2026 Tính đến cuối 3Q2026, tăng trưởng tín dụng riêng lẻ của ACB đạt 10.8% YTD."
+    "Tổng tài sản đạt hơn 1.02 triệu tỷ đồng, danh mục cho vay bán lẻ chiếm khoảng 60%.",
+    "Tín dụng 9T2026 tăng 11.6% YTD, dẫn dắt bởi nhóm KHDN lớn (+31% YTD) và nhóm FDI (+50% YTD).",
+    "Tỷ lệ nợ xấu 3Q2026 ở mức 1.19%, duy trì mức thấp thứ hai trong các NHTM niêm yết (sau VCB).",
+    "Huy động tăng 7.4% YTD; phát hành giấy tờ có giá tăng 58.1% YTD để bù đắp kênh tiền gửi truyền thống."
    ],
    "kho_khan": [
-    "Chất lượng tài sản năm 2026 dự kiến suy giảm do nợ nhóm 2 gia tăng mạnh trong quý 3 trước tác động tiêu cực từ môi trường lãi suất cao, với dự báo tỷ lệ nợ xấu đạt 1.17%.",
-    "Tỷ lệ bao phủ nợ xấu giảm mạnh trong quý 3, xuống mức 90.9%.",
-    "Bên cạnh đó, nợ nhóm 2 cũng tăng mạnh 47.1% QoQ, đưa tỷ lệ nợ nhóm 2 lên 0.93% (so với mức 0.65% của quý trước), cho thấy rủi ro suy giảm chất lượng tài sản trong các quý tới vẫn còn hiện hữu."
+    "Nợ xấu hình thành 3Q2026 lập đỉnh 2,166 tỷ đồng, tập trung ở nhóm SME xây dựng, BĐS và vay mua nhà.",
+    "Nợ nhóm 2 tăng mạnh 47.1% QoQ trong 3Q2026 lên mức 0.93%, gia tăng rủi ro nợ xấu.",
+    "Chi phí dự phòng rủi ro 3Q2026 tăng gấp 3.2 lần cùng kỳ, tỷ lệ bao phủ nợ xấu giảm xuống 90.9%.",
+    "Mảng kinh doanh chứng khoán 3Q2026 ghi nhận lỗ khoảng 170 tỷ đồng."
    ],
    "tac_dong": [
-    "Chi phí dự phòng rủi ro tín dụng (289) (1,060) (934) 223.2% -11.9% Chi phí trích lập ở mức cao so với cùng kỳ do: (1) chất lượng tài sản suy giảm trong môi trường lãi suất cao và (2) trích lập bổ sung theo Nghị định 86 vẫn có tác động đáng kể lên KQKD của ngân hàng (chiếm 1/3 mức tăng dự phòng).",
-    "Là một trong số ít ngân hàng có cơ hội cải thiện NIM nhờ chủ động cơ cấu danh mục cho vay, gia tăng tỷ trọng cho vay trung dài hạn, và duy trì chi phí vốn cạnh tranh từ việc được nâng hạng tín nhiệm",
-    "22,800 VND (Chi phí vốn tăng, nhu cầu tín dụng thấp)"
+    "Môi trường lãi suất cao tác động tiêu cực đến khả năng trả nợ của khách hàng SME và cá nhân.",
+    "Chính sách đẩy mạnh đầu tư công và dòng vốn FDI tích cực hỗ trợ tăng trưởng tín dụng doanh nghiệp.",
+    "Quy định trích lập bổ sung theo Nghị định 86 gia tăng áp lực lên chi phí dự phòng."
    ],
    "trien_vong": [
-    "Đối với phân khúc tín dụng bán lẻ, chúng tôi kỳ vọng triển vọng tăng trưởng sẽ tích cực hơn từ năm 2027 khi mặt bằng lãi suất phần nào hạ nhiệt, tạo điều kiện thuận lợi cho hoạt động buôn bán của hộ kinh doanh và kích thích nhu cầu vay mua nhà.",
-    "Chúng tôi kỳ vọng ACB sẽ tận dụng tối đa hạn mức còn lại trong quý cuối năm, đưa tăng trưởng tín dụng cả năm 2026 đạt 13.8%, với động lực chính đến từ phân khúc KHDN nhờ xu hướng đẩy mạnh đầu tư công và dòng vốn FDI duy trì tích cực.",
-    "Nhìn sang năm 2027, chúng tôi kỳ vọng NIM tiếp tục được cải thiện nhẹ khi (1) môi trường lãi suất và thanh khoản hệ thống dần ổn định, không còn tạo áp lực lớn lên chi phí vốn của ngân hàng; và (2) việc ACB liên tiếp được Fitch Ratings nâng xếp hạng tín nhiệm lên BB (tháng 10/2026) và Moody’s nâng lên Ba2 (tháng 12/2026) sẽ giúp ngân hàng mở rộng khả năng tiếp cận nguồn vốn quốc tế với chi phí cạnh tranh hơn."
+    "Tín dụng bán lẻ và vay mua nhà kỳ vọng khởi sắc từ năm 2027 khi mặt bằng lãi suất hạ nhiệt.",
+    "NIM tiếp tục mở rộng nhẹ năm 2027 nhờ tối ưu danh mục và chi phí vốn quốc tế giảm.",
+    "Lợi nhuận năm 2026 và 2027 dự phóng tăng trưởng hai con số lần lượt 14.2% và 15.8% YoY."
    ],
    "du_an": [
-    "Ngân hàng TMCP Á Châu được thành lập và chính thức đi vào hoạt động từ năm 1993."
+    "ACB giải ngân đầu tư vào kênh trái phiếu doanh nghiệp (+39.4% YTD) thông qua công ty con ACBS.",
+    "Tiếp cận các nguồn vốn quốc tế chi phí thấp sau khi được cải thiện xếp hạng tín nhiệm."
    ],
    "tin_moi": [
-    "Cá nhân Doanh nghiệp Vừa và Nhỏ (SME) Doanh nghiệp Lớn (MMLC) Công ty con"
+    "Fitch Ratings nâng hạng tín nhiệm của ACB lên BB vào tháng 10/2026.",
+    "Moody's nâng hạng tín nhiệm của ACB lên Ba2 vào tháng 12/2026."
    ],
-   "diem_xu_huong": 43,
    "pages": 10,
    "from": "pdf",
    "chars": 24722,
-   "ai": false
+   "ai": true
   },
   "https://kisvn.vn/phan-tich-thi-truong/baf-tin-van-khong-xep-hang-3q26-van-con-do-nhieu-thu-thach": {
    "url": "https://kisvn.vn/phan-tich-thi-truong/baf-tin-van-khong-xep-hang-3q26-van-con-do-nhieu-thu-thach",
@@ -49103,5 +49129,5 @@
    "ai": false
   }
  },
- "updated": "12:20 13/12/2026"
+ "updated": "21:35 13/12/2026"
 }
