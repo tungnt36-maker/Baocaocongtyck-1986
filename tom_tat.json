@@ -132,18 +132,18 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/vinfast-auto-ltd-nasdaq-vfs-3q26-earnings-call-takeaway": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/vinfast-auto-ltd-nasdaq-vfs-3q26-earnings-call-takeaway",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/vinfast-auto-ltd-nasdaq-vfs-3q26-earnings-call-takeaway",
-   "done": "2026-12-13 12:20",
+   "done": "2026-12-14 22:44",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/imp-vn-market-perform-tp-vnd-31000-headwinds-persist-near-term-earnings-flat": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/imp-vn-market-perform-tp-vnd-31000-headwinds-persist-near-term-earnings-flat",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/imp-vn-market-perform-tp-vnd-31000-headwinds-persist-near-term-earnings-flat",
-   "done": "2026-12-13 12:20",
+   "done": "2026-12-14 22:44",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "https://masvn.com/api/attachment/file/1796713896992-VN_CTR_Mua_MAS_3Q26VN-20261207_Forecastreview_RS.pdf": {
    "url": "https://masvn.com/api/attachment/file/1796713896992-VN_CTR_Mua_MAS_3Q26VN-20261207_Forecastreview_RS.pdf",
@@ -266,18 +266,18 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/pvt-vn-outperform-tp-vnd-23250-short-term-dip-stable-outlook": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/pvt-vn-outperform-tp-vnd-23250-short-term-dip-stable-outlook",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/pvt-vn-outperform-tp-vnd-23250-short-term-dip-stable-outlook",
-   "done": "2026-12-13 12:20",
+   "done": "2026-12-14 22:44",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/msn-vn-buy-tp-vnd-101000-strong-3q26-earnings-restructuring-sharpens-focus-on-core-consumer-businesses": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/msn-vn-buy-tp-vnd-101000-strong-3q26-earnings-restructuring-sharpens-focus-on-core-consumer-businesses",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/msn-vn-buy-tp-vnd-101000-strong-3q26-earnings-restructuring-sharpens-focus-on-core-consumer-businesses",
-   "done": "2026-12-13 12:20",
+   "done": "2026-12-14 22:44",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_GMD_20261210.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_GMD_20261210.pdf",
@@ -51427,7 +51427,86 @@
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
    "tries": 1
+  },
+  "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
+   "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
+   "doc": null,
+   "done": "2026-12-14 22:41",
+   "v": 3,
+   "error": "chưa có link riêng tới báo cáo",
+   "tries": 1
+  },
+  "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
+   "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
+   "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
+   "done": "2026-12-14 22:41",
+   "v": 3,
+   "ket_luan": "Vietcap chính thức thông báo ngừng theo dõi đối với cổ phiếu STK.",
+   "y_chinh": [
+    "Vietcap thông báo ngừng theo dõi đối với cổ phiếu STK."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Ngừng theo dõi",
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Trung tính",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [],
+   "hien_tai": [],
+   "kho_khan": [],
+   "tac_dong": [],
+   "trien_vong": [],
+   "du_an": [],
+   "tin_moi": [
+    "Vietcap thông báo ngừng theo dõi cổ phiếu STK."
+   ],
+   "pages": 0,
+   "from": "web",
+   "chars": 799,
+   "ai": true
+  },
+  "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-chien-luoc-dau-tu-nam-2027-dinh-gia-thap-nhat-10-nam-trong-boi-canh-da-tang-truong-vung-chac": {
+   "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-chien-luoc-dau-tu-nam-2027-dinh-gia-thap-nhat-10-nam-trong-boi-canh-da-tang-truong-vung-chac",
+   "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-chien-luoc-dau-tu-nam-2027-dinh-gia-thap-nhat-10-nam-trong-boi-canh-da-tang-truong-vung-chac",
+   "done": "2026-12-14 22:41",
+   "v": 3,
+   "ket_luan": "Chiến lược đầu tư năm 2027 chỉ ra định giá thị trường đang ở mức thấp nhất trong vòng 10 năm giữa bối cảnh đà tăng trưởng tiếp tục duy trì vững chắc.",
+   "y_chinh": [
+    "Định giá thị trường năm 2027 rơi vào vùng thấp nhất trong 10 năm qua.",
+    "Kỳ vọng thị trường duy trì đà tăng trưởng vững chắc."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": [
+     "Định giá thị trường ghi nhận mức thấp nhất trong 10 năm."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [],
+   "hien_tai": [
+    "Thị trường đang duy trì đà tăng trưởng vững chắc với mặt bằng định giá ở mức đáy 10 năm."
+   ],
+   "kho_khan": [],
+   "tac_dong": [],
+   "trien_vong": [
+    "Kỳ vọng đà tăng trưởng vững chắc sẽ hỗ trợ tích cực cho thị trường trong năm 2027."
+   ],
+   "du_an": [],
+   "tin_moi": [],
+   "pages": 0,
+   "from": "web",
+   "chars": 759,
+   "ai": true
   }
  },
- "updated": "12:05 14/12/2026"
+ "updated": "22:44 14/12/2026"
 }
