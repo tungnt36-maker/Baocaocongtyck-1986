@@ -51929,10 +51929,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-15 00:56",
+   "done": "2026-12-15 03:53",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 2
+   "tries": 3
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52012,7 +52012,140 @@
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
    "tries": 1
+  },
+  "https://www.mbs.com.vn/nganh-dien-nang-luong-tai-tao-don-co-hoi-tang-toc/": {
+   "url": "https://www.mbs.com.vn/nganh-dien-nang-luong-tai-tao-don-co-hoi-tang-toc/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/NganhDien_20261209.pdf",
+   "done": "2026-12-15 03:53",
+   "v": 3,
+   "ket_luan": "Nguy cơ thiếu điện năm 2027 do thủy điện chịu ảnh hưởng El Nino sẽ thúc đẩy huy động mạnh nhóm nhiệt điện khí, đồng thời mở ra chu kỳ tăng tốc đầu tư mới cho năng lượng tái tạo.",
+   "y_chinh": [
+    "Tiêu thụ điện 10T26 tăng 9.8% svck và dự kiến tăng 11.3-14.8% trong 2027, trong khi tăng trưởng nguồn chỉ đạt 6.6%, tạo áp lực thiếu hụt 4,200-5,600 MW công suất.",
+    "Kế hoạch năm 2027 ước tính sản lượng điện khí tăng ~80% svck nhằm bù đắp cho thủy điện suy giảm, đem lại triển vọng huy động lớn cho POW, NT2, PGV.",
+    "Khung giá NLTT 2026 mới ban hành tăng 10-15% svck so với 2025, tạo động lực thúc đẩy hàng loạt dự án điện gió và mặt trời tái khởi động và tăng tốc.",
+    "Quy hoạch KB2A điều chỉnh ưu tiên an ninh cung ứng ngắn hạn: bổ sung 16,020 MW điện mặt trời tập trung và 1,100 MW điện than bù đắp cho LNG chậm tiến độ."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": 22700.0,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": [
+     "MBS khuyến nghị Khả quan cho HDG (giá mục tiêu 22,700 đ/cp, upside 37%), POW (mục tiêu 16,900 đ/cp, upside 30%) và NT2 (mục tiêu 27,500 đ/cp, upside 27%).",
+     "HDG được đánh giá định giá hấp dẫn, dần vượt qua khó khăn với ước tính tăng trưởng kép lợi nhuận ròng đạt ~31.4% giai đoạn 2026-28."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "6T26 EVN ghi nhận doanh thu 295,030 tỷ đồng (+14.3% svck), LNST đạt 8,631 tỷ đồng (+26.2% svck), tuy nhiên lợi nhuận gộp giảm 30.8% svck do chi phí đầu vào cao.",
+    "Dự phóng lợi nhuận ròng của HDG đạt tốc độ tăng trưởng kép ~31.4% giai đoạn 2026-2028 nhờ mở rộng công suất năng lượng tái tạo."
+   ],
+   "hien_tai": [
+    "10T26, sản lượng điện toàn quốc tăng 9.8% svck; giá FMP trung bình đạt 1,450 đ/kWh (+62% svck) do hệ thống tăng huy động nguồn nhiệt điện giá cao.",
+    "Huy động thủy điện sụt giảm rõ rệt từ tháng 6/2026, được bù đắp bởi nhiệt điện than (+19% svck) và điện khí (+40% svck).",
+    "Giai đoạn 2025-2030 quy hoạch bổ sung 116 GW nguồn điện nhưng hiện mới đưa vào vận hành 4.6 GW (4%) và đang xây dựng 11 GW (10%)."
+   ],
+   "kho_khan": [
+    "Chu kỳ El Nino đạt đỉnh vào đầu năm 2027 gây khô hạn gay gắt, làm giảm mạnh sản lượng thủy điện tại các hồ chứa.",
+    "Rủi ro thiếu hụt công suất từ 4,200-5,600 MW năm 2027 tập trung tại miền Bắc do nguồn điện mới chậm tiến độ trong khi phụ tải tăng cao.",
+    "EVN giảm giá bán lẻ điện 2% từ tháng 11/2026 trong bối cảnh giá đầu vào nhiệt điện cao, tiềm ẩn rủi ro thắt chặt huy động và chậm thanh toán tiền điện."
+   ],
+   "tac_dong": [
+    "Nền nhiệt cả nước duy trì cao hơn 0.5-1.5 độ C so với trung bình nhiều năm do El Nino, đẩy nhu cầu tiêu thụ điện dân cư tăng đột biến.",
+    "Khung giá NLTT 2026 tăng 10-15% giúp bù đắp chi phí đầu tư gia tăng và kích thích dòng vốn tư nhân đổ vào các dự án mới.",
+    "Luật Điện lực sửa đổi đề xuất cơ chế phân bổ chi phí chưa tính đủ vào giá bán lẻ, hỗ trợ cải thiện tài chính cho EVN trong dài hạn."
+   ],
+   "trien_vong": [
+    "Nhu cầu điện thương phẩm giai đoạn 2025-2030 dự báo tăng trưởng kép 11.2% ở kịch bản cơ sở và 13.4% ở kịch bản cao nhờ kinh tế và trung tâm dữ liệu.",
+    "Các nhà máy nhiệt điện khí hiện hữu dự kiến chạy bổ sung nhiên liệu LNG để đáp ứng kế hoạch tăng trưởng sản lượng ~80% trong năm 2027.",
+    "Doanh nghiệp xây lắp điện (PC1, TV2) hưởng lợi lớn từ nhu cầu đầu tư lưới truyền tải giải tỏa công suất và thị trường tổng thầu EPC nhà máy NLTT."
+   ],
+   "du_an": [
+    "REE triển khai 376 MW điện gió: dự kiến COD Duyên Hải 2&3 (128 MW) cuối 2026-đầu 2027; hoàn thành Phú Cường 1A&1B (200 MW) vào Q4/27.",
+    "GEG COD ĐMT Đức Huệ 2 (49 MW) tháng 5/2026 theo cơ chế DPPA; dự kiến COD điện gió VPL2 Bến Tre cuối 2026; được duyệt thêm ĐMT Tân Phước 1 và Phong Điền 2.",
+    "PC1 khởi công ĐMT nổi Trung Thu (72 MW kèm BESS) trong Q3/26, dự kiến COD vào Q1/27; HDG phát triển 2 dự án điện gió Bình Gia và Phước Hữu giai đoạn 2027-28.",
+    "Nhiều dự án ĐMT lớn được chấp thuận/khởi công trong 2026: ĐMT Sơn La (800 MW), Ea Súp Thượng GĐ1 (452 MW), Dầu Tiếng 5 (450 MW)."
+   ],
+   "tin_moi": [
+    "NOAA công bố El Nino chính thức hình thành từ tháng 6/2026 và xác suất duy trì cao đến đầu năm 2027.",
+    "Bộ Công Thương ban hành khung giá phát điện NLTT năm 2026 trong tháng 11/2026 với mức giá tăng 10-15% so với năm 2025.",
+    "EVN thực hiện giảm 2% giá bán lẻ điện bình quân bắt đầu từ tháng 11/2026 nhằm kiểm soát lạm phát."
+   ],
+   "pages": 23,
+   "from": "pdf",
+   "chars": 33773,
+   "ai": true
+  },
+  "https://www.mbs.com.vn/nganh-ha-tang-khu-cong-nghiep-phat-trien-ha-tang-logistics-mo-ra-khong-gian-moi-cho-kcn/": {
+   "url": "https://www.mbs.com.vn/nganh-ha-tang-khu-cong-nghiep-phat-trien-ha-tang-logistics-mo-ra-khong-gian-moi-cho-kcn/",
+   "doc": "https://www.mbs.com.vn/nganh-ha-tang-khu-cong-nghiep-phat-trien-ha-tang-logistics-mo-ra-khong-gian-moi-cho-kcn/",
+   "done": "2026-12-15 03:53",
+   "v": 3,
+   "ket_luan": "Ngành KCN và Logistics đang ở vùng định giá chiết khấu sâu hấp dẫn; việc đẩy mạnh phát triển hạ tầng kết nối cảng biển, sân bay và cao tốc mở ra không gian mới đón dòng vốn FDI thế hệ mới.",
+   "y_chinh": [
+    "Định giá cổ phiếu KCN và Logistics ở vùng hấp dẫn, MBS khuyến nghị Khả quan với các mã lựa chọn gồm GMD, PHP, BCM, KBC và IDC.",
+    "Tại miền Bắc, sản lượng cảng Lạch Huyện 10T2026 tăng bứt phá 38.7% svck nhờ làn sóng FDI điện tử, bán dẫn; dự báo tiếp tục tăng 21.9% trong năm 2027F.",
+    "Mô hình tích hợp KCN - Logistics - FTZ (Khu thương mại tự do) kết nối cảng Lạch Huyện, Liên Chiểu và sân bay Gia Bình tạo chuỗi cung ứng khép kín tối ưu chi phí.",
+    "Khu vực phía Nam dịch chuyển không gian công nghiệp đa cực sang Bà Rịa - Vũng Tàu, Long An, Bình Phước nhờ Vành đai 3, cảng Cái Mép - Thị Vải và sân bay Long Thành."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": [
+     "Giá cổ phiếu ngành Logistics và KCN đang ở vùng chiết khấu sâu, thích hợp để mua tích lũy.",
+     "Mục tiêu giá MBS đưa ra cho các cổ phiếu: BCM 65,400 đồng/cp, KBC 35,800 đồng/cp, IDC 51,900 đồng/cp, GMD 51,600 đồng/cp và PHP 65,100 đồng/cp."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Dự báo sản lượng container qua Hải Phòng tăng trưởng +21.9% svck năm 2027F và +7.4% svck năm 2028F.",
+    "Sản lượng hàng hóa qua sân bay Nội Bài giai đoạn 2027-2028 dự kiến duy trì tăng trưởng ổn định quanh mức 8% và 7% svck."
+   ],
+   "hien_tai": [
+    "10T2026, sản lượng container qua Hải Phòng tăng 10.2% svck (Lạch Huyện tăng 38.7%), hàng hóa qua Nội Bài 9T2026 đạt 0.86 triệu tấn (+17.4% svck).",
+    "11T2026, FDI đăng ký mới miền Bắc tăng 83% svck; Hải Phòng đạt 2.4 tỷ USD (+45% svck), Bắc Ninh đạt gần 2.0 tỷ USD.",
+    "Tại phía Nam, sản lượng cụm cảng Cái Mép - Thị Vải 10T2026 tăng 13.5% svck nhờ đơn hàng xuất khẩu đi Mỹ và tàu mẹ cỡ lớn.",
+    "Đa số các cảng biển lớn và sân bay Nội Bài đều đang trong tình trạng khai thác vượt công suất thiết kế."
+   ],
+   "kho_khan": [
+    "Tắc nghẽn cảng khu vực châu Á kéo dài làm tăng thời gian tàu đợi trước cảng.",
+    "Hạ tầng cảng biển và hàng không (Nội Bài) chạm trần công suất thiết kế, gây áp lực chi phí lưu kho và logistics.",
+    "Mô hình FTZ đối mặt rào cản pháp lý chưa đồng bộ về hải quan, thuế, đất đai và khó khăn giải phóng mặt bằng.",
+    "Miền Trung thiếu hụt nguồn hàng container tương xứng quy mô cảng nước sâu do chủ yếu vẫn xuất khẩu hàng rời."
+   ],
+   "tac_dong": [
+    "Đẩy mạnh giải ngân đầu tư công với mục tiêu đạt 5,000 km đường bộ cao tốc và triển khai đường sắt tốc độ cao Bắc - Nam đến 2030.",
+    "Dòng vốn FDI điện tử, công nghệ cao và bán dẫn (Samsung, LG Innotek, Pegatron) mở rộng nhà máy tại miền Bắc.",
+    "Xu hướng chuyển đổi sang KCN xanh, sinh thái đáp ứng các điều kiện khắt khe về môi trường, phát thải và năng lượng."
+   ],
+   "trien_vong": [
+    "Hạ tầng logistics giúp lợi thế KCN chuyển từ khoảng cách địa lý sang năng lực kết nối đa phương thức đường bộ - cảng - sân bay.",
+    "Sân bay Gia Bình đi vào hoạt động (dự kiến Q4/2028-1H2029) sẽ giải tỏa áp lực cho Nội Bài, thúc đẩy logistics hàng không.",
+    "Miền Trung nổi lên như công xưởng chi phí tối ưu nhờ quỹ đất lớn và đề án liên kết Chu Lai - Dung Quất.",
+    "Hải Phòng và Bắc Ninh tiếp tục là tâm điểm thu hút thuê KCN, nhà xưởng/kho xây sẵn (RBF/RBW) giai đoạn 2026-2028."
+   ],
+   "du_an": [
+    "Mở rộng bến 7-12 cụm Lạch Huyện (thêm 3 triệu TEU/năm) và quy hoạch cảng Nam Đồ Sơn (42 triệu TEU/năm giai đoạn 2030-2040).",
+    "Đầu tư sân bay Gia Bình (công suất hàng hóa 1.6 triệu tấn/năm đến 2030) và đường sắt Lào Cai - Hà Nội - Hải Phòng (363 km).",
+    "Hải Phòng quy hoạch thành lập 33 KCN mới (~8,000 ha) và 2 KKT chuyên biệt đến 2050.",
+    "KBC triển khai KCN Tràng Duệ 3 (687 ha); IDC phát triển 200 ha tại Hải Phòng và 400 ha tại Ninh Bình; VSIP mở rộng chuỗi KCN Nghệ An."
+   ],
+   "tin_moi": [
+    "Hải Phòng và Thái Nguyên thu hút loạt dự án FDI lớn: Samsung (4.1 tỷ USD và 1.8 tỷ USD), LG Innotek (1 tỷ USD), Pegatron (0.8 tỷ USD).",
+    "Nghệ An thu hút dự án LNG Quỳnh Lập của SK trị giá 2.2 tỷ USD.",
+    "Đà Nẵng khai trương Trung tâm Logistics Viettel Post (8.6 ha) ngày 06/11/2026 và khởi công nâng cấp QL14D tháng 06/2026."
+   ],
+   "pages": 30,
+   "from": "pdf",
+   "chars": 31456,
+   "ai": true
   }
  },
- "updated": "03:50 15/12/2026"
+ "updated": "03:54 15/12/2026"
 }
