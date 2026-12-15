@@ -51968,10 +51968,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-15 17:58",
+   "done": "2026-12-16 03:21",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 7
+   "tries": 8
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52535,7 +52535,7 @@
   "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-thiet-yeu-dan-dat-chuoi-hien-dai-but-pha/": {
    "url": "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-thiet-yeu-dan-dat-chuoi-hien-dai-but-pha/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/NganhTieuDung_20261512.pdf",
-   "done": "2026-12-15 17:58",
+   "done": "2026-12-16 03:21",
    "v": 3,
    "ket_luan": "Trong 2027, chúng tôi dự báo doanh thu tạp hóa và dược phẩm dự báo tăng",
    "y_chinh": [
@@ -52596,5 +52596,5 @@
    "ai": false
   }
  },
- "updated": "18:04 15/12/2026"
+ "updated": "03:24 16/12/2026"
 }
