@@ -51968,10 +51968,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-15 14:56",
+   "done": "2026-12-15 17:58",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 6
+   "tries": 7
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52329,7 +52329,272 @@
    "from": "pdf",
    "chars": 34956,
    "ai": true
+  },
+  "https://www.mbs.com.vn/pc1-bcpt-vuot-qua-giai-doan-kho-khan/": {
+   "url": "https://www.mbs.com.vn/pc1-bcpt-vuot-qua-giai-doan-kho-khan/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/PC1_BCPT_20261215.pdf",
+   "done": "2026-12-15 17:55",
+   "v": 3,
+   "ket_luan": "Sau năm 2026 khó khăn do biến cố nhân sự và sụt giảm backlog xây lắp, PC1 dự kiến bước vào chu kỳ phục hồi mạnh mẽ trong giai đoạn 2027-2028 nhờ 115MW nguồn điện mới và đóng góp từ KCN Nomura 2.",
+   "y_chinh": [
+    "LN ròng Q4/26 ước giảm 57% svck từ nền cao, kéo cả năm 2026 giảm 23% svck xuống 806 tỷ đồng do mảng xây lắp suy yếu.",
+    "LN ròng giai đoạn 2027-2028 dự báo tăng trưởng mạnh mẽ lần lượt 45% và 27% svck nhờ động lực từ KCN Nomura 2 và các dự án điện mới.",
+    "Khuyến nghị Khả quan với giá mục tiêu 21,900 đồng/cp, tương ứng tiềm năng tăng giá 26% so với thị giá hiện tại.",
+    "Mức P/E hiện tại 7.5x nằm ở vùng đáy 2 năm sau khi cổ phiếu chiết khấu 35% từ đỉnh, phản ánh hầu hết các rủi ro năm 2026."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": 21900,
+    "gia_hien_tai": 17500,
+    "upside": 26.0,
+    "phuong_phap": "SOTP (EV/EBITDA, NPV, FCFF)",
+    "nhan_xet": [
+     "Giá mục tiêu 21,900 đồng/cp giảm 19% so với dự phóng trước do tăng tỷ lệ chiết khấu WACC và hạ dự phóng mảng xây lắp.",
+     "Cổ phiếu đã chiết khấu 35% từ đỉnh, định giá P/E 7.5x ở mức đáy 2 năm, phản ánh đầy đủ khó khăn của năm 2026."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "LN ròng 9T26 đạt 569 tỷ đồng (+14% svck); LN ròng Q4/26 ước đạt 237 tỷ đồng (-57% svck).",
+    "Năm 2026F: Doanh thu thuần ước đạt 9,867 tỷ đồng (-24.6% svck) và LN ròng đạt 806 tỷ đồng (-23.3% svck).",
+    "Năm 2027F: Doanh thu thuần dự báo 11,948 tỷ đồng (+21.1% svck) và LN ròng đạt 1,166 tỷ đồng (+44.7% svck).",
+    "Năm 2028F: Doanh thu thuần dự kiến 13,324 tỷ đồng (+11.5% svck) và LN ròng đạt 1,479 tỷ đồng (+26.9% svck)."
+   ],
+   "hien_tai": [
+    "Backlog xây lắp tính đến Q3/26 chỉ đạt khoảng 5,000 tỷ đồng, giảm mạnh so với mức trên 8,000 tỷ đồng ở Q4/25.",
+    "Mảng quặng Niken vận hành hiệu quả với biên LN gộp 9T26 tăng lên ~46% nhờ giá bán tăng và tối ưu hiệu suất.",
+    "Doanh nghiệp tích cực tái cấu trúc tài chính, thoái vốn công ty con thiếu hiệu quả để tập trung nguồn lực cốt lõi."
+   ],
+   "kho_khan": [
+    "Các sai phạm pháp lý của dàn lãnh đạo cũ tại dự án 500kV mạch 3 gây gián đoạn hoạt động và rủi ro uy tín đấu thầu.",
+    "Đội ngũ điều hành mới cần thêm thời gian để chứng minh năng lực và kinh nghiệm.",
+    "Pha El Nino kéo dài và dự kiến đạt đỉnh vào Q1/2027 làm sụt giảm sản lượng thủy điện.",
+    "Rủi ro pháp lý kéo dài làm chậm tiến độ triển khai và mở bán các dự án BĐS nhà ở."
+   ],
+   "tac_dong": [
+    "Áp lực đầu tư lưới và nguồn điện để tránh thiếu điện sẽ đẩy nhanh tốc độ giải ngân các dự án truyền tải của EVN.",
+    "Môi trường lãi suất tăng cao gây áp lực lên chi phí tài chính và WACC chiết khấu định giá.",
+    "Chính sách phát triển năng lượng tái tạo kỳ vọng tạo cú hích sôi động cho thị trường tổng thầu EPC từ năm 2027."
+   ],
+   "trien_vong": [
+    "Dự kiến tăng trưởng kép LN ròng đạt ~35% trong giai đoạn 2026-2028 nhờ điểm rơi từ các mảng kinh doanh mũi nhọn.",
+    "Mảng BĐS KCN trở thành động lực tăng trưởng lớn nhất khi Nomura 2 bắt đầu bàn giao.",
+    "Mảng xây lắp điện kỳ vọng hồi phục và duy trì tăng trưởng doanh thu trung bình 12%/năm giai đoạn 2026-2030."
+   ],
+   "du_an": [
+    "Vận hành ~115MW điện gồm thủy điện Thượng Hà (13MW), Bảo Lạc A (30MW) và ĐMT nổi Trung Thu (72MW, Q1/2027).",
+    "KCN Nomura 2 (200ha) đã xong 80ha GĐ1, cho thuê 24ha và bắt đầu bàn giao ghi nhận doanh thu từ 2027.",
+    "Western Pacific triển khai KCN Đồng Văn 5 (237ha, bàn giao từ Q1/2027) và KCN Yên Lư mở rộng (120ha, bàn giao cuối 2027).",
+    "Ký thêm ~1,000 tỷ đồng backlog EPC NLTT tại Philippines; hoãn đầu tư mở rộng nhà máy cột thép GĐ2."
+   ],
+   "tin_moi": [
+    "Kiện toàn ban điều hành từ tháng 7/2026: bầu bổ sung HĐQT mới và bổ nhiệm cán bộ quản lý cấp trung lên ban TGĐ.",
+    "Ghi nhận khoản thu nhập tài chính bất thường 120 tỷ đồng trong 9T26 nhờ thoái vốn công ty con CT2.",
+    "KCN Nomura 2 ký hợp đồng cho thuê 24ha với tập đoàn Rorze Nhật Bản trong Q4/26 với giá 190-200 USD/m2."
+   ],
+   "pages": 10,
+   "from": "pdf",
+   "chars": 37900,
+   "ai": true
+  },
+  "http://www.kbsec.com.vn/pic/Service/KBSV_TCB_Baocaocapnhat_122026.pdf": {
+   "url": "http://www.kbsec.com.vn/pic/Service/KBSV_TCB_Baocaocapnhat_122026.pdf",
+   "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_TCB_Baocaocapnhat_122026.pdf",
+   "done": "2026-12-15 17:55",
+   "v": 3,
+   "ket_luan": "KBSV duy trì khuyến nghị MUA cho TCB với giá mục tiêu 26,650 VNĐ/CP nhờ tăng trưởng tín dụng cao (18-19%) và NIM dự báo ổn định trong 2027 dù nợ xấu chịu áp lực ngắn hạn.",
+   "y_chinh": [
+    "Duy trì khuyến nghị MUA với giá mục tiêu 26,650 VNĐ/CP, tiềm năng tăng giá 26.9% so với giá đóng cửa 21,000 VNĐ/CP ngày 15/12/2026.",
+    "KQKD 3Q2026 lập kỷ lục với LNTT đạt 10,375 tỷ đồng (+25.8% YoY) và thu nhập lãi thuần đạt 11,700 tỷ đồng (+17.9% YoY).",
+    "Tăng trưởng tín dụng 2026F-2028F dự phóng duy trì ở mức cao 18-19% nhờ hưởng lợi từ chính sách nới hạn mức cho các dự án hạ tầng trọng điểm.",
+    "Chất lượng tài sản suy giảm khi NPL 3Q2026 tăng lên 1.27% (+19bps QoQ) và tỷ lệ bao phủ nợ xấu giảm còn 107.1%, thúc đẩy gia tăng trích lập dự phòng."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 26650,
+    "gia_hien_tai": 21000,
+    "upside": 26.9,
+    "phuong_phap": "P/B 50% + Chiết khấu lợi nhuận thặng dư 50%",
+    "nhan_xet": [
+     "P/B mục tiêu duy trì 1.5x phản ánh triển vọng tích cực về tăng trưởng tín dụng và lợi nhuận.",
+     "Định giá kết hợp chiết khấu lợi nhuận thặng dư (21,914 VNĐ/cp) và P/B (31,399 VNĐ/cp) với thời điểm định giá cuối 2027.",
+     "TCB đang giao dịch ở mức P/B 1.18x, thấp hơn mức trung bình 5 năm là 1.24x."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "3Q2026: Thu nhập lãi thuần đạt 11,700 tỷ đồng (+17.9% YoY), tổng TOI đạt 16,588 tỷ đồng (+16.5% YoY), LNTT đạt 10,375 tỷ đồng (+25.8% YoY).",
+    "Dự phóng cả năm 2026F: TOI đạt 61,147 tỷ đồng (+14.5% YoY), LNTT đạt 37,607 tỷ đồng (+15.6% YoY), LNST ngân hàng mẹ đạt 28,732 tỷ đồng (+13.6% YoY).",
+    "Dự phóng năm 2027F: TOI đạt 71,716 tỷ đồng (+17.3% YoY), LNTT đạt 44,140 tỷ đồng (+17.4% YoY), LNST ngân hàng mẹ đạt 34,429 tỷ đồng (+19.8% YoY)."
+   ],
+   "hien_tai": [
+    "Ngân hàng TMCP lớn thứ 2 với tổng tài sản đạt 1,192 nghìn tỷ đồng tính đến cuối năm 2025; tỷ trọng cho vay BĐS chiếm 60-70% tổng tín dụng.",
+    "Tăng trưởng tín dụng hợp nhất 9T2026 đạt 16.7% YTD, dẫn dắt bởi KHDN (+20% YTD) với mảng xây dựng tăng đột biến 153% YTD.",
+    "Dư nợ tín dụng các dự án hạ tầng chiếm khoảng 7% tổng dư nợ trên bảng cân đối.",
+    "Tỷ lệ CASA trong 3Q2026 suy giảm về mức 32.5% (-2.5 điểm % QoQ), NIM quý 3 phục hồi lên 3.80% (+10bps QoQ)."
+   ],
+   "kho_khan": [
+    "Chất lượng tài sản suy giảm trong 3Q2026: Nợ nhóm 3 và nhóm 4 tăng lần lượt 131.6% và 30.5% QoQ, nợ nhóm 2 tăng 35.5% QoQ lên 0.88%.",
+    "Tỷ lệ bao phủ nợ xấu sụt giảm mạnh từ 125.6% ở Q2/2026 xuống 107.1% trong Q3/2026 do áp lực lãi suất cao.",
+    "Chi phí vốn chịu áp lực trong 4Q2026 do độ trễ tái định giá các khoản tiền gửi có kỳ hạn.",
+    "Mảng ngân hàng đầu tư kém khả quan do biên lợi nhuận phân phối trái phiếu thu hẹp trong môi trường lãi suất cao."
+   ],
+   "tac_dong": [
+    "Chính sách nới tín dụng đối với dự án hạ tầng trọng điểm giúp các khoản vay được loại trừ khỏi hạn mức tín dụng chung.",
+    "Định hướng của NHNN về giảm mặt bằng lãi suất cho vay hỗ trợ nền kinh tế hạn chế khả năng mở rộng lợi suất tài sản.",
+    "Chiến lược Originate-to-Distribute phân phối khoản vay hạ tầng giúp giảm áp lực vốn trên bảng cân đối.",
+    "Thu hồi gốc và lãi từ chính sách Flexible Pricing tập trung trong giai đoạn 2027F-2028F hỗ trợ NIM."
+   ],
+   "trien_vong": [
+    "Tăng trưởng tín dụng 2026F-2028F kỳ vọng duy trì mức cao 18-19%/năm nhờ lợi thế tiếp cận dự án hạ tầng từ Vingroup, Masterise.",
+    "NIM năm 2026 ước đạt 3.62% (-11bps YoY) và dự báo duy trì ổn định ở mức 3.62% trong năm 2027F nhờ lợi thế CASA và chi phí vốn hạ nhiệt.",
+    "Tỷ lệ nợ xấu dự phóng kiểm soát ở mức 1.2% và ngân hàng sẽ tăng trích lập dự phòng từ 4Q2026 để giữ bộ đệm trên 100%."
+   ],
+   "du_an": [
+    "Tập trung tài trợ các dự án xây dựng hạ tầng trọng điểm thông qua quan hệ chiến lược với Vingroup và Masterise."
+   ],
+   "tin_moi": [
+    "Ngân hàng được nâng xếp hạng tín nhiệm quốc tế trong năm 2026, hỗ trợ tiếp cận nguồn vốn ngoại thuận lợi hơn."
+   ],
+   "pages": 10,
+   "from": "pdf",
+   "chars": 25167,
+   "ai": true
+  },
+  "https://www.mbs.com.vn/nganh-bat-dong-san-xay-dung-dong-luc-tang-truong-den-tu-dau-tu-ha-tang/": {
+   "url": "https://www.mbs.com.vn/nganh-bat-dong-san-xay-dung-dong-luc-tang-truong-den-tu-dau-tu-ha-tang/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/NganhXaydunghatang_20261215.pdf",
+   "done": "2026-12-15 17:58",
+   "v": 3,
+   "ket_luan": "MBS đánh giá Khả quan đối với ngành Bất động sản và Xây dựng nhờ chu kỳ đầu tư công 2026-2030 bùng nổ, dù thị trường BĐS năm 2027 vẫn trầm lắng trước khi khởi sắc từ 2028.",
+   "y_chinh": [
+    "Vốn đầu tư công giai đoạn 2026-2030 dự kiến đạt 8,22 triệu tỷ đồng (+73% svck trước) cùng 3 triệu tỷ đồng vốn PPP, trọng tâm là hạ tầng đường sắt.",
+    "Ngành xây lắp dự báo tăng trưởng 10-12%/năm giai đoạn 2027-2030, backlog toàn ngành ước tăng 15% svck.",
+    "Ngành thép hưởng lợi lớn với sản lượng tiêu thụ 2027 dự báo tăng 12% svck và lợi nhuận ròng toàn ngành tăng trưởng 20% svck.",
+    "Thị trường BĐS năm 2027 tiếp tục trầm lắng do lãi suất cao, kỳ vọng bứt phá từ năm 2028 nhờ hoàn thiện hạ tầng và mô hình TOD."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": 20000.0,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": [
+     "Khuyến nghị Khả quan cho ngành nhưng mức độ hưởng lợi phân hóa mạnh, tập trung vào doanh nghiệp tham gia hạ tầng trọng điểm.",
+     "Ưu tiên doanh nghiệp đầu ngành, hưởng lợi từ chu kỳ 2027-2030 và có đòn bẩy tài chính thấp.",
+     "Cổ phiếu lựa chọn: VHM (mục tiêu 74.300 đồng), VRE (30.000 đồng), HPG (32.000 đồng) và CTD (85.000 đồng)."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Giải ngân đầu tư công dự báo tăng trưởng 10% trong năm 2026 và 12% svck trong năm 2027.",
+    "Ngành xây dựng dự báo tăng trưởng 10% giai đoạn 2027-2030; biên lợi nhuận gộp toàn ngành phục hồi khoảng 0,3 điểm %.",
+    "Ngành thép dự kiến ghi nhận lợi nhuận ròng tăng 20% svck trong năm 2027 nhờ sản lượng tăng 12% và biên gộp tăng 0,5 điểm %."
+   ],
+   "hien_tai": [
+    "Trong 9T2026, lượng giao dịch đất nền giảm 23% svck (hơn 251.500 nền); giao dịch chung cư và nhà ở riêng lẻ giảm 20% svck (80.200 căn).",
+    "Hàng tồn kho BĐS tính đến cuối Q3/2026 tăng 60% so với đầu năm, đạt gần 5.200 sản phẩm.",
+    "Lãi suất huy động neo cao ở mức 7,0% - 8,5% (tăng 1 - 1,5 điểm % svck) làm suy giảm sức mua nhà.",
+    "Tỷ lệ hấp thụ thấp tầng tại Hà Nội giảm sâu về 33%; tại TP.HCM tỷ lệ hấp thụ giảm về 70%."
+   ],
+   "kho_khan": [
+    "Mặt bằng lãi suất trong nước và quốc tế neo cao kìm hãm thanh khoản và khả năng chi trả của người mua BĐS.",
+    "Hạ tầng giao thông chưa hoàn thiện trong ngắn hạn khiến tỷ suất sinh lời cho thuê BĐS tiếp tục ở mức thấp.",
+    "Thị trường BĐS chịu áp lực dư cung phân khúc cao cấp và lượng hàng tồn kho tăng mạnh."
+   ],
+   "tac_dong": [
+    "Chính sách tài khóa và đẩy mạnh giải ngân đầu tư công trở thành động lực tăng trưởng vĩ mô chính.",
+    "Luật Thủ Đô và Luật Đô thị đặc biệt ban hành năm 2026 giúp rút ngắn thủ tục phê duyệt dự án.",
+    "Giá các vật liệu cát, đá xây dựng có xu hướng hạ nhiệt hỗ trợ biên lợi nhuận ngành xây lắp.",
+    "Áp lực cạnh tranh từ thép Trung Quốc hạ nhiệt giúp cải thiện giá bán và biên lợi nhuận thép trong nước."
+   ],
+   "trien_vong": [
+    "Chu kỳ đầu tư công 2026-2030 tập trung phát triển mạng lưới đường sắt, tái thiết đô thị và tăng cường liên kết vùng.",
+    "Các dự án khu đô thị mô hình TOD xung quanh hệ thống metro sẽ dẫn dắt sự phục hồi của BĐS từ năm 2028.",
+    "Khu vực Thủ Thiêm, Cần Giờ (TP.HCM) và Đông - Tây Hà Nội hưởng lợi trực tiếp từ quy hoạch giao thông mới.",
+    "Nhu cầu sản phẩm thép chất lượng cao như thép ray sẽ tăng đột biến khi các tuyến đường sắt thi công hoàn thiện."
+   ],
+   "du_an": [
+    "Đường sắt tốc độ cao Bắc - Nam (TMĐT 1,71 triệu tỷ đồng, phấn đấu khởi công tháng 12/2027).",
+    "Đường sắt Lào Cai - Hà Nội - Hải Phòng (TMĐT 289.339 tỷ đồng, phấn đấu khởi công đầu năm 2027).",
+    "5 tuyến metro Hà Nội (TMĐT 1,08 triệu tỷ đồng) và Metro Bến Thành - Cần Giờ (TMĐT 102.430 tỷ đồng).",
+    "Trục đại lộ cảnh quan sông Hồng (TMĐT 736.963 tỷ đồng) và Khu phức hợp Olympic Hà Nội (TMĐT 1,22 triệu tỷ đồng)."
+   ],
+   "tin_moi": [
+    "Quốc hội khóa XV thống nhất mục tiêu tăng trưởng kinh tế từ 10% trở lên cho giai đoạn 2026-2030.",
+    "Cảng HKQT Gia Bình và mở rộng Cảng HKQT Phú Quốc được đẩy nhanh tiến độ nhằm phục vụ sự kiện APEC 2027."
+   ],
+   "pages": 41,
+   "from": "pdf",
+   "chars": 30233,
+   "ai": true
+  },
+  "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-thiet-yeu-dan-dat-chuoi-hien-dai-but-pha/": {
+   "url": "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-thiet-yeu-dan-dat-chuoi-hien-dai-but-pha/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/NganhTieuDung_20261512.pdf",
+   "done": "2026-12-15 17:58",
+   "v": 3,
+   "ket_luan": "Trong 2027, chúng tôi dự báo doanh thu tạp hóa và dược phẩm dự báo tăng",
+   "y_chinh": [
+    "Trong 11T/26, doanh thu bán lẻhàng hóa ước tăng ~15% svck và tương đương 8%",
+    "Bù lại, các chính sách hỗ trợ như 1) giảm các loại thuế đối với xăng",
+    "phá với LNST tăng ~20% svck trong 2027, nhờ tăng trưởng của mảng cốt lõi và",
+    "2027 do triển vọng kém lạc quan của các mảng không thiết yếu/cốt lõi."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": "P/E",
+    "nhan_xet": [
+     "định giá hấp dẫn với P/E thấp hơn tốc độ tăng",
+     "Dựa vào tiềm năng tăng trưởng của mảng tiêu dùng thiết yếu và định giá, chúng tôi lựa chọn MWG, FRT và QNS"
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Trong 11T/26, doanh thu bán lẻhàng hóa ước tăng ~15% svck và tương đương 8%",
+    "biểu là chuỗi điện tử (doanh thu tăng 30% svck) và mua xe máy/oto.",
+    "phá với LNST tăng ~20% svck trong 2027, nhờ tăng trưởng của mảng cốt lõi và"
+   ],
+   "hien_tai": [
+    "DMX tiếp tục là doanh nghiệp dẫn đầu và cải thiện thị phần với lợi thế quy mô (gấp gần 5 lần đối thủ gần nhất), chất lượng dịch vụ vượt trội, cho phép chuỗi",
+    "cấp dịch vụ bán lẻ vượt trội và mở rộng quy mô giúp chiếm thị phần từ kênh truyền thống."
+   ],
+   "kho_khan": [
+    "cửa hàng hiện hữu và mở rộng chậm hơn do độ phủ đã cao; tăng trưởng doanh số cửa hàng cũ (SSSG) đạt 7–12%, cao hơn đáng kể so với BHX (3–5%).",
+    "Dù vậy, rủi ro cạnh tranh tăng cao ảnh hưởng đến hiệu quả lợi nhuận của Long Châu vẫn hạn chế trong ngắn hạn.",
+    "Nhìn chung, thị trường bán lẻ tiêu dùng vẫn tăng trưởng chậm và vừa phải trong bối cảnh lạm phát cao hạn chế"
+   ],
+   "tac_dong": [
+    "Bù lại, các chính sách hỗ trợ như 1) giảm các loại thuế đối với xăng",
+    "Nhu cầu thay thế sản phẩm là yếu tố hỗ trợ, với 60% người dùng cho biết thay thế sản phẩm hiện hữu trong vòng 3–5 năm, theo Cốc Cốc.",
+    "dầu, giảm thuế thu nhập cho hộ kinh doanh và cải cách thị trường sẽ hỗ trợ thị trường bán lẻ tiêu dùng."
+   ],
+   "trien_vong": [
+    "Chúng tôi dự báo đà mở mới sẽ tiếp diễn trong năm 2027 với quy mô tăng trưởng hai chữ số ở cả hai chuỗi, hưởng lợi từ xu hướng tiêu dùng hiện đại.",
+    "Trong 2027, chúng tôi dự báo doanh thu tạp hóa và dược phẩm dự báo tăng",
+    "doanh số đi ngang, nhưng hiệu quả kinh doanh phục hồi từ 2027 sau giai đoạn tái"
+   ],
+   "du_an": [
+    "Trong 2026, BHX đã đạt 4.7 nghìn cửa hàng (+85% so với cuối năm 2025), trong đó điểm nhấn là mở rộng mạnh mẽ ở miền Bắc và miền Trung - khu vực mà",
+    "chuỗi còn nhiều dư địa mở rộng, với doanh số khu vực này thấp hơn (quanh 1 tỷ đồng/tháng, so với 1.8–2.2 tỷ đồng/tháng ở miền Nam), nhưng vẫn đem lại hiệu",
+    "Ở nhóm hàng tiêu dùng, cao cấp hóa sản phẩm và xây dựng thương"
+   ],
+   "tin_moi": [
+    "với doanh nghiệp niêm yết vốn chỉ kinh doanh hàng hóa đạt chuẩn nguồn gốc và chính hãng."
+   ],
+   "diem_xu_huong": 31,
+   "pages": 33,
+   "from": "pdf",
+   "chars": 29231,
+   "ai": false
   }
  },
- "updated": "17:25 15/12/2026"
+ "updated": "18:04 15/12/2026"
 }
