@@ -51929,10 +51929,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-15 09:47",
+   "done": "2026-12-15 12:47",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 4
+   "tries": 5
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52145,7 +52145,152 @@
    "from": "pdf",
    "chars": 31456,
    "ai": true
+  },
+  "https://www.ssi.com.vn/en/organization-customer/research-center/download/idc-vn-outperform-tp-vnd-41600-positive-leasing-demand-outlook-for-2027": {
+   "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/idc-vn-outperform-tp-vnd-41600-positive-leasing-demand-outlook-for-2027",
+   "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/idc-vn-outperform-tp-vnd-41600-positive-leasing-demand-outlook-for-2027",
+   "done": "2026-12-15 12:46",
+   "v": 3,
+   "error": "trang cần đăng nhập / chạy JavaScript",
+   "tries": 1
+  },
+  "https://www.vbse.vn/wp-content/uploads/2026/12/Bao-cao-phan-tich-HPG.pdf": {
+   "url": "https://www.vbse.vn/wp-content/uploads/2026/12/Bao-cao-phan-tich-HPG.pdf",
+   "doc": "https://www.vbse.vn/wp-content/uploads/2026/12/Bao-cao-phan-tich-HPG.pdf",
+   "done": "2026-12-15 12:47",
+   "v": 3,
+   "ket_luan": "VBSE khuyến nghị Khả quan với HPG ở giá mục tiêu 22.600 đồng/cp nhờ Dung Quất 2 chạy tối đa công suất giúp lợi nhuận bứt phá và định giá P/B ở vùng đáy lịch sử.",
+   "y_chinh": [
+    "Lũy kế 9T/2026, doanh thu đạt 170.274 tỷ đồng (+54,9% yoy) và LNST đạt 23.746 tỷ đồng (+104,2% yoy), vượt 8% kế hoạch lợi nhuận cả năm.",
+    "Dung Quất 2 vận hành trên 100% công suất, thúc đẩy sản lượng thép Q3/2026 đạt 3,8 triệu tấn, riêng HRC vượt 2 triệu tấn (+64% yoy).",
+    "Biên lợi nhuận gộp Q3/2026 mở rộng lên 19,2% nhờ chi phí quặng sắt, than cốc giảm sâu và tận dụng tồn kho giá rẻ.",
+    "Định giá hấp dẫn với P/B 1,15 lần, thuộc nhóm thấp nhất kể từ năm 2009, trong khi ROE TTM tăng mạnh lên 19,7%."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": 22600,
+    "gia_hien_tai": 20200,
+    "upside": 11.9,
+    "phuong_phap": "P/E 33,3% + P/B 33,3% + EV/EBITDA 33,3%",
+    "nhan_xet": [
+     "Giá mục tiêu 22.600 đồng/cp tương ứng P/E dự phóng 2027 là 6,4 lần và P/B dự phóng là 1,23 lần.",
+     "Thị giá hiện tại tương ứng P/B 1,15 lần và P/E TTM 6,2 lần, thấp hơn đáng kể so với trung bình lịch sử.",
+     "Mức định giá hiện tại đã chiết khấu cho rủi ro giá than cốc cao và biên gộp thu hẹp."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "9T/2026: Doanh thu thuần 170.274 tỷ đồng (+54,9% yoy), LNST 23.746 tỷ đồng (+104,2% yoy), LNST lõi khoảng 19.900 tỷ đồng (+71% yoy).",
+    "Dự phóng Q4/2026: Doanh thu 60.500 tỷ đồng (+31% yoy), LNST 6.250 tỷ đồng (+61% yoy, -24% qoq).",
+    "Dự phóng cả năm 2026F: Doanh thu 230.774 tỷ đồng (+47,8% yoy), LNST 29.996 tỷ đồng (+93,3% yoy).",
+    "Dự phóng năm 2027F: Doanh thu 247.000 tỷ đồng (+7,0% yoy), LNST 29.900 tỷ đồng (-0,3% yoy, LNST lõi tăng 14%)."
+   ],
+   "hien_tai": [
+    "Thị phần thép xây dựng dẫn đầu cả nước với 35%; thị phần HRC đạt 42,5% trong Q3/2026.",
+    "Dư nợ vay tại 30/9/2026 đạt 105.737 tỷ đồng, tỷ lệ nợ vay/VCSH ở mức 0,71 lần; nợ ròng 59.610 tỷ đồng.",
+    "Tiền và đầu tư tài chính ngắn hạn đạt 46.127 tỷ đồng; tồn kho giảm còn 46.949 tỷ đồng.",
+    "Dòng tiền kinh doanh 9T/2026 đạt 20.936 tỷ đồng (gấp 2,4 lần yoy); dòng tiền tự do chuyển dương 6.329 tỷ đồng."
+   ],
+   "kho_khan": [
+    "Giá than cốc (HCC) tăng cao lên 247 - 277 USD/tấn do gián đoạn nguồn cung từ Trung Quốc và Úc.",
+    "Biên lợi nhuận gộp chịu áp lực thu hẹp từ Q4/2026 khi nguồn tồn kho nguyên liệu giá thấp cạn dần.",
+    "Chi phí lãi vay 9T/2026 tăng 146% yoy lên 4.627 tỷ đồng sau khi Dung Quất 2 đi vào hoạt động.",
+    "Rủi ro thuế phòng vệ thương mại tại Mỹ và áp lực cạnh tranh từ các dự án thép mới."
+   ],
+   "tac_dong": [
+    "Thuế chống bán phá giá và chống lẩn tránh đối với HRC Trung Quốc (23,10% - 27,83%) có hiệu lực đến 05/07/2030 giúp bảo vệ thị phần.",
+    "Giải ngân vốn đầu tư công tăng tốc hỗ trợ nhu cầu tiêu thụ thép xây dựng.",
+    "Chênh lệch giá HRC và chi phí nguyên liệu thu hẹp 57% qoq xuống 42 USD/tấn trong Q3/2026."
+   ],
+   "trien_vong": [
+    "Sản lượng tiếp tục tăng trưởng khi Dung Quất 2 duy trì công suất tối đa và nâng tổng công suất thép thô lên 18 triệu tấn/năm từ 2027.",
+    "Động lực dài hạn từ nhu cầu thép ray cho tuyến đường sắt tốc độ cao Bắc - Nam và các dự án hạ tầng lớn.",
+    "Biên lợi nhuận gộp Q4/2026 và năm 2027 dự kiến hạ nhiệt về quanh mức 17,8%."
+   ],
+   "du_an": [
+    "KLH Dung Quất 2 (100.000 tỷ đồng): Vận hành trên 100% công suất từ Q3/2026.",
+    "Nhà máy ray & thép đặc biệt Dung Quất (700.000 tấn/năm): Đạt 70% tiến độ, dự kiến ra sản phẩm ray đường sắt cao tốc Q1/2027.",
+    "Nhà máy thép lò điện tại Long An (700.000 tấn/năm): Bổ sung công suất vào cuối 2026 - 2027.",
+    "Đề xuất dừng nghiên cứu dự án KLH gang thép Phú Yên (86.000 tỷ đồng, 6 triệu tấn/năm) để linh hoạt nguồn vốn."
+   ],
+   "tin_moi": [
+    "Ghi nhận lợi nhuận đột biến từ dự án bất động sản Phố Nối vào Q1/2026, đóng góp vào doanh thu tài chính 9T đạt 7.743 tỷ đồng."
+   ],
+   "pages": 8,
+   "from": "pdf",
+   "chars": 21498,
+   "ai": true
+  },
+  "https://masvn.com/api/attachment/file/1797305977391-PVS_Update_Dec2026_VN.pdf": {
+   "url": "https://masvn.com/api/attachment/file/1797305977391-PVS_Update_Dec2026_VN.pdf",
+   "doc": "https://masvn.com/api/attachment/file/1797305977391-PVS_Update_Dec2026_VN.pdf",
+   "done": "2026-12-15 12:46",
+   "v": 3,
+   "ket_luan": "MAS duy trì khuyến nghị MUA cổ phiếu PVS với giá mục tiêu 42,600 đồng/cp nhờ triển vọng mở rộng chu kỳ đầu tư thượng nguồn và backlog M&C dồi dào trong giai đoạn 2026–2028.",
+   "y_chinh": [
+    "Duy trì khuyến nghị MUA nhưng hạ giá mục tiêu 7% xuống 42,600 đồng/cp do tăng giả định WACC lên 12%.",
+    "Nâng dự phóng CAGR doanh thu và lợi nhuận ròng giai đoạn 2026–2028F lên lần lượt 23% và 9% (lợi nhuận cốt lõi +20%/năm).",
+    "Backlog M&C bứt phá nhờ các dự án lớn trong và ngoài nước như Lô B, Sư Tử Trắng 2B, Maydan Mahzam và Cá Voi Xanh.",
+    "Định giá hấp dẫn với P/E trailing 7.8 lần và nắm giữ lượng tiền mặt ròng 15,700 tỷ đồng (95% vốn hóa) tại Q3/2026."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 42600,
+    "gia_hien_tai": 26400,
+    "upside": 61.0,
+    "phuong_phap": "DCF",
+    "nhan_xet": [
+     "Hạ giá mục tiêu 7% do WACC tăng lên 12% (từ 10%), bù trừ việc nâng dự phóng LN 2026F và chuyển định giá sang 2027.",
+     "PVS đang giao dịch ở TTM P/E 7.8 lần, thấp hơn 54% so với bình quân 5 năm và tiệm cận mức đáy lịch sử.",
+     "P/E forward 2026F/2027F hấp dẫn ở mức 7.6/7.5 lần.",
+     "Lượng tiền ròng 15,700 tỷ đồng tại Q3/2026 tạo biên an toàn rất lớn cho định giá cổ phiếu."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Dự phóng 2026F: Doanh thu 39,563 tỷ đồng (+21% svck), LN ròng 2,130 tỷ đồng (+15% svck) nhờ thu nhập bồi thường Formosa 4.",
+    "Dự phóng 2027F: Doanh thu 48,365 tỷ đồng (+22% svck), LN ròng 2,173 tỷ đồng (+2% svck; LN cốt lõi tăng 24% svck).",
+    "Dự phóng 2028F: Doanh thu đạt 59,997 tỷ đồng (+24% svck), LN ròng đạt 2,537 tỷ đồng (+17% svck).",
+    "Sau 9T26, PVS đã hoàn thành 70% dự phóng doanh thu và 59% dự phóng lợi nhuận ròng cả năm 2026F."
+   ],
+   "hien_tai": [
+    "Lượng tiền mặt ròng đạt khoảng 15,700 tỷ đồng cuối Q3/2026, tương đương 95% vốn hóa thị trường.",
+    "Sản lượng khai thác dầu thô nội địa 9T26 tăng 10% svck, đảo chiều xu hướng suy giảm kéo dài 11 năm.",
+    "Dự án Lô B đã ghi nhận lũy kế 72% giá trị doanh thu tính đến hết tháng 9/2026."
+   ],
+   "kho_khan": [
+    "Dự phóng lợi nhuận từ liên doanh FSO/FPSO bị điều chỉnh giảm 11-12%/năm do biên lợi nhuận thực tế giảm.",
+    "Tiến độ ghi nhận khoảng 166 triệu USD doanh thu từ dự án Lô B bị dời sang năm 2027.",
+    "Lợi nhuận ròng 2027F tăng trưởng chậm (+2% svck) do mức nền 2026 cao từ thu nhập bồi thường bất thường."
+   ],
+   "tac_dong": [
+    "Nghị quyết 70-NQ/TW và 79-NQ/TW đặt trọng tâm tự chủ năng lượng, củng cố vị thế dẫn dắt đầu tư của PVN.",
+    "Luật Dầu khí số 10/2026/QH16 phân cấp thẩm quyền phê duyệt mỏ cho PVN từ 01/03/2027, giúp rút ngắn thời gian triển khai.",
+    "Quy hoạch điện 8 điều chỉnh ưu tiên nhiệt điện khí, bảo đảm đầu ra cho các chuỗi khí Lô B và Cá Voi Xanh."
+   ],
+   "trien_vong": [
+    "PVN dự kiến đầu tư 14.2 tỷ USD cho E&P giai đoạn 2026–2030 (gấp 2.3 lần giai đoạn trước); PVEP tăng chi tiêu gấp 4 lần.",
+    "PVS đặt mục tiêu tổng doanh thu 2026–2030 đạt 180,000–220,000 tỷ đồng, hướng tới mốc 60,000 tỷ đồng vào 2030.",
+    "Mảng M&C điện gió ngoài khơi tăng tốc mạnh, dự kiến chiếm 36% tổng doanh thu M&C năm 2027F."
+   ],
+   "du_an": [
+    "Maydan Mahzam (Qatar): Nhận Thư trao thầu LoA gói EPIC-1 trị giá ước tính 1.25 tỷ USD cho giai đoạn 2027–2030.",
+    "Cá Voi Xanh: Dự kiến khởi động lại Q4/2026 (Petronas điều hành), phần việc PVS ước đạt 1.2 tỷ USD giai đoạn 2028–2030.",
+    "Chuỗi dự án nội địa: Sư Tử Trắng 2B (250 triệu USD), Nam Du – U Minh (200 triệu USD), Khánh Mỹ – Đầm Dơi.",
+    "Dự án Lô B: Tiếp tục ghi nhận phần còn lại trong 2026–2027F để đón dòng khí đầu tiên vào Q3/2027."
+   ],
+   "tin_moi": [
+    "PVS nhận Thư trao thầu (LoA) cho gói thầu Maydan Mahzam EPIC-1 tại Qatar trị giá 1.25 tỷ USD.",
+    "Petronas chính thức thay thế ExxonMobil làm nhà điều hành dự án Cá Voi Xanh từ tháng 11/2026.",
+    "Ghi nhận khoản bồi thường Formosa 4 khoảng 455 tỷ đồng vào lợi nhuận năm 2026."
+   ],
+   "pages": 10,
+   "from": "pdf",
+   "chars": 34956,
+   "ai": true
   }
  },
- "updated": "09:48 15/12/2026"
+ "updated": "12:51 15/12/2026"
 }
