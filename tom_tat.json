@@ -52256,10 +52256,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-17 02:13",
+   "done": "2026-12-17 04:52",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 18
+   "tries": 19
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -53144,5 +53144,5 @@
    "ai": true
   }
  },
- "updated": "02:13 17/12/2026"
+ "updated": "04:52 17/12/2026"
 }
