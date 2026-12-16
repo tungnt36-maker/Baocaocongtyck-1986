@@ -52098,10 +52098,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-16 05:10",
+   "done": "2026-12-16 07:24",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 9
+   "tries": 10
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52665,65 +52665,69 @@
   "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-thiet-yeu-dan-dat-chuoi-hien-dai-but-pha/": {
    "url": "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-thiet-yeu-dan-dat-chuoi-hien-dai-but-pha/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/NganhTieuDung_20261512.pdf",
-   "done": "2026-12-16 05:31",
+   "done": "2026-12-16 07:24",
    "v": 3,
-   "ket_luan": "Trong 2027, chúng tôi dự báo doanh thu tạp hóa và dược phẩm dự báo tăng",
+   "ket_luan": "MBS khuyến nghị Khả quan cho ngành tiêu dùng bán lẻ năm 2027 với dự báo LNST toàn ngành tăng 20% svck. Động lực chính đến từ nhóm hàng thiết yếu và sự bứt phá thị phần của các chuỗi bán lẻ hiện đại.",
    "y_chinh": [
-    "Trong 11T/26, doanh thu bán lẻhàng hóa ước tăng ~15% svck và tương đương 8%",
-    "Bù lại, các chính sách hỗ trợ như 1) giảm các loại thuế đối với xăng",
-    "phá với LNST tăng ~20% svck trong 2027, nhờ tăng trưởng của mảng cốt lõi và",
-    "2027 do triển vọng kém lạc quan của các mảng không thiết yếu/cốt lõi."
+    "Doanh thu toàn ngành bán lẻ năm 2027 dự báo tăng trưởng trên 10%, LNST tăng 20% svck nhờ nền tảng dân số vàng.",
+    "Chuỗi tạp hóa và dược phẩm hiện đại tiếp tục bứt phá giành thị phần, doanh thu 2027 dự báo tăng lần lượt 39% và 24% svck.",
+    "Bán lẻ điện máy ICT-CE giảm tốc tăng trưởng doanh thu còn 11% svck do chịu áp lực lãi suất cao và rủi ro tồn kho lớn.",
+    "Chính sách xóa bỏ thuế khoán và siết quản lý hàng hóa TMĐT tạo lợi thế cạnh tranh vượt trội cho các chuỗi bán lẻ lớn niêm yết."
    ],
    "dinh_gia": {
-    "khuyen_nghi": null,
+    "khuyen_nghi": "Khả quan",
     "gia_muc_tieu": null,
     "gia_hien_tai": null,
     "upside": null,
     "phuong_phap": "P/E",
     "nhan_xet": [
-     "định giá hấp dẫn với P/E thấp hơn tốc độ tăng",
-     "Dựa vào tiềm năng tăng trưởng của mảng tiêu dùng thiết yếu và định giá, chúng tôi lựa chọn MWG, FRT và QNS"
+     "Định giá ngành hấp dẫn với các cổ phiếu lựa chọn có P/E thấp hơn tốc độ tăng trưởng (PEG dưới 1).",
+     "MBS đưa ra giá mục tiêu cho các cổ phiếu khuyến nghị hàng đầu gồm: MWG (109,200 đồng/cp), FRT (204,100 đồng/cp) và QNS (58,000 đồng/cp)."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Trong 11T/26, doanh thu bán lẻhàng hóa ước tăng ~15% svck và tương đương 8%",
-    "biểu là chuỗi điện tử (doanh thu tăng 30% svck) và mua xe máy/oto.",
-    "phá với LNST tăng ~20% svck trong 2027, nhờ tăng trưởng của mảng cốt lõi và"
+    "LNST toàn ngành tiêu dùng bán lẻ dự phóng tăng trưởng 20% svck trong năm 2027.",
+    "BHX dự phóng LNST đạt 2,051 tỷ đồng năm 2026 và 3,299 tỷ đồng năm 2027; WinMart dự kiến LNST tăng 39%/52% trong 2026/2027.",
+    "FRT duy trì tăng trưởng LNST cao nhất ngành; QNS và MCH dự báo LNST năm 2027 tăng bứt phá khoảng 20% svck.",
+    "Doanh thu chuỗi tạp hóa và dược phẩm 2027 dự báo tăng lần lượt 39% và 24% svck; bán lẻ điện máy giảm tốc về mức 11% svck."
    ],
    "hien_tai": [
-    "DMX tiếp tục là doanh nghiệp dẫn đầu và cải thiện thị phần với lợi thế quy mô (gấp gần 5 lần đối thủ gần nhất), chất lượng dịch vụ vượt trội, cho phép chuỗi",
-    "cấp dịch vụ bán lẻ vượt trội và mở rộng quy mô giúp chiếm thị phần từ kênh truyền thống."
+    "11T/2026 doanh thu bán lẻ hàng hóa ước tăng ~15% svck (tăng 8% nếu loại trừ lạm phát).",
+    "Kênh bán lẻ hiện đại mới chỉ chiếm khoảng 25–27% thị trường Việt Nam (chuỗi hiện đại chiếm 13–15%), thấp hơn nhiều so với khu vực.",
+    "Quy mô BHX đạt 4,700 cửa hàng năm 2026 (+85% so với cuối 2025); tỷ lệ doanh thu bán trả góp của DMX đạt ~39% sau 11T/2026."
    ],
    "kho_khan": [
-    "cửa hàng hiện hữu và mở rộng chậm hơn do độ phủ đã cao; tăng trưởng doanh số cửa hàng cũ (SSSG) đạt 7–12%, cao hơn đáng kể so với BHX (3–5%).",
-    "Dù vậy, rủi ro cạnh tranh tăng cao ảnh hưởng đến hiệu quả lợi nhuận của Long Châu vẫn hạn chế trong ngắn hạn.",
-    "Nhìn chung, thị trường bán lẻ tiêu dùng vẫn tăng trưởng chậm và vừa phải trong bối cảnh lạm phát cao hạn chế"
+    "Lãi suất neo cao do cầu vốn thắt chặt chi tiêu tiêu dùng không thiết yếu và kéo theo thị trường bất động sản trầm lắng.",
+    "Chuỗi ICT-CE tiềm ẩn rủi ro khi tồn kho/cửa hàng ở mức cao tương đương năm 2022 và giá chip nhớ tăng cao do AI.",
+    "Kinh tế toàn cầu bất ổn, xung đột kéo dài và rào cản bảo hộ tại thị trường xuất khẩu ảnh hưởng thu nhập lao động."
    ],
    "tac_dong": [
-    "Bù lại, các chính sách hỗ trợ như 1) giảm các loại thuế đối với xăng",
-    "Nhu cầu thay thế sản phẩm là yếu tố hỗ trợ, với 60% người dùng cho biết thay thế sản phẩm hiện hữu trong vòng 3–5 năm, theo Cốc Cốc.",
-    "dầu, giảm thuế thu nhập cho hộ kinh doanh và cải cách thị trường sẽ hỗ trợ thị trường bán lẻ tiêu dùng."
+    "Bỏ thuế khoán từ 1/1/2026 và Luật TMĐT siết trách nhiệm người bán từ 1/7/2026 hỗ trợ tích cực cho chuỗi bán lẻ chính hãng.",
+    "Thuế TTĐB với xăng về 0% (đến 31/3/2027) và giá điện giảm 2% giúp tối ưu chi phí logistics và vận hành cửa hàng.",
+    "Thuế TTĐB có hiệu lực từ 2027 với nước giải khát có đường (8%) và bia (70%) tác động tiêu cực đến sức tiêu thụ đồ uống.",
+    "Làn sóng tích hợp AI và chu kỳ thay thế thiết bị kích thích nhu cầu nâng cấp sản phẩm công nghệ cao cấp."
    ],
    "trien_vong": [
-    "Chúng tôi dự báo đà mở mới sẽ tiếp diễn trong năm 2027 với quy mô tăng trưởng hai chữ số ở cả hai chuỗi, hưởng lợi từ xu hướng tiêu dùng hiện đại.",
-    "Trong 2027, chúng tôi dự báo doanh thu tạp hóa và dược phẩm dự báo tăng",
-    "doanh số đi ngang, nhưng hiệu quả kinh doanh phục hồi từ 2027 sau giai đoạn tái"
+    "Thị phần chuỗi tạp hóa hiện đại dự kiến tiếp tục mở rộng nhờ nhu cầu tiêu dùng tiện lợi, an toàn vệ sinh thực phẩm.",
+    "Bán lẻ dược phẩm duy trì tăng trưởng 8–10%/năm dài hạn nhờ xu hướng già hóa dân số với tỷ lệ người trên 60 tuổi đạt ~14%.",
+    "Tỷ lệ tài chính tiêu dùng trả góp dự kiến tăng lên 50% vào năm 2027, là động lực hỗ trợ sức mua nhóm hàng ICT-CE."
    ],
    "du_an": [
-    "Trong 2026, BHX đã đạt 4.7 nghìn cửa hàng (+85% so với cuối năm 2025), trong đó điểm nhấn là mở rộng mạnh mẽ ở miền Bắc và miền Trung - khu vực mà",
-    "chuỗi còn nhiều dư địa mở rộng, với doanh số khu vực này thấp hơn (quanh 1 tỷ đồng/tháng, so với 1.8–2.2 tỷ đồng/tháng ở miền Nam), nhưng vẫn đem lại hiệu",
-    "Ở nhóm hàng tiêu dùng, cao cấp hóa sản phẩm và xây dựng thương"
+    "Bách Hóa Xanh dự kiến mở mới 1,200 cửa hàng trong năm 2027, tập trung phủ mạnh tại miền Bắc và miền Trung.",
+    "WinMart dự kiến mở mới khoảng 1,000 cửa hàng trong năm 2027, tăng 18% quy mô mạng lưới.",
+    "Long Châu dự kiến nâng quy mô lên 2,817 cửa hàng năm 2026 và 3,167 cửa hàng trong năm 2027.",
+    "Pharmacity đặt mục tiêu mở rộng mạng lưới đạt 2,000–3,000 cửa hàng vào năm 2030."
    ],
    "tin_moi": [
-    "với doanh nghiệp niêm yết vốn chỉ kinh doanh hàng hóa đạt chuẩn nguồn gốc và chính hãng."
+    "Nghị định 141/2026 nâng ngưỡng miễn thuế hộ kinh doanh lên 1 tỷ đồng/năm, giúp ~2.56 triệu hộ không phải nộp thuế.",
+    "Nghị định 90 siết mạnh chế tài thuê chứng chỉ và bán thuốc không đơn, khiến nhà thuốc truyền thống đóng cửa 8% tại Hà Nội và TP.HCM."
    ],
-   "diem_xu_huong": 31,
    "pages": 33,
    "from": "pdf",
    "chars": 29231,
-   "ai": false
+   "ai": true
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/pvt-mua-60-0-tang-truong-san-luong-va-gia-cuoc-van-chuyen-cho-bsr-cao-hon-giup-thuc-day-trien-vong-loi-nhuan-nam-2027-cap-nhat": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/pvt-mua-60-0-tang-truong-san-luong-va-gia-cuoc-van-chuyen-cho-bsr-cao-hon-giup-thuc-day-trien-vong-loi-nhuan-nam-2027-cap-nhat",
@@ -52764,5 +52768,5 @@
    "ai": true
   }
  },
- "updated": "06:31 16/12/2026"
+ "updated": "07:26 16/12/2026"
 }
