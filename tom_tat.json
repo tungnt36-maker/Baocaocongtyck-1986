@@ -52204,10 +52204,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-16 13:41",
+   "done": "2026-12-16 19:27",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 14
+   "tries": 15
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52872,7 +52872,185 @@
    "from": "web",
    "chars": 1057,
    "ai": true
+  },
+  "http://www.kbsec.com.vn/pic/Service/KBSV_MBB_Baocaocapnhat_122026.pdf": {
+   "url": "http://www.kbsec.com.vn/pic/Service/KBSV_MBB_Baocaocapnhat_122026.pdf",
+   "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_MBB_Baocaocapnhat_122026.pdf",
+   "done": "2026-12-16 19:25",
+   "v": 3,
+   "ket_luan": "KBSV duy trì khuyến nghị MUA cho MBB với giá mục tiêu 24,450 VNĐ/CP, kỳ vọng tăng trưởng tín dụng duy trì ở mức cao bù đắp áp lực suy giảm NIM và rủi ro nợ xấu gia tăng.",
+   "y_chinh": [
+    "LNTT 3Q2026 đạt 10,330 tỷ đồng (+42.5% YoY), lũy kế 9T2026 đạt 30,518 tỷ đồng, hoàn thành 77% kế hoạch năm.",
+    "Tín dụng 9T2026 tăng 18.5% YTD; dự phóng cả năm 2026 tăng 30.5% và năm 2027 đạt 27%.",
+    "NIM chịu áp lực giảm trong 4Q2026 và năm 2027 (dự phóng 3.73%) do chi phí phát hành giấy tờ có giá tăng cao.",
+    "Nợ xấu hình thành 3Q2026 tăng gấp đôi lên 7,370 tỷ đồng, kéo tỷ lệ NPL lên 1.67% và bao phủ nợ giảm còn 84.7%."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 24450,
+    "gia_hien_tai": 18350,
+    "upside": 33.2,
+    "phuong_phap": "Chiết khấu lợi nhuận thặng dư 50% + P/B 50%",
+    "nhan_xet": [
+     "P/B mục tiêu 2027 được điều chỉnh thận trọng về 1.2x do triển vọng NIM và chất lượng tài sản kém thuận lợi hơn.",
+     "MBB đang giao dịch ở mức P/B 1.17x, thấp hơn mức trung bình 5 năm là 1.35x.",
+     "Giá mục tiêu 24,450 VNĐ/CP tương ứng tiềm năng tăng giá 33.2% so với giá đóng cửa ngày 15/12/2026."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "LNTT và LNST 3Q2026 lần lượt đạt 10,330 tỷ đồng (+42.5% YoY) và 8,252 tỷ đồng (+42.3% YoY).",
+    "Dự phóng năm 2026F: Thu nhập lãi thuần đạt 67,531 tỷ đồng (+30.8% YoY), LNST ngân hàng mẹ đạt 30,815 tỷ đồng (+15.1% YoY).",
+    "Dự phóng năm 2027F: Thu nhập lãi thuần đạt 82,962 tỷ đồng (+22.8% YoY), LNST ngân hàng mẹ đạt 38,570 tỷ đồng (+25.2% YoY)."
+   ],
+   "hien_tai": [
+    "Dẫn đầu nhóm NHTMCP tư nhân về quy mô tài sản và tín dụng; sở hữu tệp khách hàng và CASA vượt trội.",
+    "Tín dụng 9T2026 tăng 18.53% YTD, trong đó dư nợ KHDN tăng 22% và bán lẻ tăng 15%.",
+    "Huy động tiền gửi chỉ tăng 7.9% YTD, tỷ lệ CASA giảm nhẹ về 34.2%, phải phụ thuộc phát hành giấy tờ có giá (+61.5% YTD).",
+    "Hệ số an toàn vốn CAR riêng lẻ ở mức 10.4%, cho thấy bộ đệm vốn còn tương đối hạn chế."
+   ],
+   "kho_khan": [
+    "Nợ xấu hình thành tăng vọt trong 3Q2026, nợ nhóm 2 tăng lên 1.32% do mặt bằng lãi suất cho vay neo cao.",
+    "Huy động tiền gửi truyền thống không bắt kịp tín dụng, đẩy chi phí vốn tăng cao do phải phát hành giấy tờ có giá."
+   ],
+   "tac_dong": [
+    "Lợi thế hạn mức tăng trưởng tín dụng nới rộng nhờ tham gia nhận chuyển giao bắt buộc.",
+    "Lãi suất cho vay neo cao tạo độ trễ gây áp lực suy giảm chất lượng tài sản doanh nghiệp và bán lẻ.",
+    "Nhu cầu vốn giải ngân lớn cuối năm buộc ngân hàng gia tăng chi phí huy động, thu hẹp NIM."
+   ],
+   "trien_vong": [
+    "Tín dụng 2027 kỳ vọng tăng 27%, động lực từ cho vay kinh doanh BĐS trọng điểm và ngành chế biến chế tạo FDI.",
+    "Ngân hàng có đủ dư địa lợi nhuận để trích lập dự phòng, củng cố tỷ lệ bao phủ nợ xấu lên trên 90% và kiểm soát NPL dưới 1.5%.",
+    "Lợi nhuận năm 2027 dự kiến tăng trưởng tích cực 25.2% nhờ tăng trưởng quy mô bù đắp sụt giảm biên lãi ròng."
+   ],
+   "du_an": [
+    "Tham gia phương án nhận chuyển giao bắt buộc một tổ chức tín dụng yếu kém.",
+    "Kế hoạch thu xếp vốn cho các dự án hạ tầng trọng điểm và bất động sản ưu tiên trong năm 2027."
+   ],
+   "tin_moi": [],
+   "pages": 10,
+   "from": "pdf",
+   "chars": 25178,
+   "ai": true
+  },
+  "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-16122026": {
+   "url": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-16122026",
+   "doc": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-16122026",
+   "done": "2026-12-16 19:27",
+   "v": 3,
+   "ket_luan": "Lãi suất liên ngân hàng ngắn hạn hạ nhiệt nhưng kỳ hạn dài neo cao quanh 8% do cao điểm cuối năm, trong khi tỷ giá tự do giảm mạnh giúp thu hẹp chênh lệch dù chỉ số DXY neo đỉnh gần hai năm.",
+   "y_chinh": [
+    "Lãi suất liên ngân hàng qua đêm giảm còn 3,45%/năm, nhưng kỳ hạn 1 tháng vẫn neo quanh 8%/năm do nhu cầu vốn cuối năm.",
+    "NHNN triển khai hoán đổi ngoại tệ đợt ba quy mô 1 tỷ USD kỳ hạn 63 ngày nhằm hỗ trợ thanh khoản qua Tết.",
+    "Tỷ giá tự do giảm mạnh về 26.100 VND/USD, thu hẹp chênh lệch với tỷ giá liên ngân hàng xuống còn 33 đồng/USD.",
+    "KBNN hoàn thành 99,5% kế hoạch phát hành TPCP cả năm khi huy động lũy kế 398 nghìn tỷ đồng."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Trung tính",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [],
+   "hien_tai": [
+    "Khối lượng OMO lưu hành đạt 174.858 tỷ đồng sau khi NHNN bơm ròng 7.835 tỷ đồng trong phiên 14-16/12.",
+    "Lợi suất TPCP thứ cấp đi ngang ở mức 3,64%/năm (2 năm), 4,39%/năm (10 năm) và 4,54%/năm (15 năm).",
+    "Khối ngoại tiếp tục bán ròng TPCP 635 tỷ đồng từ đầu tháng 12, nâng mức bán ròng cả năm lên 3.960 tỷ đồng."
+   ],
+   "kho_khan": [
+    "Đồng USD duy trì vùng đỉnh 21 tháng ở 106 điểm khi Fed phát tín hiệu tiếp tục thắt chặt chính sách tiền tệ.",
+    "Áp lực cân đối nguồn vốn qua kỳ quyết toán cuối năm khiến lãi suất kỳ hạn 1 tháng neo cao quanh 8%/năm."
+   ],
+   "tac_dong": [
+    "Khả năng Fed tăng lãi suất vào tháng 1/2027 lên tới 81,5% tiếp tục gây áp lực lên tỷ giá toàn cầu.",
+    "Cán cân thương mại tháng 11 xuất siêu 4,24 tỷ USD và FDI 11 tháng đạt 26,8 tỷ USD (+13,6% yoy) hỗ trợ nguồn cung ngoại tệ.",
+    "NHNN nới lỏng điều kiện và hạ tỷ lệ chênh lệch hoán đổi ngoại tệ quy đổi xuống 2,01% để hỗ trợ thanh khoản VND."
+   ],
+   "trien_vong": [
+    "Áp lực phát hành TPCP những tuần cuối năm không còn đáng kể khi khối lượng còn lại chỉ khoảng 2.000 tỷ đồng.",
+    "Áp lực thanh khoản mùa vụ kỳ vọng sẽ dịu bớt vào đầu năm 2027 giúp NHNN chủ động thu hồi vốn sớm."
+   ],
+   "du_an": [],
+   "tin_moi": [
+    "NHNN triển khai hoán đổi ngoại tệ đợt ba ngày 16/12/2026 với kỳ hạn 63 ngày và quy mô tối đa 1 tỷ USD.",
+    "KBNN huy động 500 tỷ đồng TPCP kỳ hạn 10 năm (lãi suất 4,33%/năm) trong phiên gọi thầu 1.500 tỷ đồng ngày 16/12/2026."
+   ],
+   "pages": 9,
+   "from": "pdf",
+   "chars": 11559,
+   "ai": true
+  },
+  "https://acbs.com.vn/trung-tam-phan-tich/chi-tiet/cap-nhat-pvt-mua-3": {
+   "url": "https://acbs.com.vn/trung-tam-phan-tich/chi-tiet/cap-nhat-pvt-mua-3",
+   "doc": "https://acbs.com.vn/acbsmedia/2026/12/PVT_Cap-nhat-12-2026.pdf",
+   "done": "2026-12-16 19:25",
+   "v": 3,
+   "ket_luan": "ACBS khuyến nghị MUA PVT với giá mục tiêu 28.800 đồng/cp nhờ triển vọng LNST tăng trưởng vượt trội trong năm 2026 (+65%) và 2027 (+17%), bảo đảm bởi các hợp đồng thuê hạn chốt giá cao.",
+   "y_chinh": [
+    "Q3/2026 đạt doanh thu 5.610 tỷ đồng (+27% svck) và LNST 489 tỷ đồng (+40% svck); 9T2026 LNST đạt 1.582 tỷ đồng (+61% svck).",
+    "Dự phóng LNST năm 2026 đạt 2.196 tỷ đồng (+65% svck) và năm 2027 đạt 2.573 tỷ đồng (+17% svck).",
+    "Lợi nhuận năm 2027 vẫn tăng bất chấp giá cước hạ nhiệt nhờ các hợp đồng thuê tàu định hạn đã ký ở vùng giá đỉnh.",
+    "Định giá mục tiêu 28.800 đồng/cp theo phương pháp DCF, mang lại tổng tỷ suất lợi nhuận kỳ vọng 64,6%."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 28800,
+    "gia_hien_tai": 18100,
+    "upside": 59.1,
+    "phuong_phap": "Chiết khấu dòng tiền (DCF)",
+    "nhan_xet": [
+     "Định giá DCF đưa ra giá mục tiêu cuối năm 2027 là 28.800 đồng/cp, upside 59,1%.",
+     "P/E dự phóng 2026F và 2027F lần lượt ở mức rất hấp dẫn là 5,8x và 4,9x; P/B từ 0,8x về 0,7x.",
+     "Suất sinh lợi cổ tức kỳ vọng năm 2027 đạt 5,5% (1.000 đồng/cp), nâng tổng tỷ suất sinh lời lên 64,6%."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Q3/2026: Doanh thu thuần đạt 5.610 tỷ đồng (+27% svck) và LNST đạt 489 tỷ đồng (+40% svck).",
+    "9T2026: Doanh thu đạt 15.525 tỷ đồng (+34% svck), LNST đạt 1.582 tỷ đồng (+61% svck), đạt 72% kế hoạch năm.",
+    "Dự phóng 2026: Doanh thu thuần đạt 21.007 tỷ đồng (+31% svck), LNST đạt 2.196 tỷ đồng (+65% svck).",
+    "Dự phóng 2027: Doanh thu thuần đạt 20.947 tỷ đồng (đi ngang), LNST đạt 2.573 tỷ đồng (+17% svck)."
+   ],
+   "hien_tai": [
+    "Quy mô đội tàu tăng trưởng 23% tổng trọng tải sau đợt đầu tư bổ sung liên tục từ cuối 2025.",
+    "Ba tàu Aframax chủ lực đã hoàn tất kỳ bảo dưỡng định kỳ và quay lại khai thác trong Q4/2026.",
+    "Tình hình tài chính an toàn, dòng tiền kinh doanh thặng dư lớn giúp nợ ròng chuyển sang trạng thái âm năm 2026-2027."
+   ],
+   "kho_khan": [
+    "LNST Q3/2026 giảm 28% QoQ do 3 tàu Aframax đồng loạt lên đà bảo dưỡng làm biên gộp co hẹp.",
+    "Giá cước tàu có nguy cơ giảm nhanh nếu xung đột hạ nhiệt và eo biển Hormuz sớm mở lại.",
+    "Giá mua tàu cũ neo ở mức đỉnh chu kỳ khiến PVT phải thận trọng và giảm nhịp độ giải ngân đầu tư."
+   ],
+   "tac_dong": [
+    "Eo biển Hormuz duy trì ách tắc (lưu lượng chỉ còn 15%) tiếp tục thắt chặt nguồn cung tàu dầu toàn cầu.",
+    "Thị trường đang thích nghi dần và tuyến Suez phục hồi nhẹ giúp rút ngắn khoảng cách vận chuyển.",
+    "Nguồn cung tàu chở sản phẩm dầu năm 2027 dự kiến tăng 8%, vượt xa mức tăng nhu cầu 3,5% theo BIMCO."
+   ],
+   "trien_vong": [
+    "KQKD Q4/2026 dự kiến tăng mạnh trở lại khi toàn bộ đội tàu dầu thô hoạt động hết công suất.",
+    "Năm 2027 hưởng lợi trọn vẹn từ các hợp đồng thuê tàu định hạn 1-2 năm đã chốt giá cao trong 2026.",
+    "Chi phí sửa chữa, bảo dưỡng dự kiến giảm bớt trong năm 2027 sau đợt đại tu lớn trong năm 2026."
+   ],
+   "du_an": [
+    "Bổ sung 4 tàu trong năm 2026 gồm: Morning Diana, Avenir Gas, PVT Opal và PVT Honoria.",
+    "Kế hoạch tìm kiếm cơ hội đầu tư thêm 1 tàu dầu thô trong Q4/2026.",
+    "Đang thảo luận sơ bộ với Petrovietnam và Lọc hóa dầu Nghi Sơn về dự án đầu tư tàu cỡ lớn VLCC."
+   ],
+   "tin_moi": [
+    "Tiếp nhận tàu chở dầu hóa chất PVT Honoria (22.354 DWT) vào ngày 10/12/2026.",
+    "Dự kiến trả cổ tức bằng tiền mặt 1.000 đồng/cổ phiếu trong năm 2027."
+   ],
+   "pages": 8,
+   "from": "pdf",
+   "chars": 17155,
+   "ai": true
   }
  },
- "updated": "13:41 16/12/2026"
+ "updated": "19:30 16/12/2026"
 }
