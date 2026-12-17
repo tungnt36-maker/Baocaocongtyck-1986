@@ -52450,10 +52450,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-17 22:28",
+   "done": "2026-12-18 01:32",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 24
+   "tries": 25
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -53412,63 +53412,68 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf",
-   "done": "2026-12-17 22:28",
+   "done": "2026-12-18 01:32",
    "v": 3,
-   "ket_luan": "Tuy nhiên, chúng tôi dự báo NIM sẽ giảm nhẹ trong năm 2027 do (1) lãi suất đầu ra chịu áp lực giảm theo định hướng của NHNN;",
+   "ket_luan": "KBSV duy trì khuyến nghị MUA VCB với giá mục tiêu 72,300 VNĐ/CP nhờ bộ đệm vốn vững chắc, chất lượng tài sản dẫn đầu hệ thống và động lực từ tín dụng hạ tầng.",
    "y_chinh": [
-    "Dựa trên triển vọng kinh doanh của ngân hàng cũng như đánh giá các yếu tố rủi ro, chúng tôi tiếp tục duy trì khuyến nghị MUA cổ phiếu VCB với giá mục tiêu 72,300 VNĐ/CP - tiềm năng tăng giá 53% so với giá đóng cửa ngày 16/12/2026.",
-    "NIM dự kiến đạt đỉnh khoảng 3% trong Q4/2026 nhờ (1) chi phí vốn thấp so với toàn ngành và thanh khoản dồi dào;",
-    "Tuy nhiên, LNTT chỉ đạt 11.218 tỷ đồng, đi ngang YoY và giảm 35,6% QoQ.",
-    "Tuy nhiên, lãi ngoại hối dự kiến tăng chậm lại do khoản lãi tự doanh lớn trong Q3/2026 khó lặp lại và tỷ giá còn căng thẳng khi Fed dự kiến tăng lãi suất thêm 2 lần, dù áp lực phần nào được giảm bớt nhờ DXY khó tăng mạnh và nguồn cung ngoại tệ từ FDI, xuất khẩu."
+    "Tín dụng năm 2027 dự kiến tăng 13.7%, dẫn dắt bởi KHDN lớn, các dự án hạ tầng trọng điểm và khối FDI.",
+    "NIM dự kiến đạt đỉnh 3% trong Q4/2026 và điều chỉnh nhẹ về 3.05% năm 2027 do định hướng giảm lãi suất cho vay.",
+    "LNTT Q3/2026 đạt 11,218 tỷ đồng (đi ngang svck) do trích lập dự phòng đột biến gần 5,000 tỷ đồng cho trái phiếu năng lượng.",
+    "Hệ số CAR được củng cố nhờ phát hành trái phiếu cấp 2 và kế hoạch phát hành riêng lẻ dự kiến hoàn tất năm 2027."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 72300,
-    "gia_hien_tai": null,
+    "gia_hien_tai": 47250,
     "upside": 53.0,
-    "phuong_phap": "P/B",
+    "phuong_phap": "P/B 50% + Chiết khấu lợi nhuận thặng dư 50%",
     "nhan_xet": [
-     "Dựa trên triển vọng kinh doanh của ngân hàng cũng như đánh giá các yếu tố rủi ro, chúng tôi tiếp tục duy trì khuyến nghị MUA cổ phiếu VCB với giá mục tiêu 72,300 VNĐ/CP - tiềm năng tăng giá 53% so với giá đóng cửa ngày 16/12/2026.",
-     "Chúng tôi kết hợp 2 phương pháp định giá là P/B và Chiết khấu lợi nhuận thặng dư để tìm ra mức giá hợp lý cho cổ phiếu VCB."
+     "P/B mục tiêu áp dụng 2.5x, phản ánh thanh khoản cải thiện và chất lượng tài sản vượt trội.",
+     "Mức P/B chưa về trung bình lịch sử 2.8x do rủi ro pha loãng từ phát hành riêng lẻ và dòng vốn ngoại yếu.",
+     "Giá mục tiêu 72,300 VNĐ/CP mang lại tiềm năng tăng giá 53% so với giá đóng cửa ngày 16/12/2026."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "LNTT Q3/2026 đi ngang so với cùng kỳ (-0,2% YoY) và giảm 35,6% QoQ do khoản trích lập lớn nêu trên.",
-    "Tuy nhiên, LNTT chỉ đạt 11.218 tỷ đồng, đi ngang YoY và giảm 35,6% QoQ.",
-    "Đợt phát hành này dự kiến bổ sung 3.577 tỷ đồng vào vốn điều lệ và 14.241 tỷ đồng vào thặng dư vốn cổ phần, cùng với lợi nhuận giữ lại nâng VCSH năm 2027 lên 327,206 tỷ đồng (+22,8% YoY), qua đó củng cố hệ số CAR."
+    "Q3/2026: TOI đạt 25,431 tỷ đồng (+40.9% YoY), LNTT đạt 11,218 tỷ đồng (-0.2% YoY) do chi phí dự phòng tăng vọt.",
+    "Dự phóng 2026F: TOI đạt 98,543 tỷ đồng (+36% YoY), LNST ngân hàng mẹ đạt 43,092 tỷ đồng (+22.5% YoY).",
+    "Dự phóng 2027F: TOI đạt 103,895 tỷ đồng (+5.4% YoY), LNST ngân hàng mẹ đạt 46,752 tỷ đồng (+8.5% YoY)."
    ],
    "hien_tai": [
-    "Ở phân khúc FDI, VCB có lợi thế vượt trội với hơn 38% thị phần cho vay và tiếp tục hưởng lợi từ dòng vốn FDI thực hiện đạt 21,07 tỷ USD trong 9T2026 (+12,1% YoY), cao nhất 5 năm",
-    "Ngân hàng TMCP Ngoại Thương Việt Nam (VCB) nằm trong nhóm NHTMCP thuộc sở hữu nhà nước với quy mô tài sản tính đến hết năm 2025 đạt 2,442 nghìn tỷ VND, đứng thứ 3 toàn ngành."
+    "Tín dụng 9T2026 tăng 8.2% YTD, huy động tăng 9.2% YTD; cho vay ròng thị trường 2 đạt 212,822 tỷ đồng.",
+    "Thị phần cho vay FDI dẫn đầu với trên 38%; tỷ trọng cho vay trung và dài hạn tăng lên 43%.",
+    "Chất lượng tài sản hàng đầu với tỷ lệ NPL ở mức 0.71% và tỷ lệ bao phủ nợ xấu LLCR đạt 243.2%."
    ],
    "kho_khan": [
-    "Tuy nhiên, LLCR giảm từ 279% xuống 244% khi tốc độ gia tăng nợ xấu trong Q3 vượt mức tăng dự phòng cho vay khách hàng, cho thấy bộ đệm dự phòng chưa theo kịp áp lực gia tăng nợ xấu.",
-    "− NPL có thể tăng nhẹ lên 0.75% trong đầu 2027 do (1) Nợ nhóm 2 đã tăng nhanh trở lại so với mặt bằng chung các ngân hàng top đầu, đồng thời tốc độ chuyển sang nợ xấu tăng lên khi nợ nhóm 3 tăng hơn 2 lần quý trước (2) áp lực trả nợ gia tăng, đặc biệt ở nhóm vay mua nhà, khi các khoản vay hết ưu đãi và chuyển sang lãi suất thả nổi.",
-    "(2) chất lượng tài sản ổn định: NPL có thể nhích nhẹ do nợ nhóm 2 tăng trở lại, nhưng LLCR dự kiến duy trì quanh 230%, đủ sức hấp thụ rủi ro."
+    "Chi phí dự phòng tăng vọt lên 6,184 tỷ đồng trong Q3/2026 do trích lập khoản trái phiếu năng lượng.",
+    "Nợ nhóm 2 tăng nhanh (12% và 15% YoY trong 2 quý gần nhất) gây áp lực hình thành nợ xấu.",
+    "Mảng bán lẻ và cho vay bất động sản phục hồi chậm trong bối cảnh thị trường còn khó khăn."
    ],
    "tac_dong": [
-    "Tuy nhiên, lãi ngoại hối dự kiến tăng chậm lại do khoản lãi tự doanh lớn trong Q3/2026 khó lặp lại và tỷ giá còn căng thẳng khi Fed dự kiến tăng lãi suất thêm 2 lần, dù áp lực phần nào được giảm bớt nhờ DXY khó tăng mạnh và nguồn cung ngoại tệ từ FDI, xuất khẩu.",
-    "Động lực chính vẫn là lãi ngoại hối nhờ (1) doanh số giao ngay tăng theo kim ngạch XNK, giải ngân FDI và thị phần dẫn đầu (2) mảng phái sinh mở rộng khi nhu cầu phòng ngừa tỷ giá tăng khi thị trường còn nhiều biến động.",
-    "NIM dự kiến đạt đỉnh khoảng 3% trong Q4/2026 nhờ (1) chi phí vốn thấp so với toàn ngành và thanh khoản dồi dào;"
+    "Áp lực giảm lãi suất cho vay theo định hướng NHNN làm biên lãi thuần NIM chịu áp lực trong năm 2027.",
+    "Chi phí giấy tờ có giá tăng do phát hành trái phiếu năm 2026 với lãi suất kỳ đầu khoảng 8%.",
+    "Khoảng 59% dư nợ cho vay đến kỳ định giá lại trong Q4/2026 giúp hỗ trợ lợi suất tài sản ngắn hạn."
    ],
    "trien_vong": [
-    "Tuy nhiên, chúng tôi dự báo NIM sẽ giảm nhẹ trong năm 2027 do (1) lãi suất đầu ra chịu áp lực giảm theo định hướng của NHNN;",
-    "Chúng tôi dự báo NII năm 2027 tăng 8,6% YoY, chậm lại đáng kể so với mức 36,1% của năm 2026.",
-    "Chúng tôi kỳ vọng CPDPRR sẽ tăng mạnh trong Q4/2026 và duy trì ở vùng cao trong năm 2027, trước áp lực nợ xấu gia tăng từ đầu năm, nợ nhóm 2 tăng nhanh hơn mặt bằng ngành và những bất định từ môi trường kinh tế vĩ mô."
+    "Tăng trưởng tín dụng năm 2027F dự kiến đạt 13.7%, NPL duy trì ở mức thấp khoảng 0.75%.",
+    "NIM cả năm 2026F dự kiến đạt 3.17% trước khi giảm nhẹ về 3.05% trong năm 2027F.",
+    "Tỷ lệ bao phủ nợ xấu (LLCR) dự kiến duy trì quanh 225-230%, tạo bộ đệm hấp thụ rủi ro vững chắc."
    ],
    "du_an": [
-    "Theo công bố, ngân hàng hiện tiếp tục tham gia tài trợ các dự án như cao tốc BOT TP.HCM - Trung Lương - Mỹ Thuận và dự án mở rộng sân bay Phú Quốc phục vụ APEC 2027",
-    "− Các gói tín dụng ưu đãi hỗ trợ sản xuất kinh doanh được triển khai bởi NHNN góp phần mở rộng dư nợ.",
-    "2025-2026 Vận hành từ 4/2027 Ban lãnh đạo VCB xác nhận đang tài trợ dự án (thông tin tháng 8/2026)"
+    "Đầu mối thu xếp vốn cho Sân bay Long Thành GĐ1 (tài trợ 1 tỷ USD) và mở rộng Sân bay Phú Quốc.",
+    "Đầu mối tài trợ các dự án mở rộng cao tốc TP.HCM - Long Thành và TP.HCM - Trung Lương - Mỹ Thuận.",
+    "Tham gia tài trợ chuỗi khí - điện Lô B - Ô Môn và Nhiệt điện LNG Quảng Trạch II."
    ],
-   "tin_moi": [],
-   "diem_xu_huong": 9,
+   "tin_moi": [
+    "Kế hoạch phát hành riêng lẻ cho 6 nhà đầu tư chuyên nghiệp dự kiến hoàn tất trong năm 2027, tăng 3,577 tỷ đồng vốn điều lệ.",
+    "Đã phát hành gần 6,000 tỷ đồng trái phiếu cấp 2 trong 9T2026 trên tổng hạn mức 10,000 tỷ đồng.",
+    "Ghi nhận khoản lãi bất thường khoảng 2,900 tỷ đồng từ hợp nhất Vietcombank Bonday Benthanh trong Q2/2026."
+   ],
    "pages": 11,
    "from": "pdf",
    "chars": 30411,
-   "ai": false
+   "ai": true
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-nganh-nang-luong-tai-co-cau-von-nha-nuoc-trong-nganh-nang-luong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-nganh-nang-luong-tai-co-cau-von-nha-nuoc-trong-nganh-nang-luong",
@@ -53509,5 +53514,5 @@
    "ai": false
   }
  },
- "updated": "22:32 17/12/2026"
+ "updated": "01:35 18/12/2026"
 }
