@@ -52450,10 +52450,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-17 20:50",
+   "done": "2026-12-17 22:28",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 23
+   "tries": 24
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -53412,7 +53412,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf",
-   "done": "2026-12-17 20:50",
+   "done": "2026-12-17 22:28",
    "v": 3,
    "ket_luan": "Tuy nhiên, chúng tôi dự báo NIM sẽ giảm nhẹ trong năm 2027 do (1) lãi suất đầu ra chịu áp lực giảm theo định hướng của NHNN;",
    "y_chinh": [
@@ -53477,7 +53477,37 @@
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
    "tries": 1
+  },
+  "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong": {
+   "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong",
+   "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong",
+   "done": "2026-12-17 22:28",
+   "v": 3,
+   "ket_luan": "",
+   "y_chinh": [],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [],
+   "hien_tai": [],
+   "kho_khan": [],
+   "tac_dong": [],
+   "trien_vong": [],
+   "du_an": [],
+   "tin_moi": [],
+   "diem_xu_huong": 85,
+   "pages": 0,
+   "from": "web",
+   "chars": 820,
+   "ai": false
   }
  },
- "updated": "20:53 17/12/2026"
+ "updated": "22:32 17/12/2026"
 }
