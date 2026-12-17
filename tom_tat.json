@@ -52284,10 +52284,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-17 04:52",
+   "done": "2026-12-17 14:22",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 19
+   "tries": 20
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -52504,10 +52504,10 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/idc-vn-outperform-tp-vnd-41600-positive-leasing-demand-outlook-for-2027": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/idc-vn-outperform-tp-vnd-41600-positive-leasing-demand-outlook-for-2027",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/idc-vn-outperform-tp-vnd-41600-positive-leasing-demand-outlook-for-2027",
-   "done": "2026-12-16 13:41",
+   "done": "2026-12-17 14:22",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "https://www.vbse.vn/wp-content/uploads/2026/12/Bao-cao-phan-tich-HPG.pdf": {
    "url": "https://www.vbse.vn/wp-content/uploads/2026/12/Bao-cao-phan-tich-HPG.pdf",
@@ -53170,7 +53170,140 @@
    "from": "web",
    "chars": 874,
    "ai": true
+  },
+  "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound": {
+   "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound",
+   "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound",
+   "done": "2026-12-17 14:20",
+   "v": 3,
+   "error": "trang cần đăng nhập / chạy JavaScript",
+   "tries": 1
+  },
+  "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf": {
+   "url": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf",
+   "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf",
+   "done": "2026-12-17 14:20",
+   "v": 3,
+   "ket_luan": "KBSV duy trì khuyến nghị MUA CTG với giá mục tiêu 41.200 VNĐ/CP nhờ nền tảng vững chắc từ nhóm KHDN, chất lượng tài sản an toàn và mức định giá hấp dẫn.",
+   "y_chinh": [
+    "KQKD Q3/2026 dẫn đầu ngành với LNTT đạt 13.689 tỷ đồng (+29% YoY), TOI đạt 28.654 tỷ đồng (+27,4% YoY).",
+    "Tăng trưởng tín dụng dự kiến đạt ~11% năm 2026 và tăng tốc lên ~13% năm 2027 với động lực chính từ KHDN.",
+    "NIM dự kiến đạt đỉnh 3,0% trong năm 2026 trước khi giảm nhẹ về 2,89% trong năm 2027.",
+    "Chất lượng tài sản vững chắc với tỷ lệ bao phủ nợ xấu LLCR đạt 160,4% và nợ nhóm 2 tăng chậm nhất nhóm so sánh."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 41200,
+    "gia_hien_tai": 29800,
+    "upside": 38.0,
+    "phuong_phap": "P/B mục tiêu 1,4x (tỷ trọng 50%) và Chiết khấu lợi nhuận thặng dư (tỷ trọng 50%)",
+    "nhan_xet": [
+     "Giá mục tiêu 41.200 VNĐ/CP mang lại tiềm năng tăng giá 38% so với giá đóng cửa ngày 16/12/2026.",
+     "CTG đang giao dịch ở mức P/B 1,13x, thấp hơn mức P/B trung bình 5 năm là 1,4x.",
+     "Định giá hấp dẫn nhờ NIM ổn định, ROE duy trì nhóm đầu ngành và tín dụng hưởng lợi từ giải ngân hạ tầng."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Q3/2026: Thu nhập lãi thuần đạt 21.816 tỷ đồng (+27% YoY), LNST đạt 10.871 tỷ đồng (+27,7% YoY).",
+    "Dự phóng năm 2026: LNST ngân hàng mẹ đạt 39.549 tỷ đồng (+14,3% YoY), LNTT đạt 49.652 tỷ đồng.",
+    "Dự phóng năm 2027: LNST ngân hàng mẹ đạt 40.115 tỷ đồng (+1,4% YoY), tổng thu nhập hoạt động đạt 111.395 tỷ đồng."
+   ],
+   "hien_tai": [
+    "Đứng top 2 thị phần cho vay và huy động, nợ xấu Q3/2026 ở mức 1,2% và LLCR đạt 160,4%.",
+    "Tín dụng 9T2026 tăng 7,2% YTD, động lực chính từ mảng KHDN đóng góp tới 96% mức tăng trưởng dư nợ.",
+    "CIR Q3/2026 đạt 25,08%, thuộc nhóm thấp nhất trong khối Big 4 nhờ đẩy mạnh số hóa."
+   ],
+   "kho_khan": [
+    "Tín dụng bán lẻ phục hồi chậm do sức hấp thụ của nền kinh tế thấp và thị trường BĐS còn khó khăn.",
+    "Áp lực nợ xấu gia tăng từ nhóm khách hàng xây dựng, năng lượng, BĐS và tiêu dùng khi hết ưu đãi lãi suất.",
+    "Chi phí giấy tờ có giá dự kiến tăng vào 2027 do chi phí lãi từ các lô trái phiếu cấp 2."
+   ],
+   "tac_dong": [
+    "Định hướng của NHNN về mặt bằng lãi suất cho vay đi ngang hoặc giảm nhẹ tác động làm giảm NIM năm 2027.",
+    "Áp lực huy động giảm nhờ tiền gửi khách hàng tăng trưởng nhanh hơn tốc độ tăng trưởng cho vay.",
+    "Khoảng 58% dư nợ cho vay đến kỳ định giá lại trong Q4/2026 hỗ trợ NIM đạt đỉnh ngắn hạn."
+   ],
+   "trien_vong": [
+    "Tăng trưởng tín dụng 2027 kỳ vọng tăng tốc lên ~13% nhờ cho vay sản xuất kinh doanh và các dự án hạ tầng.",
+    "Bộ đệm dự phòng dày giúp giảm áp lực trích lập chi phí dự phòng rủi ro trong năm 2027.",
+    "CASA kỳ vọng phục hồi dần nhờ dòng tiền thanh toán từ nhóm KHDN và giải ngân dự án lớn."
+   ],
+   "du_an": [
+    "Hoàn thành phát hành trái phiếu cấp 2 đợt 1 quy mô 12.000 tỷ đồng cuối 2026, dự kiến làm đợt 2 đầu 2027.",
+    "Đầu mối thu xếp vốn cho các dự án hạ tầng trọng điểm; riêng Dự án Trục đại lộ cảnh quan sông Hồng đang hoàn thiện pháp lý."
+   ],
+   "tin_moi": [
+    "Ghi nhận khoản thu nhập bất thường ước tính 600-700 tỷ đồng trong Q3/2026 từ việc chuyển nhượng VietinBank Tower.",
+    "Tổng quy mô phát hành trái phiếu bổ sung vốn cấp 2 đạt gần 16.000 tỷ đồng củng cố hệ số CAR."
+   ],
+   "pages": 11,
+   "from": "pdf",
+   "chars": 28591,
+   "ai": true
+  },
+  "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf": {
+   "url": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf",
+   "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q026UPDATED_VCB.pdf",
+   "done": "2026-12-17 14:20",
+   "v": 3,
+   "ket_luan": "Tuy nhiên, chúng tôi dự báo NIM sẽ giảm nhẹ trong năm 2027 do (1) lãi suất đầu ra chịu áp lực giảm theo định hướng của NHNN;",
+   "y_chinh": [
+    "Dựa trên triển vọng kinh doanh của ngân hàng cũng như đánh giá các yếu tố rủi ro, chúng tôi tiếp tục duy trì khuyến nghị MUA cổ phiếu VCB với giá mục tiêu 72,300 VNĐ/CP - tiềm năng tăng giá 53% so với giá đóng cửa ngày 16/12/2026.",
+    "NIM dự kiến đạt đỉnh khoảng 3% trong Q4/2026 nhờ (1) chi phí vốn thấp so với toàn ngành và thanh khoản dồi dào;",
+    "Tuy nhiên, LNTT chỉ đạt 11.218 tỷ đồng, đi ngang YoY và giảm 35,6% QoQ.",
+    "Tuy nhiên, lãi ngoại hối dự kiến tăng chậm lại do khoản lãi tự doanh lớn trong Q3/2026 khó lặp lại và tỷ giá còn căng thẳng khi Fed dự kiến tăng lãi suất thêm 2 lần, dù áp lực phần nào được giảm bớt nhờ DXY khó tăng mạnh và nguồn cung ngoại tệ từ FDI, xuất khẩu."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 72300,
+    "gia_hien_tai": null,
+    "upside": 53.0,
+    "phuong_phap": "P/B",
+    "nhan_xet": [
+     "Dựa trên triển vọng kinh doanh của ngân hàng cũng như đánh giá các yếu tố rủi ro, chúng tôi tiếp tục duy trì khuyến nghị MUA cổ phiếu VCB với giá mục tiêu 72,300 VNĐ/CP - tiềm năng tăng giá 53% so với giá đóng cửa ngày 16/12/2026.",
+     "Chúng tôi kết hợp 2 phương pháp định giá là P/B và Chiết khấu lợi nhuận thặng dư để tìm ra mức giá hợp lý cho cổ phiếu VCB."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "LNTT Q3/2026 đi ngang so với cùng kỳ (-0,2% YoY) và giảm 35,6% QoQ do khoản trích lập lớn nêu trên.",
+    "Tuy nhiên, LNTT chỉ đạt 11.218 tỷ đồng, đi ngang YoY và giảm 35,6% QoQ.",
+    "Đợt phát hành này dự kiến bổ sung 3.577 tỷ đồng vào vốn điều lệ và 14.241 tỷ đồng vào thặng dư vốn cổ phần, cùng với lợi nhuận giữ lại nâng VCSH năm 2027 lên 327,206 tỷ đồng (+22,8% YoY), qua đó củng cố hệ số CAR."
+   ],
+   "hien_tai": [
+    "Ở phân khúc FDI, VCB có lợi thế vượt trội với hơn 38% thị phần cho vay và tiếp tục hưởng lợi từ dòng vốn FDI thực hiện đạt 21,07 tỷ USD trong 9T2026 (+12,1% YoY), cao nhất 5 năm",
+    "Ngân hàng TMCP Ngoại Thương Việt Nam (VCB) nằm trong nhóm NHTMCP thuộc sở hữu nhà nước với quy mô tài sản tính đến hết năm 2025 đạt 2,442 nghìn tỷ VND, đứng thứ 3 toàn ngành."
+   ],
+   "kho_khan": [
+    "Tuy nhiên, LLCR giảm từ 279% xuống 244% khi tốc độ gia tăng nợ xấu trong Q3 vượt mức tăng dự phòng cho vay khách hàng, cho thấy bộ đệm dự phòng chưa theo kịp áp lực gia tăng nợ xấu.",
+    "− NPL có thể tăng nhẹ lên 0.75% trong đầu 2027 do (1) Nợ nhóm 2 đã tăng nhanh trở lại so với mặt bằng chung các ngân hàng top đầu, đồng thời tốc độ chuyển sang nợ xấu tăng lên khi nợ nhóm 3 tăng hơn 2 lần quý trước (2) áp lực trả nợ gia tăng, đặc biệt ở nhóm vay mua nhà, khi các khoản vay hết ưu đãi và chuyển sang lãi suất thả nổi.",
+    "(2) chất lượng tài sản ổn định: NPL có thể nhích nhẹ do nợ nhóm 2 tăng trở lại, nhưng LLCR dự kiến duy trì quanh 230%, đủ sức hấp thụ rủi ro."
+   ],
+   "tac_dong": [
+    "Tuy nhiên, lãi ngoại hối dự kiến tăng chậm lại do khoản lãi tự doanh lớn trong Q3/2026 khó lặp lại và tỷ giá còn căng thẳng khi Fed dự kiến tăng lãi suất thêm 2 lần, dù áp lực phần nào được giảm bớt nhờ DXY khó tăng mạnh và nguồn cung ngoại tệ từ FDI, xuất khẩu.",
+    "Động lực chính vẫn là lãi ngoại hối nhờ (1) doanh số giao ngay tăng theo kim ngạch XNK, giải ngân FDI và thị phần dẫn đầu (2) mảng phái sinh mở rộng khi nhu cầu phòng ngừa tỷ giá tăng khi thị trường còn nhiều biến động.",
+    "NIM dự kiến đạt đỉnh khoảng 3% trong Q4/2026 nhờ (1) chi phí vốn thấp so với toàn ngành và thanh khoản dồi dào;"
+   ],
+   "trien_vong": [
+    "Tuy nhiên, chúng tôi dự báo NIM sẽ giảm nhẹ trong năm 2027 do (1) lãi suất đầu ra chịu áp lực giảm theo định hướng của NHNN;",
+    "Chúng tôi dự báo NII năm 2027 tăng 8,6% YoY, chậm lại đáng kể so với mức 36,1% của năm 2026.",
+    "Chúng tôi kỳ vọng CPDPRR sẽ tăng mạnh trong Q4/2026 và duy trì ở vùng cao trong năm 2027, trước áp lực nợ xấu gia tăng từ đầu năm, nợ nhóm 2 tăng nhanh hơn mặt bằng ngành và những bất định từ môi trường kinh tế vĩ mô."
+   ],
+   "du_an": [
+    "Theo công bố, ngân hàng hiện tiếp tục tham gia tài trợ các dự án như cao tốc BOT TP.HCM - Trung Lương - Mỹ Thuận và dự án mở rộng sân bay Phú Quốc phục vụ APEC 2027",
+    "− Các gói tín dụng ưu đãi hỗ trợ sản xuất kinh doanh được triển khai bởi NHNN góp phần mở rộng dư nợ.",
+    "2025-2026 Vận hành từ 4/2027 Ban lãnh đạo VCB xác nhận đang tài trợ dự án (thông tin tháng 8/2026)"
+   ],
+   "tin_moi": [],
+   "diem_xu_huong": 9,
+   "pages": 11,
+   "from": "pdf",
+   "chars": 30411,
+   "ai": false
   }
  },
- "updated": "07:30 17/12/2026"
+ "updated": "14:26 17/12/2026"
 }
