@@ -52457,10 +52457,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-18 13:39",
+   "done": "2026-12-18 17:35",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 26
+   "tries": 27
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -53347,10 +53347,10 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound",
-   "done": "2026-12-17 14:20",
+   "done": "2026-12-18 17:38",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 1
+   "tries": 2
   },
   "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf",
@@ -53531,7 +53531,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf",
-   "done": "2026-12-18 13:36",
+   "done": "2026-12-18 17:37",
    "v": 3,
    "ket_luan": "Chúng tôi dự phóng sản lượng vận tải của HAH tăng lần lượt 7%/18% yoy trong năm 2027/2028 và đạt CAGR 8% trong giai đoạn 2026–2030, được hỗ trợ bởi (1) triển vọng nhu cầu vận tải nội Á tích cực, (2) mở rộng mạng lưới vận tải quốc tế thông qua khai thác các tuyến mới và hợp tác với các hãng tàu lớn và (3) bổ sung công suất từ các tàu đóng mới.",
    "y_chinh": [
@@ -53590,7 +53590,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_POW_20261218.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_POW_20261218.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_POW_20261218.pdf",
-   "done": "2026-12-18 13:36",
+   "done": "2026-12-18 17:35",
    "v": 3,
    "ket_luan": "Trong Q3/2026, POW ghi nhận doanh thu và LNST công ty mẹ đạt lần lượt 16,772 tỷ VND (+113.5% YoY) và 1,860 tỷ VND (+129.8% YoY), chủ yếu nhờ sản lượng điện tăng 61.2% YoY, NT3&4 đóng góp trọn quý, và các khoản thu nhập từ hoàn nhập dự phòng và lãi tỷ giá.",
    "y_chinh": [
@@ -53629,7 +53629,7 @@
    "tac_dong": [
     "Thu nhập tài chính 223 549 146.6% 637 1,201 88.4% Chủ yếu nhờ lãi tiền gửi ngân hàng và khoảng 189 tỷ VND lãi đánh giá lại tỷ giá.",
     "Dù các tham số nhiên liệu được điều chỉnh giảm (giá LNG nhập khẩu từ 14.05 xuống 13.41 USD/triệu BTU; chi phí vận chuyển, tái hóa khí và tồn trữ từ 2.59 xuống 1.83 USD/triệu BTU), khung giá vẫn tăng nhờ phần chi phí ngoài nhiên liệu (vốn đầu tư, vận hành bảo dưỡng) được nâng khoảng 50% theo ước tính của KBSV.",
-    "VND 21,100 (NT3&4 có giá bán và bao tiêu cao hơn)"
+    "VND 16,200 (NT3&4 có giá bán và bao tiêu thấp hơn)"
    ],
    "trien_vong": [
     "Cơ chế bù Qc (thanh toán phần bù chênh lệch giữa sản lượng thực phát và sản lượng hợp đồng) với mức alpha tối thiểu 65% sẽ tiếp tục bảo đảm dòng tiền cho NT3&4, giúp lợi nhuận gộp của NT3&4 năm 2027 dự phóng tăng 30% YoY.",
@@ -53645,9 +53645,76 @@
    "diem_xu_huong": -7,
    "pages": 11,
    "from": "pdf",
-   "chars": 29824,
+   "chars": 29820,
+   "ai": false
+  },
+  "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf": {
+   "url": "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
+   "doc": "https://www.vcbs.com.vn/bao-cao-phan-tich/14266?login=false",
+   "done": "2026-12-18 17:34",
+   "v": 3,
+   "error": "trang cần đăng nhập / chạy JavaScript",
+   "tries": 1
+  },
+  "https://www.mbs.com.vn/acb-bcpt-than-trong/": {
+   "url": "https://www.mbs.com.vn/acb-bcpt-than-trong/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/ACB_BCPT_20261217_1.pdf",
+   "done": "2026-12-18 17:34",
+   "v": 3,
+   "ket_luan": "Chúng tôi dự báo CLTS của ACB tại cuối 2027 sẽ tiếp tục xu hướng giảm như toàn ngành và đạt quanh mức lần lượt 1.3% và 0.5%.",
+   "y_chinh": [
+    "Chúng tôi điều chỉnh giá mục tiêu 12 tháng cho ACB xuống 29,700 VND/cp do điều chỉnh giảm P/B mục tiêu từ mức 1.6x trong dự báo gần nhất xuống 1.5x nhưng vẫn duy trì khuyến nghị KHẢ QUAN.",
+    "Trong 9T26, ACB ghi nhận tổng thu nhập hoạt động đạt 27,946 tỷ đồng, +9.2% svck trong đó thu nhập lãi thuần tăng 15.9% trong khi thu nhập ngoài lãi thuần giảm 13.9% svck.",
+    "NIM trong 9T26 giảm nhẹ 3 điểm cơ bản xuống mức 2.9%, tuy nhiên vẫn đang cho thấy xu hướng phục hồi khả quan từ Q2/26 nhờ lãi suất cho vay (LSCV) tăng.",
+    "Chi phí trích lập tăng 94.5% svck do chất lượng tài sản (CLTS) vẫn đang chịu áp lực suy giảm đến từ nhóm SME và KHCN."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": 29700,
+    "gia_hien_tai": 19500,
+    "upside": 51.5,
+    "phuong_phap": "P/E, P/B, RI",
+    "nhan_xet": [
+     "Chúng tôi điều chỉnh giá mục tiêu 12 tháng cho ACB xuống 29,700 VND/cp do điều chỉnh giảm P/B mục tiêu từ mức 1.6x trong dự báo gần nhất xuống 1.5x nhưng vẫn duy trì khuyến nghị KHẢ QUAN.",
+     "Duy trì khuyến nghị KHẢ QUAN và nhưng hạ P/B mục tiêu xuống 1.5x theo điều chỉnh chung tương quan với toàn ngành."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Trong 9T26, ACB ghi nhận tổng thu nhập hoạt động đạt 27,946 tỷ đồng, +9.2% svck trong đó thu nhập lãi thuần tăng 15.9% trong khi thu nhập ngoài lãi thuần giảm 13.9% svck.",
+    "Các tiêu chí KQKD 3Q26 % svck 9T26 % svck % dự báo MBS Đánh giá",
+    "Tăng trưởng tín dụng tại cuối Q3/26 đạt 11.6% so với đầu năm, tương đương với toàn ngành và svck."
+   ],
+   "hien_tai": [
+    "NIM trong 9T26 giảm nhẹ 3 điểm cơ bản xuống mức 2.9%, tuy nhiên vẫn đang cho thấy xu hướng phục hồi khả quan từ Q2/26 nhờ lãi suất cho vay (LSCV) tăng.",
+    "Tuy nhiên, tỷ lệ sử dụng trích lập cũng tăng lên 104% trong 9T26 so với mức 95% của cả năm 2025, khiến LLR tại cuối Q3/26 giảm xuống mức 90.9% so với 114.3% tại cuối năm trước."
+   ],
+   "kho_khan": [
+    "Chi phí trích lập tăng 94.5% svck do chất lượng tài sản (CLTS) vẫn đang chịu áp lực suy giảm đến từ nhóm SME và KHCN.",
+    "Chi phí trích lập dự phòng 934 223.2% 2,680 94.5% 77.5% Nợ xấu gia tăng chủ yếu phát sinh từ ảnh hưởng của CIC khiến ACB chủ động trích lập dự phòng cho áp lực có thể gia tăng thêm trong quý cuối năm.",
+    "Chất lượng tài sản vượt trội và chi phí tín dụng thấp có thể giúp ACB giảm gánh nặng áp lực trong bối cảnh nhu cầu tín dụng thấp và hạn chế tín dụng vào BĐS, từ đó giúp lợi nhuận tăng trưởng bền vững hơn."
+   ],
+   "tac_dong": [
+    "Chúng tôi cho rằng bên cạnh nhóm KH MMLC, nhóm KH SME sẽ có đóng góp lớn hơn vào cơ cấu cho vay của ACB nhờ hiệu quả của hoạt động đầu tư công lan toả mạnh mẽ hơn và nhu cầu xuất khẩu phục hồi sau khi các vấn đề về thuế quan được chốt hạ.",
+    "Tương tự, dư nợ nhóm KHCN với động lực dẫn dắt là cho vay mua nhà bị tác động kép bởi các chính sách siết tín dụng vào BĐS hình thành trong tương lai và lãi suất cho vay mua nhà cao.",
+    "Động lực tăng chính của ACB có thể chuyển 1 phần sang nhóm SME khi mặt bằng lãi suất hạ nhiệt và các tác động từ chính sách tài khoá sẽ lan toả nhiều hơn."
+   ],
+   "trien_vong": [
+    "Chúng tôi dự báo CLTS của ACB tại cuối 2027 sẽ tiếp tục xu hướng giảm như toàn ngành và đạt quanh mức lần lượt 1.3% và 0.5%.",
+    "Trong năm 2027, với dự báo room tín dụng sẽ được phân bổ tương tự như năm 2026, chúng tôi vẫn kỳ vọng ACB có thể đạt mức TTTD khoảng 12%.",
+    "Chúng tôi dự báo NIM cả năm 2027 của ACB vẫn sẽ duy trì quanh mức 2.9% trên cơ sở thận trọng rằng vấn đề thanh khoản vẫn sẽ chưa thể cải thiện cho toàn ngành, và ACB vẫn chưa tham gia cho vay các dự án hạ tầng lớn."
+   ],
+   "du_an": [
+    "Ngân hàng cũng dự kiến có thể loại ra khoảng 7 nghìn tỷ dư nợ liên quan đến các hoạt động du lịch, nghỉ dưỡng, khách sạn, KCN, NOXH,… theo các công văn 4551 và 8509 của NHNN khi loại bỏ nhóm này ra khỏi dư nợ cho vay BĐS."
+   ],
+   "tin_moi": [],
+   "diem_xu_huong": -6,
+   "pages": 14,
+   "from": "pdf",
+   "chars": 34299,
    "ai": false
   }
  },
- "updated": "13:39 18/12/2026"
+ "updated": "17:40 18/12/2026"
 }
