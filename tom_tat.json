@@ -53071,10 +53071,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-18 22:27",
+   "done": "2026-12-19 01:14",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 29
+   "tries": 30
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -54129,10 +54129,13 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong",
    "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong",
-   "done": "2026-12-18 20:45",
+   "done": "2026-12-19 01:16",
    "v": 3,
-   "ket_luan": "",
-   "y_chinh": [],
+   "ket_luan": "Tăng trưởng năm 2027 của CTR duy trì vững chắc nhờ hợp đồng Vận hành khai thác dự kiến được gia hạn giai đoạn 2027-2029, cùng kỳ vọng tăng trưởng hai chữ số ở tất cả các mảng.",
+   "y_chinh": [
+    "Hợp đồng Vận hành khai thác dự kiến được gia hạn trong giai đoạn 2027-2029 giúp đảm bảo đà tăng trưởng.",
+    "Kỳ vọng tất cả các mảng kinh doanh đều đạt mức tăng trưởng hai chữ số trong năm 2027."
+   ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": null,
@@ -54142,19 +54145,26 @@
     "nhan_xet": []
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
-   "loi_nhuan": [],
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Kỳ vọng tăng trưởng hai chữ số ở tất cả các mảng kinh doanh trong năm 2027."
+   ],
    "hien_tai": [],
    "kho_khan": [],
-   "tac_dong": [],
-   "trien_vong": [],
+   "tac_dong": [
+    "Hợp đồng Vận hành khai thác dự kiến được gia hạn trong giai đoạn 2027-2029 củng cố nguồn việc dài hạn."
+   ],
+   "trien_vong": [
+    "Triển vọng tăng trưởng năm 2027 duy trì vững chắc ở tất cả các mảng hoạt động."
+   ],
    "du_an": [],
-   "tin_moi": [],
-   "diem_xu_huong": 85,
+   "tin_moi": [
+    "Báo cáo cập nhật sau cuộc họp ĐHCĐ bất thường của CTR."
+   ],
    "pages": 0,
    "from": "web",
    "chars": 820,
-   "ai": false
+   "ai": true
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/kbc-vn-market-perform-tp-vnd-30000-solid-land-bank-but-cash-flow-is-the-key-factor": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/kbc-vn-market-perform-tp-vnd-30000-solid-land-bank-but-cash-flow-is-the-key-factor",
@@ -54295,66 +54305,66 @@
   "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf": {
    "url": "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
    "doc": "https://www.vcbs.com.vn/storage/ttpt_reports/20261218/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
-   "done": "2026-12-18 22:27",
+   "done": "2026-12-19 01:14",
    "v": 3,
    "vcbs_storage": 1,
-   "ket_luan": "Chúng tôi kỳ vọng đà phục hồi huy động, kết hợp với việc mở rộng tệp khách hàng bán lẻ và SME, phát triển hệ sinh thái ngân hàng số sẽ tiếp tục hỗ trợ BVB củng cố nền tảng nguồn vốn và nâng cao năng lực cạnh tranh huy động trong thời gian tới.",
+   "ket_luan": "VCBS đánh giá BVB có tiềm năng tăng trưởng nhờ chiến lược tập trung vào bán lẻ, SME và đẩy mạnh hợp tác fintech. Định giá cổ phiếu BVB ở mức 12.962 đồng/cp với tiềm năng tăng giá 15%.",
    "y_chinh": [
-    "Chúng tôi ước tính LNTT của BVB cho năm 2026F và 2027F lần lượt đạt 1.032 tỷ đồng (+97,8% yoy) và 1.169 tỷ đồng (+13,2% yoy), tương đương BVPS lần lượt đạt 11.592 đồng/cổ phiếu và 12.168 đồng/cổ phiếu.",
-    "Chúng tôi khuyến nghị cổ phiếu BVB với giá mục tiêu 12.962 đồng/cp.",
-    "Bên cạnh đó, chiến lược phát triển ngân hàng bán lẻ và SME thông qua nền tảng số và hệ sinh thái đối tác được kỳ vọng tạo thêm dư địa gia tăng thu nhập ngoài lãi, qua đó hỗ trợ đa dạng hóa nguồn thu và cải thiện hiệu quả sinh lời trong trung hạn.",
-    "hoạt động được kỳ vọng giúp BVB cải thiện ROE trong trung hạn."
+    "Khuyến nghị mục tiêu giá 12.962 đồng/cp, tương ứng tiềm năng tăng giá 15% so với thị giá 11.250 đồng/cp.",
+    "LNTT 2026F và 2027F dự báo lần lượt đạt 1.032 tỷ đồng (+97,8% yoy) và 1.169 tỷ đồng (+13,2% yoy).",
+    "Động lực tăng trưởng đến từ cải thiện NIM, mở rộng tài sản sinh lời và tối ưu hóa chi phí hoạt động (CIR).",
+    "Ngân hàng đẩy mạnh chuyển đổi số và kết nối đối tác Fintech nhằm gia tăng thu nhập ngoài lãi và cải thiện CASA."
    ],
    "dinh_gia": {
     "khuyen_nghi": null,
-    "gia_muc_tieu": 12962.0,
-    "gia_hien_tai": 18000.0,
-    "upside": -28.0,
+    "gia_muc_tieu": 12962,
+    "gia_hien_tai": 11250,
+    "upside": 15.2,
     "phuong_phap": "P/E, P/B",
     "nhan_xet": [
-     "Chúng tôi khuyến nghị cổ phiếu BVB với giá mục tiêu 12.962 đồng/cp."
+     "Ước tính BVPS năm 2026F và 2027F lần lượt đạt 11.592 đồng/cp và 12.168 đồng/cp.",
+     "Tiềm năng tăng giá đạt 15% dựa trên kỳ vọng cải thiện hiệu quả sinh lời và mở rộng tài sản."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Chúng tôi ước tính LNTT của BVB cho năm 2026F và 2027F lần lượt đạt 1.032 tỷ đồng (+97,8% yoy) và 1.169 tỷ đồng (+13,2% yoy), tương đương BVPS lần lượt đạt 11.592 đồng/cổ phiếu và 12.168 đồng/cổ phiếu.",
-    "Mức tăng này chủ yếu nhờ lãi thuần từ kinh doanh ngoại hối (đạt 73 tỷ đồng, tăng 36% yoy) và mảng kinh doanh khác tăng gấp 4,5 lần cùng kỳ.",
-    "Lũy kế 9T.2026, BVB ghi nhận tổng thu nhập hoạt động đạt 2.841 tỷ đồng (+36,16% yoy) và lợi nhuận trước thuế đạt 825,01 tỷ đồng, tương đương tăng gần 90% yoy."
+    "Lũy kế 9T.2026: Thu nhập hoạt động đạt 2.841,25 tỷ đồng (+36,16% yoy), LNTT đạt 825,01 tỷ đồng (+88,9% yoy).",
+    "Dự báo năm 2026F: Thu nhập lãi thuần đạt 3.504 tỷ đồng (+30,7% yoy), LNTT đạt 1.032 tỷ đồng (+97,8% yoy).",
+    "Dự báo năm 2027F: Thu nhập lãi thuần đạt 4.078 tỷ đồng (+16,4% yoy), LNTT đạt 1.169 tỷ đồng (+13,2% yoy)."
    ],
    "hien_tai": [
-    "Tỷ lệ sở hữu nước ngoài (FOL): Hiện tại, BVB đang áp dụng giới hạn tỷ lệ sở hữu nước ngoài (FOL) tối đa ở mức 5%.",
-    "Tỷ lệ CASA: Tính đến cuối Q3.2026, tỷ lệ CASA của BVB đạt 8,7%, ghi nhận xu hướng"
+    "Thị phần tín dụng ở mức 0,53% (xếp thứ 24/27 ngân hàng niêm yết); dư nợ Q3.2026 đạt 85.540 tỷ đồng (+9,33% ytd).",
+    "Gần 95% dư nợ tập trung ở KHCN và SME; cho vay bán buôn bán lẻ chiếm 37% và BĐS chiếm 31%.",
+    "Tỷ lệ nợ xấu nội bảng Q3.2026 giảm về 2,88%; tỷ lệ bao phủ nợ xấu LLCR đạt 46,3%.",
+    "Hệ số CAR đạt 10,0% và tỷ lệ LDR ở mức an toàn 67,28% tại thời điểm 30/09/2026."
    ],
    "kho_khan": [
-    "Vượt qua những khó khăn ban đầu, tăng vốn điều lệ từ 5 tỷ đồng lên 80 tỷ đồng",
-    "Tuy nhiên, việc gia tăng tỷ trọng các nguồn vốn này, vốn có mức lãi suất huy động tương đối cạnh tranh, phần nào tạo áp lực lên chi phí vốn của ngân hàng.",
-    "Các khoản nợ xấu phát sinh chủ yếu liên quan đến một số khách hàng cá nhân gặp khó khăn tạm thời về dòng tiền và khả năng trả nợ."
+    "Quy mô tài sản và vốn nhỏ, thiếu nguồn tiền gửi giá rẻ từ hệ sinh thái lớn dẫn tới COF còn cao.",
+    "Tỷ lệ CASA (8,7%) và bộ đệm dự phòng LLCR (46,3%) vẫn ở mức thấp so với toàn ngành.",
+    "Dư nợ tín dụng tập trung lớn vào BĐS và thương mại, chịu rủi ro khi thị trường hồi phục chậm hoặc lãi suất cao."
    ],
    "tac_dong": [
-    "Chúng tôi cho rằng động lực tăng trưởng lợi nhuận của BVB trong thời gian tới chủ yếu đến từ tăng trưởng thu nhập cốt lõi, được hỗ trợ bởi mở rộng tài sản sinh lời và cải thiện NIM.",
-    "Trong bối cảnh chưa có lợi thế lớn về nguồn tiền gửi giá rẻ từ các hệ sinh thái doanh nghiệp và chuỗi giá trị quy mô lớn, BVB tiếp tục duy trì chính sách lãi suất huy động linh hoạt để tăng cường khả năng cạnh tranh và thu hút khách hàng.",
-    "Đồng thời, cơ cấu này nhìn chung phù hợp với xu hướng phân bổ dòng vốn tín dụng của ngành ngân hàng, khi nhu cầu vốn tiếp tục tập trung vào các lĩnh vực như bất động sản, thương mại và đầu tư công."
+    "Áp lực thanh khoản hệ thống gia tăng dịp cuối năm khiến mặt bằng lãi suất liên ngân hàng và huy động neo cao.",
+    "Xu hướng chuyển đổi số mạnh mẽ trong ngành thúc đẩy phát triển sản phẩm cho vay số và thanh toán fintech."
    ],
    "trien_vong": [
-    "Chúng tôi kỳ vọng đà phục hồi huy động, kết hợp với việc mở rộng tệp khách hàng bán lẻ và SME, phát triển hệ sinh thái ngân hàng số sẽ tiếp tục hỗ trợ BVB củng cố nền tảng nguồn vốn và nâng cao năng lực cạnh tranh huy động trong thời gian tới.",
-    "Chúng tôi cho rằng diễn biến nợ nhóm 2 sẽ phụ thuộc đáng kể vào khả năng phục hồi dòng tiền của khách hàng, cũng như mặt bằng lãi suất và điều kiện kinh doanh trong thời gian tới. + Tính đến cuối Q3.2026, tỷ lệ LLCR của BVB đạt 46,3%, duy trì tương đối ổn định so với cuối năm 2025 và ghi nhận cải thiện nhẹ so với hai quý đầu năm.",
-    "Chúng tôi kỳ vọng việc tiếp tục mở rộng hệ sinh thái ngân hàng số, gia tăng tệp khách hàng và cải thiện tỷ trọng CASA sẽ hỗ trợ BVB từng bước củng cố nền tảng huy động vốn, qua đó nâng cao hiệu quả quản trị COF trong trung hạn."
+    "Kỳ vọng NIM mở rộng lên 2,60% năm 2026F và 2,68% năm 2027F nhờ cải thiện cơ cấu nguồn vốn.",
+    "Tỷ lệ CIR tiếp tục xu hướng giảm sau giai đoạn đầu tư mở rộng mạng lưới, hỗ trợ cải thiện ROE trung hạn.",
+    "Hệ sinh thái đối tác Fintech giúp tăng khả năng tiếp cận khách hàng và thúc đẩy tăng trưởng thu nhập ngoài lãi."
    ],
    "du_an": [
-    "lệ dự kiến lên mức 9.912 tỷ đồng nhằm phục vụ các mục tiêu chiến lược và mở rộng quy mô kinh doanh.",
-    "8.00% Bán buôn, bán lẻ BĐS Hộ kinh doanh Nông-lâm-thủy sản Dịch vụ Xây dựng Sản xuất Khác",
-    "Ngân hàng tập trung vào các sản phẩm tín dụng cá nhân, SME và bất động sản, đồng thời đẩy mạnh chuyển đổi số và hợp tác fintech nhằm mở rộng tệp khách hàng, tăng trưởng tín dụng và đa dạng hóa nguồn thu."
+    "Hoàn tất tăng vốn điều lệ lên hơn 9.632 tỷ đồng qua chào bán 320,08 triệu cổ phiếu và phát hành 1.300 tỷ đồng trái phiếu.",
+    "Tiếp tục kế hoạch tăng vốn điều lệ dự kiến lên 9.912 tỷ đồng phục vụ chu kỳ tăng trưởng mới."
    ],
    "tin_moi": [
-    "Vốn điều lệ đạt 6.408 tỷ đồng, niêm yết trên HOSE",
-    "Bên cạnh đó, ngân hàng đã thông qua kết quả chào bán trái phiếu ra công chúng năm 2026 với quy mô theo phương án phát hành là 1.300 tỷ đồng."
+    "Cổ phiếu BVB chính thức chuyển niêm yết sang sàn HOSE từ ngày 21/07/2026.",
+    "HĐQT và Ban điều hành đang sở hữu khoảng 11% vốn điều lệ của ngân hàng."
    ],
-   "diem_xu_huong": 26,
    "pages": 19,
    "from": "pdf",
    "chars": 31503,
-   "ai": false
+   "ai": true
   },
   "https://www.mbs.com.vn/acb-bcpt-than-trong/": {
    "url": "https://www.mbs.com.vn/acb-bcpt-than-trong/",
@@ -54416,5 +54426,5 @@
    "ai": false
   }
  },
- "updated": "01:06 19/12/2026"
+ "updated": "01:18 19/12/2026"
 }
