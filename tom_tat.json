@@ -52457,10 +52457,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-18 20:26",
+   "done": "2026-12-18 22:27",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 28
+   "tries": 29
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -53485,10 +53485,32 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-nganh-nang-luong-tai-co-cau-von-nha-nuoc-trong-nganh-nang-luong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-nganh-nang-luong-tai-co-cau-von-nha-nuoc-trong-nganh-nang-luong",
    "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/bao-cao-nganh-nang-luong-tai-co-cau-von-nha-nuoc-trong-nganh-nang-luong",
-   "done": "2026-12-17 20:50",
+   "done": "2026-12-18 22:28",
    "v": 3,
-   "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 1
+   "ket_luan": "",
+   "y_chinh": [],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Trung tính",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [],
+   "hien_tai": [],
+   "kho_khan": [],
+   "tac_dong": [],
+   "trien_vong": [],
+   "du_an": [],
+   "tin_moi": [],
+   "diem_xu_huong": 0,
+   "pages": 0,
+   "from": "web",
+   "chars": 792,
+   "ai": false
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/ctr-tang-truong-nam-2027-duy-tri-vung-chac-nho-hop-dong-van-hanh-khai-thac-du-kien-duoc-gia-han-trong-giai-doan-2027-2029-ky-vong-tang-truong-hai-chu-so-o-tat-ca-cac-mang-bao-cao-dhcd-bat-thuong",
@@ -53659,7 +53681,7 @@
   "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf": {
    "url": "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
    "doc": "https://www.vcbs.com.vn/storage/ttpt_reports/20261218/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
-   "done": "2026-12-18 20:26",
+   "done": "2026-12-18 22:27",
    "v": 3,
    "vcbs_storage": 1,
    "ket_luan": "Chúng tôi kỳ vọng đà phục hồi huy động, kết hợp với việc mở rộng tệp khách hàng bán lẻ và SME, phát triển hệ sinh thái ngân hàng số sẽ tiếp tục hỗ trợ BVB củng cố nền tảng nguồn vốn và nâng cao năng lực cạnh tranh huy động trong thời gian tới.",
@@ -53780,5 +53802,5 @@
    "ai": false
   }
  },
- "updated": "20:44 18/12/2026"
+ "updated": "22:31 18/12/2026"
 }
