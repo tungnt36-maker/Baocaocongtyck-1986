@@ -693,14 +693,23 @@ def ai_summary(text: str, meta: dict, provider: str) -> dict:
             if provider == "gemini":
                 model = gemini_model()
                 keys = gemini_keys()
-                for _ in range(len(keys)):           # khoá hết lượt (429) -> thử ngay khoá kế tiếp
+                for _ in range(2 * len(keys) + 1):   # khoá hết lượt (429) -> thử ngay khoá kế tiếp
+                    if not keys:
+                        break
                     r = requests.post(
                         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                         headers={"x-goog-api-key": keys[_gk["i"] % len(keys)]},
                         json={"contents": [{"parts": [{"text": prompt}]}],
                               "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}},
                         timeout=180)
-                    if r.status_code not in (429, 403):
+                    if r.status_code in (400, 401, 403) and ("API_KEY" in r.text or r.status_code != 400):
+                        bad = keys.pop(_gk["i"] % len(keys))     # khoá hỏng/bị thu hồi -> bỏ hẳn
+                        log(f"   Gemini: khoá …{bad[-4:]} bị từ chối (HTTP {r.status_code}) – bỏ, còn {len(keys)} khoá")
+                        if not keys:
+                            _ai_het["lan"] = 3
+                            raise RuntimeError("Mọi khoá Gemini đều bị từ chối – cần khoá mới")
+                        continue
+                    if r.status_code != 429:
                         break
                     _gk["i"] += 1
                 if r.status_code == 429:
@@ -793,10 +802,44 @@ def fix_summary(d: dict, meta: dict, text: str) -> dict:
 # ----------------------------------------------------------------------------
 # 6. CHẠY TÓM TẮT
 # ----------------------------------------------------------------------------
+def vcbs_pdf(meta: dict) -> str | None:
+    """VCBS: link dạng vcbs.com.vn/<ten>.pdf chỉ là trang ứng dụng cần JavaScript.
+    File thật nằm ở /storage/ttpt_reports/<NGÀYĐĂNG yyyymmdd>/<ten>.pdf -> thử ngày đăng và ±3 ngày."""
+    for u in (meta.get("pdf_url"), meta.get("url")):
+        if u and "/storage/" in u:
+            return u
+    u = meta.get("url") or ""
+    m = re.match(r"https?://(?:www\.)?vcbs\.com\.vn/([^/?#]+\.pdf)$", u, re.I)
+    if not m or not meta.get("date"):
+        return None
+    try:
+        d0 = datetime.strptime(meta["date"][:10], "%Y-%m-%d")
+    except ValueError:
+        return None
+    for lech in (0, 1, -1, 2, 3, -2):
+        cand = f"https://www.vcbs.com.vn/storage/ttpt_reports/{(d0 + timedelta(days=lech)):%Y%m%d}/{m.group(1)}"
+        try:
+            r = SESSION.get(cand, timeout=TIMEOUT, stream=True)
+            ok = r.ok and r.raw.read(4) == b"%PDF"
+            r.close()
+            if ok:
+                log(f"   VCBS: tìm được file thật {cand}")
+                return cand
+        except Exception:
+            continue
+    return None
+
+
 def summarize_one(key: str, meta: dict, provider: str | None) -> dict:
     urls = doc_urls(meta)
     base = {"url": key, "doc": urls[0] if urls else None,
             "done": datetime.now().strftime("%Y-%m-%d %H:%M"), "v": SUMMARY_VERSION}
+    if "vcbs.com.vn" in key:
+        base["vcbs_storage"] = 1
+        that = vcbs_pdf(meta)
+        if that:
+            urls = [that] + [u for u in urls if u != that]
+            base["doc"] = that
     if not urls:
         return {**base, "error": "chưa có link riêng tới báo cáo"}
     tk = (meta.get("ticker") or "").upper()
@@ -851,6 +894,8 @@ def pick_jobs(reports: dict, db: dict, args, provider) -> list[str]:
             # lỗi: thử lại tối đa 3 lần, cách nhau >= 1 ngày; link đổi thì thử ngay
             if s.get("doc") not in doc_urls(r):
                 pri = 0
+            elif "vcbs.com.vn" in k and not s.get("vcbs_storage"):
+                pri = 0                             # VCBS: thử 1 lần cách tìm file thật trong /storage/
             elif s.get("tries", 1) >= 3 or s.get("done", "") > (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d %H:%M"):
                 continue
             else:
