@@ -52457,10 +52457,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-18 17:35",
+   "done": "2026-12-18 20:26",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 27
+   "tries": 28
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -53531,130 +53531,194 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf",
-   "done": "2026-12-18 17:37",
+   "done": "2026-12-18 20:29",
    "v": 3,
-   "ket_luan": "Chúng tôi dự phóng sản lượng vận tải của HAH tăng lần lượt 7%/18% yoy trong năm 2027/2028 và đạt CAGR 8% trong giai đoạn 2026–2030, được hỗ trợ bởi (1) triển vọng nhu cầu vận tải nội Á tích cực, (2) mở rộng mạng lưới vận tải quốc tế thông qua khai thác các tuyến mới và hợp tác với các hãng tàu lớn và (3) bổ sung công suất từ các tàu đóng mới.",
+   "ket_luan": "KBSV duy trì khuyến nghị MUA cho HAH với giá mục tiêu 57,000 VND/cp (+18.8%), nhờ triển vọng mở rộng đội tàu mạnh mẽ và giá thuê định hạn duy trì cao, bất chấp áp lực giảm giá cước.",
    "y_chinh": [
-    "Dựa trên triển vọng kinh doanh và định giá, chúng tôi khuyến nghị MUA đối với cổ phiếu HAH – giá mục tiêu 57,000 VND/cổ phiếu, tương đương với mức sinh lời 18.8% so với giá đóng cửa ngày 17/12/2026.",
-    "Doanh thu 1,348 1,419 5% 3,792 4,218 11% Hoàn thành 82% doanh thu kế hoạch 2026 (5,140 tỷ VND) Khai thác cảng 83 99 19% 255 273 7% Sản lượng hàng qua cảng đạt 143 nghìn TEU (-7% yoy) do (1) HAH chuyển một phần sản lượng sang cảng Nam Hải Đình Vũ của VSC nhằm giảm tải cho cảng Hải An và (2) hai tàu Haian Rose và Haian East chuyển sang cho thuê định hạn từ cuối năm 2025.",
-    "Khai thác tàu 1,007 1,066 6% 2,983 3,371 13% Doanh thu tăng 6% yoy dù sản lượng vận tải đạt 158 nghìn Teu, giảm 15% yoy (hàng nội địa -19% yoy, hàng XNK -8% yoy), chủ yếu nhờ gia tăng doanh thu cho thuê tàu định hạn khi (1) bổ sung tàu Haian Iris từ tháng 10/2025 và (2) chuyển hai tàu Haian Rose và Haian East sang cho thuê từ cuối năm 2025.",
-    "Tuy nhiên, áp lực dư cung dự kiến gia tăng trong giai đoạn 2027–2028 khi theo báo cáo Intermodal Weekly Market Report, khoảng 76% công suất tàu feeder đang đặt đóng được bàn giao, tập trung chủ yếu ở nhóm tàu 1,000– 1,999 TEU."
+    "9T2026 ghi nhận doanh thu 4,218 tỷ VND (+11% yoy) và LNST 1,184 tỷ VND (+14% yoy), hoàn thành 95% kế hoạch năm.",
+    "Dự phóng năm 2026F/2027F doanh thu đạt 5,380/5,752 tỷ VND; LNST công ty mẹ đạt 1,289/1,356 tỷ VND.",
+    "Sản lượng vận tải kỳ vọng tăng 7%/18% yoy trong năm 2027/2028 nhờ mở rộng tuyến quốc tế và nhận tàu mới.",
+    "Kế hoạch bổ sung 10 tàu giúp tổng sức chở đội tàu vượt 80,000 TEU (+125%) vào cuối năm 2029."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 57000,
-    "gia_hien_tai": null,
+    "gia_hien_tai": 48000,
     "upside": 18.8,
-    "phuong_phap": "DCF, P/E, P/B",
+    "phuong_phap": "Chiết khấu dòng tiền (DCF)",
     "nhan_xet": [
-     "Dựa trên triển vọng kinh doanh và định giá, chúng tôi khuyến nghị MUA đối với cổ phiếu HAH – giá mục tiêu 57,000 VND/cổ phiếu, tương đương với mức sinh lời 18.8% so với giá đóng cửa ngày 17/12/2026.",
-     "Mức giá mục tiêu cho HAH là 57,000 VND/cổ phiếu, tương ứng tiềm năng tăng giá 18.8% so với mức giá đóng cửa ngày 17/12/2026, dựa trên các giả định chính:"
+     "Định giá DCF với chu kỳ dự phóng đến năm 2035 phản ánh dòng tiền từ đội tàu đóng mới, cho giá mục tiêu 57,000 VND/cp.",
+     "HAH đang giao dịch tại P/B 1.7x, thấp hơn mức trung bình lịch sử 1.9x dù duy trì ROE ở mức cao quanh 25%."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Doanh thu 1,348 1,419 5% 3,792 4,218 11% Hoàn thành 82% doanh thu kế hoạch 2026 (5,140 tỷ VND) Khai thác cảng 83 99 19% 255 273 7% Sản lượng hàng qua cảng đạt 143 nghìn TEU (-7% yoy) do (1) HAH chuyển một phần sản lượng sang cảng Nam Hải Đình Vũ của VSC nhằm giảm tải cho cảng Hải An và (2) hai tàu Haian Rose và Haian East chuyển sang cho thuê định hạn từ cuối năm 2025.",
-    "Khai thác tàu 1,007 1,066 6% 2,983 3,371 13% Doanh thu tăng 6% yoy dù sản lượng vận tải đạt 158 nghìn Teu, giảm 15% yoy (hàng nội địa -19% yoy, hàng XNK -8% yoy), chủ yếu nhờ gia tăng doanh thu cho thuê tàu định hạn khi (1) bổ sung tàu Haian Iris từ tháng 10/2025 và (2) chuyển hai tàu Haian Rose và Haian East sang cho thuê từ cuối năm 2025.",
-    "Doanh thu 5,091 5,380 6% 5,752 7% Hoàn thành 105% doanh thu kế hoạch 2026 (5,140 tỷ VND) Khai thác cảng 336 357 6% 347 -3% Sản lượng hàng qua cảng dự kiến giảm lần lượt 7.6%/6.8% yoy trong năm 2026/2027 do HAH điều chuyển một phần nguồn hàng sang hệ thống cảng của VSC và sản lượng vận tải nội địa suy giảm."
+    "Lũy kế 9T2026: Doanh thu đạt 4,218 tỷ VND (+11% yoy), LNST đạt 1,184 tỷ VND (+14% yoy).",
+    "Dự phóng 2026F: Doanh thu 5,380 tỷ VND (+6% yoy), LNST thuộc cổ đông công ty mẹ 1,289 tỷ VND (+7% yoy).",
+    "Dự phóng 2027F: Doanh thu 5,752 tỷ VND (+7% yoy), LNST thuộc cổ đông công ty mẹ 1,356 tỷ VND (+5% yoy)."
    ],
    "hien_tai": [
-    "Tổng sức chở đội tàu HAH đến cuối 2029 dự kiến đạt trên 80,000 TEU (+125% so với hiện tại), tạo điều kiện mở rộng mạng lưới vận tải quốc tế và nâng cao lợi thế cạnh tranh về chi phí.",
-    "Doanh nghiệp duy trì vị thế là doanh nghiệp vận tải nội địa lớn nhất Việt Nam với thị phần duy trì 27-28%."
+    "Là doanh nghiệp vận tải biển nội địa lớn nhất Việt Nam với thị phần duy trì 27-28%.",
+    "Sở hữu đội tàu container 21 chiếc quy mô từ 800 - 3,500 TEU, tổng sức chở đạt 35,700 TEU."
    ],
    "kho_khan": [
-    "Chúng tôi lưu ý rủi ro giảm giá của HAH có thể đến từ (1) giá cước vận tải và giá thuê định hạn điều chỉnh mạnh hơn dự kiến trong bối cảnh dư cung đội tàu container toàn cầu, (2) hiệu suất khai thác đội tàu mới thấp hơn kỳ vọng, (3) áp lực chi phí lãi vay trong quá trình mở rộng đội tàu và (4) biến động giá nhiên liệu không được phản ánh đầy đủ vào giá cước.",
-    "Bên cạnh đó, khả năng bình thường hóa tuyến vận tải qua kênh đào Suez có thể giải phóng thêm công suất đội tàu, gia tăng áp lực cạnh tranh trên các tuyến nội Á.",
-    "Giá thuê định hạn duy trì ở mức cao, bù đắp một phần áp lực điều chỉnh giá cước vận tải"
+    "Giá cước vận tải bình quân dự kiến giảm 3%/năm giai đoạn 2027–2028 do áp lực dư cung tàu container toàn cầu.",
+    "Gia tăng áp lực chi phí khấu hao và chi phí lãi vay (chi phí tài chính 2027F tăng 27%) khi mở rộng đội tàu.",
+    "Sản lượng khai thác cảng suy giảm do điều chuyển bớt nguồn hàng sang cảng Nam Hải Đình Vũ của VSC."
    ],
    "tac_dong": [
-    "Mở rộng đội tàu tạo động lực tăng trưởng dài hạn nhưng gia tăng áp lực chi phí",
-    "Bên cạnh đó, hiệu quả kinh doanh mảng khai thác cảng cải thiện đáng kể nhờ điều chỉnh tăng giá dịch vụ và tối ưu chi phí khai thác.",
-    "Giá cước vận tải nội Á duy trì ở mức cao trong năm 2026, với chỉ số IACI của Drewry tiếp tục tăng đạt 1,542 USD/FEU vào ngày 17/12/2026, hơn gấp đôi cùng kỳ, nhờ nhu cầu vận tải tăng và tình trạng tắc nghẽn tại các cảng trong khu vực."
+    "76% công suất tàu feeder đặt đóng được bàn giao trong 2027-2028 cùng việc tái mở kênh Suez gây áp lực dư cung.",
+    "Nguồn cung tàu cho thuê hạn chế hỗ trợ giá thuê định hạn duy trì tích cực trong năm 2027.",
+    "Rủi ro biến động giá nguyên nhiên liệu không được bù đắp kịp thời vào giá cước vận tải."
    ],
    "trien_vong": [
-    "Chúng tôi dự phóng sản lượng vận tải của HAH tăng lần lượt 7%/18% yoy trong năm 2027/2028 và đạt CAGR 8% trong giai đoạn 2026–2030, được hỗ trợ bởi (1) triển vọng nhu cầu vận tải nội Á tích cực, (2) mở rộng mạng lưới vận tải quốc tế thông qua khai thác các tuyến mới và hợp tác với các hãng tàu lớn và (3) bổ sung công suất từ các tàu đóng mới.",
-    "Chúng tôi kỳ vọng sản lượng vận tải của HAH tăng lần lượt 7%/18% yoy trong năm 2027/2028 và đạt 844 nghìn TEU vào năm 2030, tương ứng CAGR 8% trong giai đoạn 2026–2030, được hỗ trợ bởi:",
-    "Chúng tôi dự phóng giá cước vận tải bình quân của HAH giảm 3%/năm trong giai đoạn 2027–2028 trước áp lực dư cung đội tàu container toàn cầu."
+    "Sản lượng vận tải dự phóng tăng trưởng CAGR 8% giai đoạn 2026–2030, đạt 844 nghìn TEU vào 2030.",
+    "Mở rộng mạng lưới quốc tế nhờ tăng gấp đôi tần suất tuyến CVI (Việt Nam - Ấn Độ) và hợp tác cùng hãng ONE.",
+    "Hoạt động cho thuê tàu định hạn với giá tốt tiếp tục bù đắp áp lực điều chỉnh giá cước vận tải."
    ],
    "du_an": [
-    "Tuy nhiên, chúng tôi lưu ý áp lực gia tăng chi phí khấu hao và lãi vay có thể hạn chế tăng trưởng lợi nhuận trong những năm đầu mở rộng công suất."
+    "Kế hoạch bổ sung 10 tàu container (4 tàu 3,006 TEU, 4 tàu 7,165 TEU, 2 tàu 1,928 TEU) giao rải rác 2027–2029.",
+    "Nâng tổng sức chở đội tàu vượt 80,000 TEU (+125%) đến cuối năm 2029 để khai thác tuyến dài và đa dạng tàu cho thuê."
    ],
    "tin_moi": [],
-   "diem_xu_huong": 7,
    "pages": 11,
    "from": "pdf",
    "chars": 26041,
-   "ai": false
+   "ai": true
   },
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_POW_20261218.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_POW_20261218.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_POW_20261218.pdf",
-   "done": "2026-12-18 17:35",
+   "done": "2026-12-18 20:26",
    "v": 3,
-   "ket_luan": "Trong Q3/2026, POW ghi nhận doanh thu và LNST công ty mẹ đạt lần lượt 16,772 tỷ VND (+113.5% YoY) và 1,860 tỷ VND (+129.8% YoY), chủ yếu nhờ sản lượng điện tăng 61.2% YoY, NT3&4 đóng góp trọn quý, và các khoản thu nhập từ hoàn nhập dự phòng và lãi tỷ giá.",
+   "ket_luan": "KBSV duy trì khuyến nghị MUA đối với POW với giá mục tiêu 18,500 VND/cp nhờ kết quả kinh doanh cốt lõi bứt phá mạnh mẽ, đóng góp tích cực từ NT3&4 và nhu cầu huy động nhiệt điện cao trong bối cảnh thiếu điện.",
    "y_chinh": [
-    "Cơ chế bù Qc (thanh toán phần bù chênh lệch giữa sản lượng thực phát và sản lượng hợp đồng) với mức alpha tối thiểu 65% sẽ tiếp tục bảo đảm dòng tiền cho NT3&4, giúp lợi nhuận gộp của NT3&4 năm 2027 dự phóng tăng 30% YoY.",
-    "Áp lực cạnh tranh từ Quảng Trạch 1 dự kiến được đẩy lùi sang H2/2027 khi El Nino suy yếu.",
-    "Dựa trên định giá SOTP và EV/EBITDA, triển vọng kinh doanh cũng như xem xét các rủi ro có thể phát sinh, chúng tôi khuyến nghị MUA đối với cổ phiếu POW.",
-    "Các nhà máy điện khí (Cà Mau 1&2 1,500 MW, Nhơn Trạch 1 450 MW, Nhơn Trạch 2 750 MW và Nhơn Trạch 3&4) chiếm khoảng 74% công suất."
+    "Q3/2026 LNST công ty mẹ đạt 1,860 tỷ VND (+129.8% YoY), LNTT cốt lõi tăng 2.4 lần đạt khoảng 1,900 tỷ VND sau khi loại trừ bất thường.",
+    "Vũng Áng 1 hưởng lợi huy động cao tới giữa năm 2027 nhờ El Nino mạnh làm suy giảm thủy điện và nguồn than dồi dào.",
+    "NT3&4 vận hành thương mại tạo động lực tăng trưởng mới, được bảo vệ dòng tiền nhờ cơ chế bù Qc tối thiểu 65%.",
+    "Định giá POW hấp dẫn với mức EV/EBITDA khoảng 4.6x, tiệm cận vùng đáy lịch sử và mở ra mức upside 44%."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 18500,
     "gia_hien_tai": 12850,
     "upside": 44.0,
-    "phuong_phap": "DCF, P/E, P/B, EV/EBITDA",
+    "phuong_phap": "SOTP 50% + EV/EBITDA 50%",
     "nhan_xet": [
-     "Khuyến nghị MUA với giá mục tiêu 18,500 VND/cổ phiếu",
-     "Dựa trên định giá SOTP và EV/EBITDA, triển vọng kinh doanh cũng như xem xét các rủi ro có thể phát sinh, chúng tôi khuyến nghị MUA đối với cổ phiếu POW."
+     "Áp dụng EV/EBITDA mục tiêu 8.0x trên mức EBITDA bình quân giai đoạn 2027F–2029F.",
+     "Mức định giá EV/EBITDA hiện tại 4.6x thấp hơn đáng kể mức bình quân 5 năm (6.0x) và tiệm cận đáy lịch sử.",
+     "Giá mục tiêu tương ứng mức tăng giá kỳ vọng 44% so với giá đóng cửa ngày 17/12/2026."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Q3/2026 doanh thu đạt 16,772 tỷ VND (+113.5% YoY), LNST công ty mẹ đạt 1,860 tỷ VND (+129.8% YoY).",
+    "Lũy kế 9T/2026, POW hoàn thành 92.7% kế hoạch doanh thu và 139% kế hoạch LNST đã điều chỉnh.",
+    "Dự phóng năm 2026F doanh thu thuần đạt 59,611 tỷ VND (+73.8% YoY), LNST công ty mẹ đạt 5,618 tỷ VND (+131.5% YoY).",
+    "Dự phóng năm 2027F doanh thu đạt 55,898 tỷ VND (-6% YoY) và LNST công ty mẹ đạt 3,846 tỷ VND (-32% YoY) do nền 2026 có thu nhập bất thường."
+   ],
+   "hien_tai": [
+    "Tổng công suất phát điện đạt khoảng 5.8 GW, trong đó các nhà máy điện khí chiếm 74% công suất.",
+    "Tồn kho nhiên liệu than tại Vũng Áng 1 duy trì mức dồi dào trong Q3/2026 cùng nguồn cung ổn định từ TKV.",
+    "Sản lượng điện thương phẩm 9T/2026 tăng 49.6% YoY lên 19,326 triệu kWh nhờ bổ sung đóng góp từ NT3&4."
+   ],
+   "kho_khan": [
+    "Cụm Cà Mau 1&2 chịu áp lực thiếu hụt nguồn khí từ năm 2027 do mỏ PM3-CAA suy giảm và hết khí trả trước.",
+    "Áp lực cạnh tranh công suất gia tăng từ nhà máy Quảng Trạch 1 khi vận hành từ nửa cuối năm 2027.",
+    "Chi phí LNG đầu vào cao khiến sản lượng phát thực tế của NT3&4 có thời điểm thấp hơn hợp đồng."
+   ],
+   "tac_dong": [
+    "El Nino mạnh kéo dài tới giữa 2027 làm suy giảm thủy điện miền Bắc, thúc đẩy huy động nhiệt điện.",
+    "Nguy cơ thiếu 4,256 MW công suất năm 2027 và đường dây 500kV mạch 3 tạo dư địa tăng Qc cho điện khí.",
+    "Cơ chế bù Qc tối thiểu 65% giúp bảo đảm dòng tiền và doanh thu cho cụm nhà máy LNG NT3&4.",
+    "Khung giá điện khí LNG năm 2026 được điều chỉnh tăng 3.8% lên mức 3,453.72 VND/kWh."
+   ],
+   "trien_vong": [
+    "Sản lượng điện than năm 2027F dự báo tăng 4.5% YoY lên 6,955 triệu kWh nhờ Vũng Áng 1 phát điện cao trong H1/2027.",
+    "Lợi nhuận gộp năm 2027F của NT3&4 dự kiến tăng trưởng 30% YoY, chiếm 32% tổng doanh thu toàn doanh nghiệp.",
+    "Khung giá LNG mới hỗ trợ POW đàm phán hợp đồng PPA thuận lợi cho các dự án nguồn điện tiếp theo."
+   ],
+   "du_an": [
+    "Nhơn Trạch 3&4 (khoảng 1,600 MW) đã vận hành thương mại từ đầu năm 2026.",
+    "Dự án LNG Quảng Ninh (1,500 MW) đã nhận 100% mặt bằng tháng 4/2026, đang thực hiện thỏa thuận đấu nối lưới điện.",
+    "Dự án LNG Quỳnh Lập và LNG Vũng Áng 3 dự kiến hoàn thành báo cáo khả thi trong tháng 1/2027 và Q1/2027.",
+    "Tổ máy Cà Mau 1 dự kiến đại tu 60 ngày từ tháng 2/2027 nhằm cải thiện suất hao nhiệt."
+   ],
+   "tin_moi": [
+    "Bộ Công Thương ban hành Quyết định 2972/QĐ-BCT phê duyệt khung giá phát điện LNG 2026 ở mức 3,453.72 VND/kWh.",
+    "Mỏ khí Sư Tử Trắng 2B đã đón dòng khí thương mại đầu tiên, giúp gia tăng nguồn cung khí nội địa.",
+    "POW ghi nhận hoàn nhập khoảng 325 tỷ VND dự phòng phải thu EPTC và 189 tỷ VND lãi tỷ giá trong Q3/2026."
+   ],
+   "pages": 11,
+   "from": "pdf",
+   "chars": 29820,
+   "ai": true
+  },
+  "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf": {
+   "url": "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
+   "doc": "https://www.vcbs.com.vn/storage/ttpt_reports/20261218/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
+   "done": "2026-12-18 20:26",
+   "v": 3,
+   "vcbs_storage": 1,
+   "ket_luan": "Chúng tôi kỳ vọng đà phục hồi huy động, kết hợp với việc mở rộng tệp khách hàng bán lẻ và SME, phát triển hệ sinh thái ngân hàng số sẽ tiếp tục hỗ trợ BVB củng cố nền tảng nguồn vốn và nâng cao năng lực cạnh tranh huy động trong thời gian tới.",
+   "y_chinh": [
+    "Chúng tôi ước tính LNTT của BVB cho năm 2026F và 2027F lần lượt đạt 1.032 tỷ đồng (+97,8% yoy) và 1.169 tỷ đồng (+13,2% yoy), tương đương BVPS lần lượt đạt 11.592 đồng/cổ phiếu và 12.168 đồng/cổ phiếu.",
+    "Chúng tôi khuyến nghị cổ phiếu BVB với giá mục tiêu 12.962 đồng/cp.",
+    "Bên cạnh đó, chiến lược phát triển ngân hàng bán lẻ và SME thông qua nền tảng số và hệ sinh thái đối tác được kỳ vọng tạo thêm dư địa gia tăng thu nhập ngoài lãi, qua đó hỗ trợ đa dạng hóa nguồn thu và cải thiện hiệu quả sinh lời trong trung hạn.",
+    "hoạt động được kỳ vọng giúp BVB cải thiện ROE trong trung hạn."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": 12962.0,
+    "gia_hien_tai": 18000.0,
+    "upside": -28.0,
+    "phuong_phap": "P/E, P/B",
+    "nhan_xet": [
+     "Chúng tôi khuyến nghị cổ phiếu BVB với giá mục tiêu 12.962 đồng/cp."
     ]
    },
    "xu_huong": "Tích cực",
    "cach": "tự động (luật)",
    "loi_nhuan": [
-    "Trong Q3/2026, POW ghi nhận doanh thu và LNST công ty mẹ đạt lần lượt 16,772 tỷ VND (+113.5% YoY) và 1,860 tỷ VND (+129.8% YoY), chủ yếu nhờ sản lượng điện tăng 61.2% YoY, NT3&4 đóng góp trọn quý, và các khoản thu nhập từ hoàn nhập dự phòng và lãi tỷ giá.",
-    "Trong Q3/2026, POW ghi nhận doanh thu và LNST cổ đông công ty mẹ đạt lần lượt 16,772 tỷ VND (+113.5% YoY) và 1,860 tỷ VND (+129.8% YoY), chủ yếu nhờ sản lượng điện tăng 61.2% YoY lên 6,294 triệu kWh.",
-    "Vũng Áng 1 hưởng lợi từ El Nino mạnh kéo dài đến giữa năm 2027, giúp sản lượng và doanh thu (loại trừ khoản bất thường) dự kiến tăng lần lượt 4.5%/2.0% YoY."
+    "Chúng tôi ước tính LNTT của BVB cho năm 2026F và 2027F lần lượt đạt 1.032 tỷ đồng (+97,8% yoy) và 1.169 tỷ đồng (+13,2% yoy), tương đương BVPS lần lượt đạt 11.592 đồng/cổ phiếu và 12.168 đồng/cổ phiếu.",
+    "Mức tăng này chủ yếu nhờ lãi thuần từ kinh doanh ngoại hối (đạt 73 tỷ đồng, tăng 36% yoy) và mảng kinh doanh khác tăng gấp 4,5 lần cùng kỳ.",
+    "Lũy kế 9T.2026, BVB ghi nhận tổng thu nhập hoạt động đạt 2.841 tỷ đồng (+36,16% yoy) và lợi nhuận trước thuế đạt 825,01 tỷ đồng, tương đương tăng gần 90% yoy."
    ],
    "hien_tai": [
-    "Mức này thấp hơn đáng kể so với trung bình 5 năm (khoảng 6.0x), nằm dưới ngưỡng −1 độ lệch chuẩn và tiệm cận vùng đáy lịch sử 4.2–4.5x từng ghi nhận trong giai đoạn 2022–2023, cho thấy mặt bằng định giá hiện tại đang ở mức hấp dẫn.",
-    "Giá trị tồn kho nhiên liệu than của một số doanh nghiệp niêm yết Tồn kho nhiên liệu than của Vũng Áng 1 dồi dào, duy trì ở mức cao tại Q3/2026, hỗ trợ khả năng huy động cao của nhà máy."
+    "Tỷ lệ sở hữu nước ngoài (FOL): Hiện tại, BVB đang áp dụng giới hạn tỷ lệ sở hữu nước ngoài (FOL) tối đa ở mức 5%.",
+    "Tỷ lệ CASA: Tính đến cuối Q3.2026, tỷ lệ CASA của BVB đạt 8,7%, ghi nhận xu hướng"
    ],
    "kho_khan": [
-    "Áp lực cạnh tranh từ Quảng Trạch 1 dự kiến được đẩy lùi sang H2/2027 khi El Nino suy yếu.",
-    "So với báo cáo trước, chúng tôi đánh giá áp lực cạnh tranh từ Quảng Trạch 1 thấp hơn và được đẩy lùi sang H2/2027 thay vì ngay từ đầu năm, khi El Nino suy yếu và thủy điện miền Bắc phục hồi vào mùa mưa.",
-    "Ở một khía cạnh khác, cụm Cà Mau 1&2 dự kiến đối mặt áp lực nguồn khí từ năm 2027 khi khí từ mỏ PM3-CAA suy giảm."
+    "Vượt qua những khó khăn ban đầu, tăng vốn điều lệ từ 5 tỷ đồng lên 80 tỷ đồng",
+    "Tuy nhiên, việc gia tăng tỷ trọng các nguồn vốn này, vốn có mức lãi suất huy động tương đối cạnh tranh, phần nào tạo áp lực lên chi phí vốn của ngân hàng.",
+    "Các khoản nợ xấu phát sinh chủ yếu liên quan đến một số khách hàng cá nhân gặp khó khăn tạm thời về dòng tiền và khả năng trả nợ."
    ],
    "tac_dong": [
-    "Thu nhập tài chính 223 549 146.6% 637 1,201 88.4% Chủ yếu nhờ lãi tiền gửi ngân hàng và khoảng 189 tỷ VND lãi đánh giá lại tỷ giá.",
-    "Dù các tham số nhiên liệu được điều chỉnh giảm (giá LNG nhập khẩu từ 14.05 xuống 13.41 USD/triệu BTU; chi phí vận chuyển, tái hóa khí và tồn trữ từ 2.59 xuống 1.83 USD/triệu BTU), khung giá vẫn tăng nhờ phần chi phí ngoài nhiên liệu (vốn đầu tư, vận hành bảo dưỡng) được nâng khoảng 50% theo ước tính của KBSV.",
-    "VND 16,200 (NT3&4 có giá bán và bao tiêu thấp hơn)"
+    "Chúng tôi cho rằng động lực tăng trưởng lợi nhuận của BVB trong thời gian tới chủ yếu đến từ tăng trưởng thu nhập cốt lõi, được hỗ trợ bởi mở rộng tài sản sinh lời và cải thiện NIM.",
+    "Trong bối cảnh chưa có lợi thế lớn về nguồn tiền gửi giá rẻ từ các hệ sinh thái doanh nghiệp và chuỗi giá trị quy mô lớn, BVB tiếp tục duy trì chính sách lãi suất huy động linh hoạt để tăng cường khả năng cạnh tranh và thu hút khách hàng.",
+    "Đồng thời, cơ cấu này nhìn chung phù hợp với xu hướng phân bổ dòng vốn tín dụng của ngành ngân hàng, khi nhu cầu vốn tiếp tục tập trung vào các lĩnh vực như bất động sản, thương mại và đầu tư công."
    ],
    "trien_vong": [
-    "Cơ chế bù Qc (thanh toán phần bù chênh lệch giữa sản lượng thực phát và sản lượng hợp đồng) với mức alpha tối thiểu 65% sẽ tiếp tục bảo đảm dòng tiền cho NT3&4, giúp lợi nhuận gộp của NT3&4 năm 2027 dự phóng tăng 30% YoY.",
-    "Theo đó, chúng tôi dự phóng sản lượng điện than của POW năm 2027 đạt 6,955 triệu kWh (+4.5% YoY), trong khi doanh thu đạt 12,850 tỷ VND (-13.1% YoY) do mức nền năm 2026 bao gồm các khoản thu ngoài thị trường không lặp lại; nếu loại trừ các khoản này, doanh thu tăng 2.0% YoY.",
-    "Chúng tôi kỳ vọng các nhà máy điện khí Đông Nam Bộ của POW sẽ duy trì hoạt động ổn định trong năm 2027, được hỗ trợ đồng thời bởi nhu cầu huy động, nguồn cung nhiên liệu và cơ chế hợp đồng."
+    "Chúng tôi kỳ vọng đà phục hồi huy động, kết hợp với việc mở rộng tệp khách hàng bán lẻ và SME, phát triển hệ sinh thái ngân hàng số sẽ tiếp tục hỗ trợ BVB củng cố nền tảng nguồn vốn và nâng cao năng lực cạnh tranh huy động trong thời gian tới.",
+    "Chúng tôi cho rằng diễn biến nợ nhóm 2 sẽ phụ thuộc đáng kể vào khả năng phục hồi dòng tiền của khách hàng, cũng như mặt bằng lãi suất và điều kiện kinh doanh trong thời gian tới. + Tính đến cuối Q3.2026, tỷ lệ LLCR của BVB đạt 46,3%, duy trì tương đối ổn định so với cuối năm 2025 và ghi nhận cải thiện nhẹ so với hai quý đầu năm.",
+    "Chúng tôi kỳ vọng việc tiếp tục mở rộng hệ sinh thái ngân hàng số, gia tăng tệp khách hàng và cải thiện tỷ trọng CASA sẽ hỗ trợ BVB từng bước củng cố nền tảng huy động vốn, qua đó nâng cao hiệu quả quản trị COF trong trung hạn."
    ],
    "du_an": [
-    "Các nhà máy điện khí (Cà Mau 1&2 1,500 MW, Nhơn Trạch 1 450 MW, Nhơn Trạch 2 750 MW và Nhơn Trạch 3&4) chiếm khoảng 74% công suất.",
-    "Theo POW, dự án điện khí LNG Quảng Ninh (1,500 MW) đã hoàn thành nhận bàn giao 100% mặt bằng (41.12 ha) vào tháng 4/2026 và đang hoàn thiện công tác thuê đất, thuê mặt biển (tổng diện tích quy hoạch khoảng 109.82 ha) theo hướng dẫn của tỉnh Quảng Ninh.",
-    "Bộ Công Thương cảnh báo nguy cơ thiếu khoảng 4,256 MW công suất năm 2027, mở ra dư địa nâng Qc cho các nhà máy điện khí."
+    "lệ dự kiến lên mức 9.912 tỷ đồng nhằm phục vụ các mục tiêu chiến lược và mở rộng quy mô kinh doanh.",
+    "8.00% Bán buôn, bán lẻ BĐS Hộ kinh doanh Nông-lâm-thủy sản Dịch vụ Xây dựng Sản xuất Khác",
+    "Ngân hàng tập trung vào các sản phẩm tín dụng cá nhân, SME và bất động sản, đồng thời đẩy mạnh chuyển đổi số và hợp tác fintech nhằm mở rộng tệp khách hàng, tăng trưởng tín dụng và đa dạng hóa nguồn thu."
    ],
-   "tin_moi": [],
-   "diem_xu_huong": -7,
-   "pages": 11,
+   "tin_moi": [
+    "Vốn điều lệ đạt 6.408 tỷ đồng, niêm yết trên HOSE",
+    "Bên cạnh đó, ngân hàng đã thông qua kết quả chào bán trái phiếu ra công chúng năm 2026 với quy mô theo phương án phát hành là 1.300 tỷ đồng."
+   ],
+   "diem_xu_huong": 26,
+   "pages": 19,
    "from": "pdf",
-   "chars": 29820,
+   "chars": 31503,
    "ai": false
-  },
-  "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf": {
-   "url": "https://www.vcbs.com.vn/bao-cao-cap-nhat-bvb-18-12-2026.pdf",
-   "doc": "https://www.vcbs.com.vn/bao-cao-phan-tich/14266?login=false",
-   "done": "2026-12-18 17:34",
-   "v": 3,
-   "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 1
   },
   "https://www.mbs.com.vn/acb-bcpt-than-trong/": {
    "url": "https://www.mbs.com.vn/acb-bcpt-than-trong/",
@@ -53716,5 +53780,5 @@
    "ai": false
   }
  },
- "updated": "17:40 18/12/2026"
+ "updated": "20:35 18/12/2026"
 }
