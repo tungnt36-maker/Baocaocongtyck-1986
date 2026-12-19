@@ -53158,10 +53158,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-19 17:04",
+   "done": "2026-12-19 19:50",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 32
+   "tries": 33
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -54048,10 +54048,10 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/nlg-vn-market-perform-tp-vnd-22400-accelerated-handovers-to-drive-4q26-rebound",
-   "done": "2026-12-18 17:38",
+   "done": "2026-12-19 19:50",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_3Q2026UPDATED_CTG.pdf",
@@ -54511,7 +54511,16 @@
    "from": "pdf",
    "chars": 34299,
    "ai": false
+  },
+  "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-báo-cáo-kết-quả-giao-dịch-cổ-phiếu-của-người-nội-bộ-lê-đình-thắng-thay-thế-b": {
+   "url": "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-báo-cáo-kết-quả-giao-dịch-cổ-phiếu-của-người-nội-bộ-lê-đình-thắng-thay-thế-b",
+   "doc": null,
+   "done": "2026-12-19 19:50",
+   "v": 3,
+   "vcbs_storage": 1,
+   "error": "chưa có link riêng tới báo cáo",
+   "tries": 1
   }
  },
- "updated": "17:08 19/12/2026"
+ "updated": "19:53 19/12/2026"
 }
