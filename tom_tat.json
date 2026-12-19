@@ -53158,10 +53158,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-19 13:14",
+   "done": "2026-12-19 17:04",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 31
+   "tries": 32
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -54256,10 +54256,10 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/kbc-vn-market-perform-tp-vnd-30000-solid-land-bank-but-cash-flow-is-the-key-factor": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/kbc-vn-market-perform-tp-vnd-30000-solid-land-bank-but-cash-flow-is-the-key-factor",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/kbc-vn-market-perform-tp-vnd-30000-solid-land-bank-but-cash-flow-is-the-key-factor",
-   "done": "2026-12-18 13:36",
+   "done": "2026-12-19 17:04",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 1
+   "tries": 2
   },
   "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_Baocaocapnhat_HAH_20261218.pdf",
@@ -54513,5 +54513,5 @@
    "ai": false
   }
  },
- "updated": "13:17 19/12/2026"
+ "updated": "17:08 19/12/2026"
 }
