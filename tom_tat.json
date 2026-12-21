@@ -53622,10 +53622,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/nkg-xuat-khau-thep-can-nguoi-u-crc-sang-my-du-kien-ho-tro-tang-cong-suat-nha-may-nam-kim-phu-my-rui-ro-phong-ve-thuong-mai-van-hien-huu-bao-cao-dhcd-bat-thuong",
    "doc": null,
-   "done": "2026-12-21 00:52",
+   "done": "2026-12-21 14:18",
    "v": 3,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 40
+   "tries": 41
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/stk-ngung-theo-doi",
@@ -54936,7 +54936,7 @@
   "https://www.mbs.com.vn/acb-bcpt-than-trong/": {
    "url": "https://www.mbs.com.vn/acb-bcpt-than-trong/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/ACB_BCPT_20261217_1.pdf",
-   "done": "2026-12-18 17:34",
+   "done": "2026-12-21 14:18",
    "v": 3,
    "ket_luan": "Chúng tôi dự báo CLTS của ACB tại cuối 2027 sẽ tiếp tục xu hướng giảm như toàn ngành và đạt quanh mức lần lượt 1.3% và 0.5%.",
    "y_chinh": [
@@ -55004,12 +55004,20 @@
   "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-b%C3%A1o-c%C3%A1o-k%E1%BA%BFt-qu%E1%BA%A3-giao-d%E1%BB%8Bch-c%E1%BB%95-phi%E1%BA%BFu-c%E1%BB%A7a-ng%C6%B0%E1%BB%9Di-n%E1%BB%99i-b%E1%BB%99-l%C3%AA-%C4%91%C3%ACnh-th%E1%BA%AFng-thay-th%E1%BA%BF-b": {
    "url": "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-b%C3%A1o-c%C3%A1o-k%E1%BA%BFt-qu%E1%BA%A3-giao-d%E1%BB%8Bch-c%E1%BB%95-phi%E1%BA%BFu-c%E1%BB%A7a-ng%C6%B0%E1%BB%9Di-n%E1%BB%99i-b%E1%BB%99-l%C3%AA-%C4%91%C3%ACnh-th%E1%BA%AFng-thay-th%E1%BA%BF-b",
    "doc": null,
-   "done": "2026-12-21 00:52",
+   "done": "2026-12-21 14:18",
    "v": 3,
    "vcbs_storage": 1,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 7
+   "tries": 8
+  },
+  "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty": {
+   "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty",
+   "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty",
+   "done": "2026-12-21 14:18",
+   "v": 3,
+   "error": "trang cần đăng nhập / chạy JavaScript",
+   "tries": 1
   }
  },
- "updated": "03:06 21/12/2026"
+ "updated": "14:19 21/12/2026"
 }
