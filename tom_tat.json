@@ -55143,11 +55143,11 @@
   "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-b%C3%A1o-c%C3%A1o-k%E1%BA%BFt-qu%E1%BA%A3-giao-d%E1%BB%8Bch-c%E1%BB%95-phi%E1%BA%BFu-c%E1%BB%A7a-ng%C6%B0%E1%BB%9Di-n%E1%BB%99i-b%E1%BB%99-l%C3%AA-%C4%91%C3%ACnh-th%E1%BA%AFng-thay-th%E1%BA%BF-b": {
    "url": "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-b%C3%A1o-c%C3%A1o-k%E1%BA%BFt-qu%E1%BA%A3-giao-d%E1%BB%8Bch-c%E1%BB%95-phi%E1%BA%BFu-c%E1%BB%A7a-ng%C6%B0%E1%BB%9Di-n%E1%BB%99i-b%E1%BB%99-l%C3%AA-%C4%91%C3%ACnh-th%E1%BA%AFng-thay-th%E1%BA%BF-b",
    "doc": null,
-   "done": "2026-12-22 18:37",
+   "done": "2026-12-22 21:42",
    "v": 3,
    "vcbs_storage": 1,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 16
+   "tries": 17
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty",
@@ -55160,7 +55160,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
-   "done": "2026-12-22 18:37",
+   "done": "2026-12-22 21:42",
    "v": 3,
    "ket_luan": "Chúng tôi kỳ vọng biên lợi nhuận gộp của BMP sẽ phục hồi trong 2027 nhờ (1) áp lực từ các lô nguyên liệu giá cao dần suy giảm, (2) giá PVC resin hạ nhiệt trong bối cảnh triển vọng giá dầu giảm và áp lực dư cung tại Trung Quốc gia tăng, và (3) BMP tiếp tục duy trì mặt bằng giá bán đầu ra ở mức cao.",
    "y_chinh": [
@@ -55215,7 +55215,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
-   "done": "2026-12-22 18:37",
+   "done": "2026-12-22 21:42",
    "v": 3,
    "ket_luan": "Kỳ vọng biên lợi nhuận gộp năm 2027 đạt 19.4% nhờ (1) giá bán bình quân dự báo tăng 4.1% YoY và (2) diễn biến trái chiều của giá nguyên vật liệu đầu vào",
    "y_chinh": [
@@ -55290,5 +55290,5 @@
    "tries": 1
   }
  },
- "updated": "18:43 22/12/2026"
+ "updated": "21:42 22/12/2026"
 }
