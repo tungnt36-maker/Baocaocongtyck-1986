@@ -55100,20 +55100,136 @@
   "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-b%C3%A1o-c%C3%A1o-k%E1%BA%BFt-qu%E1%BA%A3-giao-d%E1%BB%8Bch-c%E1%BB%95-phi%E1%BA%BFu-c%E1%BB%A7a-ng%C6%B0%E1%BB%9Di-n%E1%BB%99i-b%E1%BB%99-l%C3%AA-%C4%91%C3%ACnh-th%E1%BA%AFng-thay-th%E1%BA%BF-b": {
    "url": "https://www.vcbs.com.vn/trung-tam-phan-tich?code=BCDN#dc4-b%C3%A1o-c%C3%A1o-k%E1%BA%BFt-qu%E1%BA%A3-giao-d%E1%BB%8Bch-c%E1%BB%95-phi%E1%BA%BFu-c%E1%BB%A7a-ng%C6%B0%E1%BB%9Di-n%E1%BB%99i-b%E1%BB%99-l%C3%AA-%C4%91%C3%ACnh-th%E1%BA%AFng-thay-th%E1%BA%BF-b",
    "doc": null,
-   "done": "2026-12-22 04:46",
+   "done": "2026-12-22 14:35",
    "v": 3,
    "vcbs_storage": 1,
    "error": "chưa có link riêng tới báo cáo",
-   "tries": 13
+   "tries": 14
   },
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/ntp-vn-outperform-tp-vnd-63100-resilient-growth-amid-interest-rate-and-market-uncertainty",
-   "done": "2026-12-21 14:18",
+   "done": "2026-12-22 14:35",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 1
+   "tries": 2
+  },
+  "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf": {
+   "url": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
+   "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
+   "done": "2026-12-22 14:35",
+   "v": 3,
+   "ket_luan": "Chúng tôi kỳ vọng biên lợi nhuận gộp của BMP sẽ phục hồi trong 2027 nhờ (1) áp lực từ các lô nguyên liệu giá cao dần suy giảm, (2) giá PVC resin hạ nhiệt trong bối cảnh triển vọng giá dầu giảm và áp lực dư cung tại Trung Quốc gia tăng, và (3) BMP tiếp tục duy trì mặt bằng giá bán đầu ra ở mức cao.",
+   "y_chinh": [
+    "Sản lượng tiêu thụ đạt 20,920 tấn, tăng 3% QoQ nhưng giảm 17% YoY, trong khi biên lợi nhuận gộp giảm 761 bps YoY xuống còn 40.3% do các lô nguyên liệu giá cao tích trữ trong Q2/2026 được phản ánh vào giá vốn trong kỳ.",
+    "Dựa trên triển vọng kết quả kinh doanh và định giá, chúng tôi nâng khuyến nghị lên MUA đối với cổ phiếu BMP với giá mục tiêu 152,300 VND/cổ phiếu, tương ứng tiềm năng tăng giá 18.8% so với đóng cửa ngày 21/12/2026.",
+    "Chúng tôi đánh giá đây là chiến lược kinh doanh thận trọng của BMP nhằm đảm bảo khả năng sinh lời và kỳ vọng sản lượng sẽ phục hồi trong 2027 khi công ty từng bước mở rộng trở lại các chương trình chiết khấu.",
+    "Kỳ vọng sự phục hồi của hoạt động xây dựng dân dụng tại miền Nam và việc tái triển khai các chương trình chiết khấu sẽ thúc đẩy sản lượng tiêu thụ trong 2027."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 152300,
+    "gia_hien_tai": 128200,
+    "upside": 18.8,
+    "phuong_phap": "DCF, P/E, P/B",
+    "nhan_xet": [
+     "Dựa trên triển vọng kết quả kinh doanh và định giá, chúng tôi nâng khuyến nghị lên MUA đối với cổ phiếu BMP với giá mục tiêu 152,300 VND/cổ phiếu, tương ứng tiềm năng tăng giá 18.8% so với đóng cửa ngày 21/12/2026.",
+     "Khuyến nghị MUA, giá mục tiêu 152,300 VND/cổ phiếu"
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Sản lượng tiêu thụ đạt 20,920 tấn, tăng 3% QoQ nhưng giảm 17% YoY, trong khi biên lợi nhuận gộp giảm 761 bps YoY xuống còn 40.3% do các lô nguyên liệu giá cao tích trữ trong Q2/2026 được phản ánh vào giá vốn trong kỳ.",
+    "Doanh thu và LNST của BMP trong Q3/2026 đạt lần lượt 1,463/319 tỷ VND, giảm 5%/9% YoY.",
+    "Sản lượng tiêu thụ của BMP trong Q3/2026 Sản lượng tiêu thụ của BMP trong Q3/2026 đạt 20,920 tấn, tăng 3% QoQ nhưng giảm 17% YoY."
+   ],
+   "hien_tai": [
+    "Nhựa Bình Minh (BMP) là doanh nghiệp hàng đầu trong lĩnh vực sản xuất ống nhựa với thị phần dẫn đầu tại thị trường nội địa (27% vào cuối 2023), thị trường chính tập trung tại khu vực miền Nam."
+   ],
+   "kho_khan": [
+    "KQKD Q3/2026 suy giảm do áp lực chi phí nguyên vật liệu đầu vào",
+    "BMP tiếp tục duy trì chiến lược kinh doanh thận trọng, ưu tiên đảm bảo khả năng sinh lời hơn tăng trưởng sản lượng trong bối cảnh môi trường kinh doanh kém thuận lợi."
+   ],
+   "tac_dong": [
+    "Chính sách này giúp BMP linh hoạt hỗ trợ các đại lý tùy theo diễn biến nhu cầu thị trường, đồng thời duy trì mặt bằng giá bán đã thiết lập."
+   ],
+   "trien_vong": [
+    "Chúng tôi kỳ vọng biên lợi nhuận gộp của BMP sẽ phục hồi trong 2027 nhờ (1) áp lực từ các lô nguyên liệu giá cao dần suy giảm, (2) giá PVC resin hạ nhiệt trong bối cảnh triển vọng giá dầu giảm và áp lực dư cung tại Trung Quốc gia tăng, và (3) BMP tiếp tục duy trì mặt bằng giá bán đầu ra ở mức cao.",
+    "Với đặc thù ống nhựa được sử dụng nhiều trong giai đoạn thi công hệ thống cơ điện và hoàn thiện công trình, sự phục hồi của thị trường bất động sản kỳ vọng sẽ tác động tích cực tới nhu cầu tiêu thụ ống nhựa kể từ H2/2027, trong điều kiện mặt bằng lãi suất hạ nhiệt và khả năng hấp thụ nguồn cung cải thiện ở khu vực miền Nam.",
+    "Chúng tôi đánh giá đây là chiến lược kinh doanh thận trọng của BMP nhằm đảm bảo khả năng sinh lời và kỳ vọng sản lượng sẽ phục hồi trong 2027 khi công ty từng bước mở rộng trở lại các chương trình chiết khấu."
+   ],
+   "du_an": [
+    "BMP có 4 nhà máy với tổng công suất đạt 150,000 tấn/năm."
+   ],
+   "tin_moi": [],
+   "diem_xu_huong": -12,
+   "pages": 10,
+   "from": "pdf",
+   "chars": 23970,
+   "ai": false
+  },
+  "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf": {
+   "url": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
+   "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
+   "done": "2026-12-22 14:35",
+   "v": 3,
+   "ket_luan": "Kỳ vọng biên lợi nhuận gộp năm 2027 đạt 19.4% nhờ (1) giá bán bình quân dự báo tăng 4.1% YoY và (2) diễn biến trái chiều của giá nguyên vật liệu đầu vào",
+   "y_chinh": [
+    "Giải ngân đầu tư công tăng tốc tiếp tục hỗ trợ nhu cầu thép xây dựng, trong khi các biện pháp phòng vệ thương mại đối với HRC Trung Quốc giúp HPG mở rộng thị phần HRC từ 34.8% lên 42.5% trong Q3/2026.",
+    "HPG tiếp tục mở rộng năng lực sản xuất với tổng công suất tối đa dự kiến đạt 18 triệu tấn/năm vào năm 2028, nhờ đóng góp từ nhà máy tại Long An và việc mở rộng các khu liên hợp Hải Dương, Dung Quất.",
+    "Đối với các sản phẩm có giá trị gia tăng cao, dự án thép ray và thép đặc biệt đã hoàn thành 80% tiến độ, dự kiến cho sản phẩm đầu tiên trong Q1/2027, trong khi nhà máy thép chất lượng cao đang vận hành thử nghiệm.",
+    "Trong Q3/2026, doanh thu thuần và lợi nhuận gộp của HPG lần lượt đạt 62,214/11,922 tỷ đồng, tăng 71%/96% YoY."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 28200,
+    "gia_hien_tai": 21000.0,
+    "upside": 46.0,
+    "phuong_phap": "DCF, P/E, P/B, EV/EBITDA",
+    "nhan_xet": [
+     "Chúng tôi sử dụng 2 phương pháp định giá là chiết khấu dòng tiền doanh nghiệp (FCFF) và so sánh P/B lịch sử của Hòa Phát để định giá cổ phiếu HPG, với tỷ trọng 50% cho mỗi phương pháp.",
+     "Dựa trên triển vọng kinh doanh và kết quả định giá, chúng tôi đưa ra khuyến nghị MUA với giá mục tiêu 28,200 VND/cổ phiếu, tương ứng mức tăng giá tiềm năng 46% so với giá đóng cửa ngày 21/12/2026."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Trong Q3/2026, doanh thu thuần và lợi nhuận gộp của HPG lần lượt đạt 62,214/11,922 tỷ đồng, tăng 71%/96% YoY.",
+    "Biên lợi nhuận gộp và biên LNST lần lượt đạt 19.2%/13.3%, nhờ giá bán thép cải thiện và lợi thế từ nguồn nguyên liệu tồn kho giá thấp.",
+    "KQKD Q3/2026 tăng trưởng mạnh nhờ sản lượng tiêu thụ và biên lợi nhuận cải thiện"
+   ],
+   "hien_tai": [
+    "Tổng sản lượng thép tiêu thụ của HPG trong Q3/2026 và lũy kế 9T/2026 lần lượt đạt 3.76/10.54 triệu tấn, tăng 40.6%/35.2% svck, nhìn chung phù hợp với dự báo của chúng tôi.",
+    "Lũy kế 9T/2026, tỷ lệ sử dụng công suất bình quân của HRC và thép dài lần lượt đạt 81%/106%."
+   ],
+   "kho_khan": [
+    "Các rủi ro cần lưu ý bao gồm (1) giá nguyên vật liệu đầu vào tăng cao trở lại sẽ ảnh hưởng đến biên lợi nhuận nhiều hơn dự kiến, (2) nhu cầu thị trường suy yếu hơn dự kiến sẽ ảnh hưởng đến sản lượng tiêu thụ, và (3) cạnh tranh trong ngành gia tăng có thể tạo áp lực lên giá bán và thị phần của doanh nghiệp.",
+    "Tuy nhiên, nhu cầu suy yếu và tỷ lệ hấp thụ thấp gây áp lực các chủ đầu tư ưu tiên bảo toàn dòng tiền, thông qua (1) giãn tiến độ thi công để tập trung tiêu thụ hàng tồn kho, (2) trì hoãn triển khai dự án mới và (3) kéo dài thời gian thanh toán cho nhà thầu.",
+    "Tiêu thụ thép HRC xuất hiện những tín hiệu cho thấy nhu cầu tăng chậm hơn so với nguồn cung."
+   ],
+   "tac_dong": [
+    "Giải ngân đầu tư công tăng tốc tiếp tục hỗ trợ nhu cầu thép xây dựng, trong khi các biện pháp phòng vệ thương mại đối với HRC Trung Quốc giúp HPG mở rộng thị phần HRC từ 34.8% lên 42.5% trong Q3/2026.",
+    "Giá bán bình quân mảng thép của HPG trong Q3/2026 đạt 15.0 triệu đồng/tấn (+0.0% QoQ), chủ yếu do đẩy mạnh xuất khẩu HRC trong bối cảnh giá thép xây dựng giảm 1.6% QoQ.",
+    "Động lực tăng trưởng chính đến từ sản lượng HRC tăng mạnh nhờ đóng góp chính của Dung Quất 2, trong khi lợi thế tồn kho nguyên liệu giá thấp giúp cải thiện lợi nhuận trên mỗi tấn thép."
+   ],
+   "trien_vong": [
+    "KBSV dự báo HPG sẽ duy trì tốc độ tăng trưởng doanh thu bình quân 10.1% CAGR trong giai đoạn 2026–2028F.",
+    "Chúng tôi kỳ vọng ROE 2027 của HPG sẽ đạt 19% và P/B hợp lý nằm ở vùng 1.55x lần, tương đương với mức P/B trung bình 5 năm của HPG.",
+    "Kỳ vọng biên lợi nhuận gộp năm 2027 đạt 19.4% nhờ (1) giá bán bình quân dự báo tăng 4.1% YoY và (2) diễn biến trái chiều của giá nguyên vật liệu đầu vào"
+   ],
+   "du_an": [
+    "HPG tiếp tục mở rộng năng lực sản xuất với tổng công suất tối đa dự kiến đạt 18 triệu tấn/năm vào năm 2028, nhờ đóng góp từ nhà máy tại Long An và việc mở rộng các khu liên hợp Hải Dương, Dung Quất.",
+    "Đối với các sản phẩm có giá trị gia tăng cao, dự án thép ray và thép đặc biệt đã hoàn thành 80% tiến độ, dự kiến cho sản phẩm đầu tiên trong Q1/2027, trong khi nhà máy thép chất lượng cao đang vận hành thử nghiệm.",
+    "Nguồn cung từ các dự án đang triển khai dự kiến tiếp tục được mở bán, khối lượng xây lắp chuyển tiếp và chương trình phát triển nhà ở xã hội sẽ hỗ trợ hoạt động xây dựng dân dụng."
+   ],
+   "tin_moi": [],
+   "diem_xu_huong": 15,
+   "pages": 12,
+   "from": "pdf",
+   "chars": 30837,
+   "ai": false
   }
  },
- "updated": "07:17 22/12/2026"
+ "updated": "14:35 22/12/2026"
 }
