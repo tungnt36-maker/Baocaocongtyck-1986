@@ -55202,7 +55202,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
-   "done": "2026-12-23 18:32",
+   "done": "2026-12-23 21:28",
    "v": 3,
    "ket_luan": "Chúng tôi kỳ vọng biên lợi nhuận gộp của BMP sẽ phục hồi trong 2027 nhờ (1) áp lực từ các lô nguyên liệu giá cao dần suy giảm, (2) giá PVC resin hạ nhiệt trong bối cảnh triển vọng giá dầu giảm và áp lực dư cung tại Trung Quốc gia tăng, và (3) BMP tiếp tục duy trì mặt bằng giá bán đầu ra ở mức cao.",
    "y_chinh": [
@@ -55257,7 +55257,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
-   "done": "2026-12-23 18:35",
+   "done": "2026-12-23 21:28",
    "v": 3,
    "ket_luan": "Kỳ vọng biên lợi nhuận gộp năm 2027 đạt 19.4% nhờ (1) giá bán bình quân dự báo tăng 4.1% YoY và (2) diễn biến trái chiều của giá nguyên vật liệu đầu vào",
    "y_chinh": [
@@ -55459,7 +55459,49 @@
    "from": "pdf",
    "chars": 28476,
    "ai": false
+  },
+  "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026": {
+   "url": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
+   "doc": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
+   "done": "2026-12-23 21:24",
+   "v": 3,
+   "ket_luan": "Đồng USD duy trì vùng đ ỉnh g ần hai năm nh ờ kỳ vọng Fed ti ếp t ục tăng lãi su ất trước",
+   "y_chinh": [
+    "Tỷ giá t ự do đ ảo chi ều tăng m ạnh trong khi t ỷ giá liên ngân hàng h ạ nhiệt.",
+    "chúng tôi cho r ằng đáng tin c ậy tính đ ến thời điểm phát hành báo cáo."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [],
+   "hien_tai": [],
+   "kho_khan": [
+    "ổn đ ịnh v ới biên đ ộ biến động h ẹp gi ữa các k ỳ hạn."
+   ],
+   "tac_dong": [
+    "Ngư ợc chi ều, tỷ giá t ự do b ật tăng 290 đ ồng lên 26.390 VND/USD,",
+    "Tỷ giá t ự do đ ảo chi ều tăng m ạnh trong khi t ỷ giá liên ngân hàng h ạ nhiệt.",
+    "chi phí vay t ừ kỳ hạn 2 tuần trở lên duy trì ở mức cao."
+   ],
+   "trien_vong": [
+    "Đồng USD ti ếp t ục đư ợc h ỗ trợ bởi kỳ vọng Fed th ắt ch ặt chính sách ti ền tệ, với xác su ất tăng lãi su ất tại c uộc h ọp tháng 1/2027 duy trì trên 80% và d ự",
+    "Đồng USD duy trì vùng đ ỉnh g ần hai năm nh ờ kỳ vọng Fed ti ếp t ục tăng lãi su ất trước"
+   ],
+   "du_an": [],
+   "tin_moi": [],
+   "diem_xu_huong": 60,
+   "pages": 9,
+   "from": "pdf",
+   "chars": 11616,
+   "ai": false
   }
  },
- "updated": "18:36 23/12/2026"
+ "updated": "21:32 23/12/2026"
 }
