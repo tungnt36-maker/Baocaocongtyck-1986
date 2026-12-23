@@ -55202,7 +55202,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_BMP_Baocaocapnhat_261211.pdf",
-   "done": "2026-12-23 16:01",
+   "done": "2026-12-23 18:32",
    "v": 3,
    "ket_luan": "Chúng tôi kỳ vọng biên lợi nhuận gộp của BMP sẽ phục hồi trong 2027 nhờ (1) áp lực từ các lô nguyên liệu giá cao dần suy giảm, (2) giá PVC resin hạ nhiệt trong bối cảnh triển vọng giá dầu giảm và áp lực dư cung tại Trung Quốc gia tăng, và (3) BMP tiếp tục duy trì mặt bằng giá bán đầu ra ở mức cao.",
    "y_chinh": [
@@ -55257,7 +55257,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
-   "done": "2026-12-23 16:01",
+   "done": "2026-12-23 18:35",
    "v": 3,
    "ket_luan": "Kỳ vọng biên lợi nhuận gộp năm 2027 đạt 19.4% nhờ (1) giá bán bình quân dự báo tăng 4.1% YoY và (2) diễn biến trái chiều của giá nguyên vật liệu đầu vào",
    "y_chinh": [
@@ -55334,7 +55334,7 @@
   "https://www.mbs.com.vn/nganh-dien-loi-nhuan-q4-giam-nhe-huy-dong-nhiet-dien-tich-cuc/": {
    "url": "https://www.mbs.com.vn/nganh-dien-loi-nhuan-q4-giam-nhe-huy-dong-nhiet-dien-tich-cuc/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/Nganhdien_20261223.pdf",
-   "done": "2026-12-23 16:46",
+   "done": "2026-12-23 18:35",
    "v": 3,
    "ket_luan": "(3) Kế hoạch giải ngân đầu tư ngành điện của EVN trong 2027 ở mức cao, đạt ~146.6 nghìn tỷ đồng, tăng 6.5% sv thực hiện năm 2026, chúng tôi kỳ vọng ngành điện sẽ có nhiều diễn biến sôi động hơn trong các năm tới.",
    "y_chinh": [
@@ -55390,7 +55390,76 @@
    "from": "pdf",
    "chars": 10345,
    "ai": false
+  },
+  "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty": {
+   "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty",
+   "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty",
+   "done": "2026-12-23 18:32",
+   "v": 3,
+   "error": "trang cần đăng nhập / chạy JavaScript",
+   "tries": 1
+  },
+  "https://www.mbs.com.vn/kbc-bcpt-huong-loi-tu-ha-tang-logistics-phat-trien/": {
+   "url": "https://www.mbs.com.vn/kbc-bcpt-huong-loi-tu-ha-tang-logistics-phat-trien/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/KBC_BCPT_20261223.pdf",
+   "done": "2026-12-23 18:32",
+   "v": 3,
+   "ket_luan": "LN ròng 2027 được dự phóng đạt tương đương năm 2026 với ước tính diện tích cho thuê đạt 158 ha, tăng 33% svck.",
+   "y_chinh": [
+    "Duy trì khuyến nghị KHẢ QUAN với giá mục tiêu là 34,500 đồng/CP Chúng tôi giữ nguyên khuyến nghị KHẢ QUAN nhưng giảm giá mục tiêu xuống 34,500 đồng/CP (-13% so với báo cáo ngày 26/03/2026), do giảm định giá mảng BĐS KCN và nhà ở.",
+    "Nhưng do chi phí tài chính cao và không ghi nhận lợi nhuận (LN) bất thường, LN ròng Q4/2026 giảm 50% svck.",
+    "Chúng tôi duy trì khuyến nghị KHẢ QUAN nhưng hạ giá mục tiêu của KBC xuống 34,500 đồng/CP.",
+    "Q4/2026 diện tích bàn giao có thể đạt 43 ha đất KCN, bao gồm phần còn lại khoảng 35 ha tại KCN Quế Võ 2 mở rộng cho Luxshare."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": 34500,
+    "gia_hien_tai": 25700,
+    "upside": 34.0,
+    "phuong_phap": "DCF, P/E, P/B, RNAV/NAV",
+    "nhan_xet": [
+     "Duy trì khuyến nghị KHẢ QUAN với giá mục tiêu là 34,500 đồng/CP Chúng tôi giữ nguyên khuyến nghị KHẢ QUAN nhưng giảm giá mục tiêu xuống 34,500 đồng/CP (-13% so với báo cáo ngày 26/03/2026), do giảm định giá mảng BĐS KCN và nhà ở.",
+     "Chúng tôi duy trì khuyến nghị KHẢ QUAN nhưng hạ giá mục tiêu của KBC xuống 34,500 đồng/CP."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Nhưng do chi phí tài chính cao và không ghi nhận lợi nhuận (LN) bất thường, LN ròng Q4/2026 giảm 50% svck.",
+    "Do không ghi nhận thu nhập bất thường như cùng kỳ năm trước, LN ròng Q4/26 có thể giảm 50% svck.",
+    "Doanh thu tài chính 9T26 tăng 55% svck nhờ lãi từ chuyển nhượng 6% cổ phần của CTCP Đầu tư Sài Gòn – Đà Nẵng."
+   ],
+   "hien_tai": [
+    "Lũy kế 9T đầu năm, KBC ghi nhận LN giảm, đạt 51% dự phóng của chúng tôi.",
+    "Khu phức hợp Khoái Châu tại Hưng Yên 96% 3,129 3,012 BV Dự án đang được GPMB, đây là chi phí đền bù đất thực hiện."
+   ],
+   "kho_khan": [
+    "Mặc dù có lợi thế vị trí thuận tiện nhưng tiến độ GPMB và xây dựng hạ tầng tại các dự án Tràng Duệ 3, Lộc Giang, Phú Bình, Bình Giang khá chậm do vướng mắc về tiền đền bù, khu tái định cư và nguồn vốn đầu tư cho nhiều dự án cùng lúc.",
+    "KHẢ QUAN Khả năng sinh lời của cổ phiếu từ 15% trở lên TRUNG LẬP Khả năng sinh lời của cổ phiếu nằm trong khoảng từ -15% đến 15% KÉM KHẢ QUAN Khả năng sinh lời của cổ phiếu thấp hơn -15%",
+    "Áp lực thanh toán lãi vay tác động lớn đến KQKD"
+   ],
+   "tac_dong": [
+    "Áp lực thanh toán nợ vay lớn do quy mô nợ vay tăng trong bối cảnh lãi suất cao, chi phí tài chính được dự phóng tăng 30% svck.",
+    "Nhưng vẫn tiềm ẩn rủi ro cho KBC trong trường hợp lãi suất cao tiếp tục kéo dài sang năm 2028 ảnh hưởng đến mảng BĐS và rủi ro chính sách thuế thương mại giữa Mỹ-Việt Nam chưa có kết quả chính thức.",
+    "Nhờ đó, nhu cầu và giá thuê tại các tỉnh/thành này được dự báo tăng cao hơn so với trung bình khu vực."
+   ],
+   "trien_vong": [
+    "Chúng tôi kỳ vọng lãi suất có thể hạ nhiệt vào cuối năm 2027, thị trường BĐS có cơ hội phục hồi trong năm 2028.",
+    "LN ròng 2027 được dự phóng đạt tương đương năm 2026 với ước tính diện tích cho thuê đạt 158 ha, tăng 33% svck.",
+    "Do đó, chúng tôi thay đổi dự phóng thời gian bàn giao 20 ha tại KĐT Tràng Cát từ năm 2027 sang 2028, doanh thu ghi nhận khoảng 4,000 tỷ đồng."
+   ],
+   "du_an": [
+    "Q4/2026 diện tích bàn giao có thể đạt 43 ha đất KCN, bao gồm phần còn lại khoảng 35 ha tại KCN Quế Võ 2 mở rộng cho Luxshare.",
+    "Diện tích bàn giao trong 9T2026 đạt 76.2 ha, gồm KCN Nam Sơn – Hạp Lĩnh (12.4 ha), KCN Quế Võ 2 mở rộng (55.8 ha), CCN Hưng Yên (5.8 ha) và Tân Phú Trung (2.2 ha).",
+    "NOXH Nếnh Bắc Ninh 76% 4,011 3.2 Đang xây dựng và mở bán"
+   ],
+   "tin_moi": [],
+   "diem_xu_huong": 13,
+   "pages": 12,
+   "from": "pdf",
+   "chars": 28476,
+   "ai": false
   }
  },
- "updated": "17:49 23/12/2026"
+ "updated": "18:36 23/12/2026"
 }
