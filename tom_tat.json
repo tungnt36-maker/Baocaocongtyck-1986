@@ -55265,7 +55265,7 @@
   "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf": {
    "url": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
    "doc": "http://www.kbsec.com.vn/pic/Service/KBSV_HPG_Baocaocapnhat_262212.pdf",
-   "done": "2026-12-24 02:41",
+   "done": "2026-12-24 14:32",
    "v": 3,
    "ket_luan": "Kỳ vọng biên lợi nhuận gộp năm 2027 đạt 19.4% nhờ (1) giá bán bình quân dự báo tăng 4.1% YoY và (2) diễn biến trái chiều của giá nguyên vật liệu đầu vào",
    "y_chinh": [
@@ -55366,7 +55366,7 @@
   "https://www.mbs.com.vn/nganh-dien-loi-nhuan-q4-giam-nhe-huy-dong-nhiet-dien-tich-cuc/": {
    "url": "https://www.mbs.com.vn/nganh-dien-loi-nhuan-q4-giam-nhe-huy-dong-nhiet-dien-tich-cuc/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/Nganhdien_20261223.pdf",
-   "done": "2026-12-23 18:35",
+   "done": "2026-12-24 14:32",
    "v": 3,
    "ket_luan": "(3) Kế hoạch giải ngân đầu tư ngành điện của EVN trong 2027 ở mức cao, đạt ~146.6 nghìn tỷ đồng, tăng 6.5% sv thực hiện năm 2026, chúng tôi kỳ vọng ngành điện sẽ có nhiều diễn biến sôi động hơn trong các năm tới.",
    "y_chinh": [
@@ -55434,7 +55434,7 @@
   "https://www.mbs.com.vn/kbc-bcpt-huong-loi-tu-ha-tang-logistics-phat-trien/": {
    "url": "https://www.mbs.com.vn/kbc-bcpt-huong-loi-tu-ha-tang-logistics-phat-trien/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/KBC_BCPT_20261223.pdf",
-   "done": "2026-12-23 18:32",
+   "done": "2026-12-24 14:31",
    "v": 3,
    "ket_luan": "LN ròng 2027 được dự phóng đạt tương đương năm 2026 với ước tính diện tích cho thuê đạt 158 ha, tăng 33% svck.",
    "y_chinh": [
@@ -55495,7 +55495,7 @@
   "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026": {
    "url": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
    "doc": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
-   "done": "2026-12-24 04:27",
+   "done": "2026-12-24 14:32",
    "v": 3,
    "ket_luan": "Đồng USD duy trì vùng đ ỉnh g ần hai năm nh ờ kỳ vọng Fed ti ếp t ục tăng lãi su ất trước",
    "y_chinh": [
@@ -55533,7 +55533,61 @@
    "from": "pdf",
    "chars": 11616,
    "ai": false
+  },
+  "https://www.mbs.com.vn/nganh-ngan-hang-nhom-ngan-hang-tu-nhan-ky-vong-dan-dat-tang-truong-loi-nhuan-q4-2026/": {
+   "url": "https://www.mbs.com.vn/nganh-ngan-hang-nhom-ngan-hang-tu-nhan-ky-vong-dan-dat-tang-truong-loi-nhuan-q4-2026/",
+   "doc": "https://mbs.com.vn/files/uploads/2026/12/Ngan-hang-_-20261224.pdf",
+   "done": "2026-12-24 14:31",
+   "v": 3,
+   "ket_luan": "Chúng tôi kỳ vọng tỷ lệ nợ xấu bình quân của 13 ngân hàng giảm 10 điểm cơ bản so với quý trước xuống 2.02% vào cuối Q4/26 nhờ các ngân hàng đẩy mạnh",
+   "y_chinh": [
+    "LNST Q4/26 của các NH MBS Research theo dõi dự báo tăng 15.3% svck, với động lực chính đến từ nhóm NH tư nhân nhờ nền so sánh thấp và thu nhập ngoài lãi tăng mạnh.",
+    "Động lực chính là thu nhập lãi thuần (+16.9%), đóng góp khoảng 70% phần tăng của tổng thu nhập hoạt động, giúp hấp thụ mức tăng 29.7% của chi phí trích lập.",
+    "Chúng tôi ưa thích TCB, VPB và VCB vì (i) Đảm bảo được tiềm năng tăng trưởng nhờ xu hướng thúc đẩy đầu tư công, có hạn mức tín dụng cao hơn nhờ chính sách nhận chuyển giao hoặc tham gia cho vay các đại dự án hạ tầng không tính vào room tín dụng chung;",
+    "Thu nhập lãi thuần dự kiến tăng 6.6% svck, chủ yếu được hỗ trợ bởi tăng trưởng tín dụng cao, trong khi NIM giảm svck xuống quanh 3.0% do huy động tăng nhanh hơn tín dụng và chi phí vốn còn cao."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Khả quan",
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": "P/E, P/B",
+    "nhan_xet": []
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Thu nhập lãi thuần dự kiến tăng 6.6% svck, chủ yếu được hỗ trợ bởi tăng trưởng tín dụng cao, trong khi NIM giảm svck xuống quanh 3.0% do huy động tăng nhanh hơn tín dụng và chi phí vốn còn cao.",
+    "Thu nhập lãi thuần dự kiến tăng 23.4% svck, chủ yếu được hỗ trợ bởi tăng trưởng tín dụng, trong khi NIM cải thiện nhẹ svck và duy trì quanh 3.4%.",
+    "Thu nhập lãi thuần dự kiến tăng 31.2% svck, được hỗ trợ bởi cả tăng trưởng tín dụng và NIM cải thiện khoảng 40 điểm cơ bản lên quanh 3.2%."
+   ],
+   "hien_tai": [
+    "Sau 9T26 TCB đã hoàn thành 77% kế hoạch, và LNTT Q3/26 vượt dự báo của chúng tôi 7%, nên khả năng hoàn thành kế hoạch khá cao.",
+    "LNTT Q3/26 bằng 101% dự báo của chúng tôi cho thấy dự báo đang bám sát thực tế, nhưng việc phụ thuộc vào thu ngoài lãi khiến kết quả dễ biến động."
+   ],
+   "kho_khan": [
+    "Với LLR 174%, cao thứ hai nhóm sau VCB, và NPL chỉ nhích 7 điểm cơ bản lên 1.17%, mức trích lập này mang tính chủ động gia cố bộ đệm hơn là phản ánh áp lực nợ xấu.",
+    "Tuy nhiên, thu nhập ngoài lãi dự báo giảm 6.2% svck do thu nhập từ kinh doanh ngoại hối suy giảm và hoạt động chứng khoán kinh doanh ghi nhận lỗ, dù lãi thuần từ dịch vụ tiếp tục tăng trưởng.",
+    "Chi phí dự phòng dự báo tăng 39.4% lên 8,557 tỷ đồng khi tỷ lệ nợ xấu tăng 17 điểm cơ bản lên 1.65% và LLR giảm còn 76%."
+   ],
+   "tac_dong": [
+    "Động lực chính là thu nhập lãi thuần (+16.9%), đóng góp khoảng 70% phần tăng của tổng thu nhập hoạt động, giúp hấp thụ mức tăng 29.7% của chi phí trích lập.",
+    "Chúng tôi ưa thích TCB, VPB và VCB vì (i) Đảm bảo được tiềm năng tăng trưởng nhờ xu hướng thúc đẩy đầu tư công, có hạn mức tín dụng cao hơn nhờ chính sách nhận chuyển giao hoặc tham gia cho vay các đại dự án hạ tầng không tính vào room tín dụng chung;",
+    "Mức cải thiện svck chủ yếu nhờ chi phí trích lập giảm 69.8% (306 so với 1,011 tỷ đồng), thu ngoài lãi tăng gấp đôi từ nền thấp 152 tỷ đồng lên 316 tỷ đồng, và chi phí hoạt động giảm 13.5%."
+   ],
+   "trien_vong": [
+    "Chúng tôi kỳ vọng tỷ lệ nợ xấu bình quân của 13 ngân hàng giảm 10 điểm cơ bản so với quý trước xuống 2.02% vào cuối Q4/26 nhờ các ngân hàng đẩy mạnh",
+    "Bộ đệm dự phòng cuối Q4/26 kỳ vọng mỏng hơn cùng kỳ, với tỷ lệ bao phủ nợ xấu dự báo đạt 79.1%, nhích lên từ 76.0% của Q3/26 nhưng thấp hơn mức 88.5% của cuối năm 2025.",
+    "Duy trì khuyến nghị KHẢ QUAN cho toàn ngành, chọn TCB, VPB và VCB Chúng tôi duy trì khuyến nghị KHẢ QUAN đối với toàn ngành chủ yếu nhờ định giá điều chỉnh về vùng thấp hơn 20% so với trung vị 3 năm và 5 năm, trong khi triển vọng tăng trưởng lợi nhuận năm 2027 vẫn tăng 19-20% svck."
+   ],
+   "du_an": [],
+   "tin_moi": [],
+   "diem_xu_huong": 3,
+   "pages": 7,
+   "from": "pdf",
+   "chars": 24522,
+   "ai": false
   }
  },
- "updated": "05:27 24/12/2026"
+ "updated": "14:32 24/12/2026"
 }
