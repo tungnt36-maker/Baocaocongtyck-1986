@@ -55689,10 +55689,10 @@
   "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty",
    "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty",
-   "done": "2026-12-24 21:32",
+   "done": "2026-12-25 23:13",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 2
+   "tries": 3
   },
   "https://www.mbs.com.vn/kbc-bcpt-huong-loi-tu-ha-tang-logistics-phat-trien/": {
    "url": "https://www.mbs.com.vn/kbc-bcpt-huong-loi-tu-ha-tang-logistics-phat-trien/",
@@ -55765,7 +55765,7 @@
   "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026": {
    "url": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
    "doc": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
-   "done": "2026-12-25 21:27",
+   "done": "2026-12-25 23:09",
    "v": 3,
    "ket_luan": "Đồng USD duy trì vùng đ ỉnh g ần hai năm nh ờ kỳ vọng Fed ti ếp t ục tăng lãi su ất trước",
    "y_chinh": [
@@ -56030,5 +56030,5 @@
    "ai": false
   }
  },
- "updated": "21:36 25/12/2026"
+ "updated": "23:14 25/12/2026"
 }
