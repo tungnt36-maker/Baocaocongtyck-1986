@@ -55776,12 +55776,14 @@
   "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026": {
    "url": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
    "doc": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-23122026",
-   "done": "2026-12-26 14:25",
+   "done": "2026-12-26 18:07",
    "v": 3,
-   "ket_luan": "Đồng USD duy trì vùng đ ỉnh g ần hai năm nh ờ kỳ vọng Fed ti ếp t ục tăng lãi su ất trước",
+   "ket_luan": "Thanh khoản ngắn hạn dồi dào giúp lãi suất qua đêm giảm mạnh về 2,16%, tuy nhiên nhu cầu vốn qua năm mới đẩy lãi suất 2 tuần vọt lên 8,2% và tỷ giá tự do tăng mạnh.",
    "y_chinh": [
-    "Tỷ giá t ự do đ ảo chi ều tăng m ạnh trong khi t ỷ giá liên ngân hàng h ạ nhiệt.",
-    "chúng tôi cho r ằng đáng tin c ậy tính đ ến thời điểm phát hành báo cáo."
+    "Lãi suất liên ngân hàng qua đêm giảm sâu 129 bps về 2,16%/năm, trong khi kỳ hạn 2 tuần tăng vọt 310 bps lên 8,2%/năm do nhu cầu chốt sổ cuối năm.",
+    "Tín dụng toàn hệ thống đến 21/12 đạt 21,49 triệu tỷ đồng, tăng 15,5% so với cuối 2025, thu hẹp khoảng cách với mức tăng trưởng huy động 15,62%.",
+    "Tỷ giá tự do bật tăng 290 đồng lên 26.390 VND/USD, trong khi tỷ giá liên ngân hàng hạ nhiệt nhẹ về 26.059 VND/USD.",
+    "KBNN hoàn thành 101% kế hoạch phát hành TPCP năm với 404 nghìn tỷ đồng đã huy động, khiến thị trường trái phiếu dần trầm lắng vào cuối năm."
    ],
    "dinh_gia": {
     "khuyen_nghi": null,
@@ -55791,29 +55793,37 @@
     "phuong_phap": null,
     "nhan_xet": []
    },
-   "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "xu_huong": "Trung tính",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [],
-   "hien_tai": [],
+   "hien_tai": [
+    "Thanh khoản ngắn hạn dồi dào, NHNN bơm ròng 10.968 tỷ đồng qua OMO từ 21-23/12, đưa dư nợ OMO về mức 162.821 tỷ đồng.",
+    "Lãi suất huy động kỳ hạn 12 tháng tiếp tục giảm có chọn lọc, số ngân hàng niêm yết mức 7%/năm giảm từ 5 xuống còn 3.",
+    "Lợi suất TPCP thứ cấp đi ngang biên độ hẹp: kỳ hạn 2 năm đạt 3,64%, 5 năm đạt 4,23%, 10 năm đạt 4,38% và 15 năm đạt 4,54%."
+   ],
    "kho_khan": [
-    "ổn đ ịnh v ới biên đ ộ biến động h ẹp gi ữa các k ỳ hạn."
+    "Chi phí vay liên ngân hàng từ kỳ hạn 2 tuần trở lên chịu áp lực lớn do nhu cầu vốn qua Tết Dương lịch.",
+    "Chỉ số DXY neo đỉnh 21 tháng quanh 106,2 điểm và giá dầu WTI ở mức 84 USD/thùng làm tăng lo ngại áp lực lạm phát.",
+    "Khối ngoại duy trì trạng thái bán ròng TPCP với giá trị lũy kế từ đầu năm đạt 3.672 tỷ đồng."
    ],
    "tac_dong": [
-    "Ngư ợc chi ều, tỷ giá t ự do b ật tăng 290 đ ồng lên 26.390 VND/USD,",
-    "Tỷ giá t ự do đ ảo chi ều tăng m ạnh trong khi t ỷ giá liên ngân hàng h ạ nhiệt.",
-    "chi phí vay t ừ kỳ hạn 2 tuần trở lên duy trì ở mức cao."
+    "Kỳ vọng Fed tiếp tục tăng lãi suất trong năm tới với xác suất họp tháng 1/2027 trên 80% nâng đỡ đồng USD.",
+    "Nguồn cung ngoại tệ từ xuất siêu và dòng vốn FDI giải ngân hỗ trợ VND duy trì đà tăng giá trên thị trường liên ngân hàng.",
+    "Khoảng cách giữa tỷ giá liên ngân hàng và giá mua USD của NHNN vẫn cao, hạn chế sức hấp dẫn mua ngoại tệ giao ngay."
    ],
    "trien_vong": [
-    "Đồng USD ti ếp t ục đư ợc h ỗ trợ bởi kỳ vọng Fed th ắt ch ặt chính sách ti ền tệ, với xác su ất tăng lãi su ất tại c uộc h ọp tháng 1/2027 duy trì trên 80% và d ự",
-    "Đồng USD duy trì vùng đ ỉnh g ần hai năm nh ờ kỳ vọng Fed ti ếp t ục tăng lãi su ất trước"
+    "Thị trường chờ đợi dữ liệu PCE tháng 11 của Mỹ để đánh giá triển vọng chính sách tiền tệ của Fed.",
+    "Thị trường TPCP tiếp tục trầm lắng trong những ngày cuối năm do KBNN đã hoàn thành kế hoạch huy động vốn."
    ],
    "du_an": [],
-   "tin_moi": [],
-   "diem_xu_huong": 60,
+   "tin_moi": [
+    "NHNN thông báo tín dụng toàn nền kinh tế đến 21/12 tăng 15,5% so với cuối năm 2025, vượt định hướng đầu năm.",
+    "KBNN đã huy động thành công 404 nghìn tỷ đồng TPCP, vượt kế hoạch năm sau điều chỉnh đạt 101%."
+   ],
    "pages": 9,
    "from": "pdf",
    "chars": 11616,
-   "ai": false
+   "ai": true
   },
   "https://www.mbs.com.vn/nganh-ngan-hang-nhom-ngan-hang-tu-nhan-ky-vong-dan-dat-tang-truong-loi-nhuan-q4-2026/": {
    "url": "https://www.mbs.com.vn/nganh-ngan-hang-nhom-ngan-hang-tu-nhan-ky-vong-dan-dat-tang-truong-loi-nhuan-q4-2026/",
@@ -56041,5 +56051,5 @@
    "ai": false
   }
  },
- "updated": "14:29 26/12/2026"
+ "updated": "18:11 26/12/2026"
 }
