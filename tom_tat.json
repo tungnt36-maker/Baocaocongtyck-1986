@@ -55725,14 +55725,14 @@
   "https://www.mbs.com.vn/nganh-dien-loi-nhuan-q4-giam-nhe-huy-dong-nhiet-dien-tich-cuc/": {
    "url": "https://www.mbs.com.vn/nganh-dien-loi-nhuan-q4-giam-nhe-huy-dong-nhiet-dien-tich-cuc/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/Nganhdien_20261223.pdf",
-   "done": "2026-12-25 18:32",
+   "done": "2026-12-28 15:11",
    "v": 3,
-   "ket_luan": "(3) Kế hoạch giải ngân đầu tư ngành điện của EVN trong 2027 ở mức cao, đạt ~146.6 nghìn tỷ đồng, tăng 6.5% sv thực hiện năm 2026, chúng tôi kỳ vọng ngành điện sẽ có nhiều diễn biến sôi động hơn trong các năm tới.",
+   "ket_luan": "Tiêu thụ điện Q4/2026 tăng mạnh thúc đẩy huy động nhiệt điện than và khí bù đắp cho thủy điện sụt giảm do El Nino. Lợi nhuận Q4 toàn ngành dự báo giảm nhẹ 3% svck, nhưng kỳ vọng khởi sắc hơn từ 2027 nhờ gỡ vướng chính sách.",
    "y_chinh": [
-    "LNST Công ty mẹ Q4/26 giảm 76% svck, chủ yếu do cùng kỳ năm ngoái ghi nhận 663 tỷ đồng doanh thu chênh lệch tỷ giá từ EVN, giúp QTP ghi nhận LN cao lịch sử.",
-    "Đối với GEG có danh mục thủy điện chiếm tỷ trọng nhỏ, kỳ vọng ghi nhận tăng trưởng LN nhờ có nhà máy mới ĐMT Đức Huệ 2 (49MW) đi vào vận hành.",
-    "Tuy nhiên, mức giảm LN 57% svck đến từ hoạt động xây lắp đình trệ do khó khăn chung của hoạt động đầu tư, liên quan đến nhiều sai phạm quy mô toàn ngành điện sảy ra từ đầu năm đến nay.",
-    "Huy động điện than tăng ~60% svck trong tháng 10-11, việc không khí lạnh đến muộn khiến nhu cầu phụ tải duy trì ở mức cao khi so sánh với nền năm ngoái, đặc biệt tại khu vực miền Bắc."
+    "Tiêu thụ điện 11T/2026 đạt ~326 tỷ kWh (+11% svck), bật tăng ~15% trong 2 tháng đầu Q4 nhờ nhiệt độ cao.",
+    "Dự báo lợi nhuận các doanh nghiệp theo dõi Q4/2026 giảm 3% svck; POW dẫn đầu tăng trưởng trong khi REE, PC1, HDG kém khả quan.",
+    "Huy động điện than tăng ~60% svck và điện khí tăng 66% svck trong tháng 10-11, bù đắp thủy điện giảm ~50% svck.",
+    "Giá thị trường điện Q4 đạt trung bình 1.777 đồng/kWh (+340% svck), hỗ trợ cải thiện biên lợi nhuận nhóm nhiệt điện."
    ],
    "dinh_gia": {
     "khuyen_nghi": null,
@@ -55740,47 +55740,53 @@
     "gia_hien_tai": null,
     "upside": null,
     "phuong_phap": null,
-    "nhan_xet": [
-     "Khuyến nghị đầu tư của MBS được xây dựng dựa trên khả năng sinh lời dự kiến của cổ phiếu, được tính bằng tổng của (i) chênh lệch phần trăm giữa giá mục tiêu và giá thị trường tại thời điểm công bố báo cáo, và (ii) tỷ suất cổ tức dự kiến."
-    ]
+    "nhan_xet": []
    },
    "xu_huong": "Trung tính",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "LNST Công ty mẹ Q4/26 giảm 76% svck, chủ yếu do cùng kỳ năm ngoái ghi nhận 663 tỷ đồng doanh thu chênh lệch tỷ giá từ EVN, giúp QTP ghi nhận LN cao lịch sử.",
-    "LNST Công ty mẹ Q4/26 giảm 35% svck, chủ yếu từ mức nền cao năm ngoái giai đoạn NT2 nhận ~91 tỷ đồng doanh thu từ phí môi trường rừng.",
-    "Trong đó, ước tính sản lượng tăng trưởng ~20% svck hỗ trợ tăng trưởng doanh thu cốt lõi."
+    "Dự báo lợi nhuận ròng Q4/2026 các doanh nghiệp ngành điện MBS theo dõi giảm 3% svck.",
+    "POW dự báo LNST công ty mẹ Q4/2026 đạt 1.520 tỷ đồng (+167% svck), cả năm đạt 7.955 tỷ đồng (-15% svck).",
+    "QTP dự báo LNST Q4/2026 giảm 76% svck đạt 157 tỷ đồng do mất khoản chênh lệch tỷ giá bất thường 663 tỷ cùng kỳ.",
+    "PC1 dự báo LNST Q4/2026 giảm 56% svck (đạt 237 tỷ đồng); HDG giảm 28% (đạt 205 tỷ đồng); REE đi ngang (đạt 617 tỷ đồng)."
    ],
    "hien_tai": [
-    "Biên LN gộp cũng cải thiện khi giá thị trường điện Q4 tính đến hiện tại đạt trung bình 1,777đ/kWh, tăng vọt 340% svck.",
-    "POW hiện đang là động lực chính với mức tăng trưởng tích cực nhất."
+    "Sản lượng thủy điện tháng 10-11 giảm mạnh ~50% do El Nino kéo dài tương đương đợt khô hạn 2015-2016.",
+    "POW và NT2 được giao sản lượng hợp đồng Qc Q4/2026 cao hơn 27% svck và 7% so với quý trước.",
+    "Backlog xây lắp của PC1 chỉ đạt ~5.000 tỷ đồng (so với hơn 8.000 tỷ Q4/2025); backlog cơ điện lạnh của REE đạt ~9.000 tỷ đồng (+164% svck).",
+    "Dư nợ vay của HDG giảm 12% so với đầu năm, giúp kiềm chế chi phí tài chính."
    ],
    "kho_khan": [
-    "Sau giai đoạn biến động bắt nguồn từ hàng loạt sai phạm pháp lý, đang có sự chuyển biến tích cực hơn của ngành điện",
-    "Mặt khác, nhiều khả năng doanh nghiệp sẽ gặp một số áp lực về lỗ tỷ giá, đến từ khoản vay USD cho Nhơn Trạch 3&4.",
-    "Dự án The Light Square bán hàng chậm do thị trường khó khăn, kỳ vọng không ghi nhận bàn giao sản phẩm mới trong Q4."
+    "Hiện tượng El Nino khốc liệt gây thiếu hụt nguồn nước về hồ chứa, ảnh hưởng tiêu cực nhóm thủy điện.",
+    "Áp lực lỗ tỷ giá đối với POW từ các khoản vay ngoại tệ USD cho dự án Nhơn Trạch 3&4.",
+    "Mảng xây lắp điện gặp khó khăn do hoạt động đầu tư đình trệ liên quan đến sai phạm pháp lý toàn ngành.",
+    "Chi phí tài chính và lãi suất duy trì ở mức cao gây áp lực lên các doanh nghiệp NLTT như GEG."
    ],
    "tac_dong": [
-    "Một điểm tích cực dư nợ vay giảm 12% sv đầu năm, giúp chi phí tài chính không tăng bất chấp xu hướng lãi suất tăng cao.",
-    "Tuy nhiên, áp lực từ chi phí tài chính và thủy điện giảm có thể sẽ vẫn lớn trong bối cảnh lãi suất cao.",
-    "(2), Tác động El Nino lên doanh thu thủy điện sẽ rõ rệt hơn, được bù đắp một phần nhờ điện gió cải thiện và nhà máy mới 13MW;"
+    "Hiện tượng El Nino chính thức hình thành từ tháng 6/2026 làm tăng mạnh nhu cầu điện tiêu dùng, sinh hoạt.",
+    "Khung giá 2026 cho NLTT và điện khí LNG ban hành trong Q4 cao hơn rõ rệt so với khung 2025.",
+    "Kế hoạch giải ngân đầu tư năm 2027 của EVN dự kiến đạt ~146,6 nghìn tỷ đồng (+6,5% so với 2026).",
+    "Cơ chế DPPA cho điện khí đang được xem xét hoàn thiện bổ sung trong Luật Điện Lực."
    ],
    "trien_vong": [
-    "(3) Kế hoạch giải ngân đầu tư ngành điện của EVN trong 2027 ở mức cao, đạt ~146.6 nghìn tỷ đồng, tăng 6.5% sv thực hiện năm 2026, chúng tôi kỳ vọng ngành điện sẽ có nhiều diễn biến sôi động hơn trong các năm tới.",
-    "LN ròng Q4/26 giảm 57% svck, đến từ (1) Mảng xây lắp giảm mạnh từ nền cao năm ngoái, giai đoạn nghiệm thu các dự án lớn, lượng backlog 2026 ước tính chỉ đạt ~5,000 tỷ đồng so với mức 8,000+ tỷ đồng Q4/25;",
-    "(2) Cơ chế DPPA cho điện khí cũng đang được xem xét hoàn thiện bổ sung trong Luật Điện Lực, dự kiến sẽ là một động lực mới cho nguồn điện này từ năm 2027;"
+    "Kịch bản cập nhật quy hoạch điện tháng 11 đề xuất đẩy mạnh NLTT, khôi phục một số nguồn điện than và tăng đầu tư truyền tải.",
+    "Ngành điện kỳ vọng chuyển biến tích cực và sôi động hơn từ năm 2027 trước áp lực giải quyết nguy cơ thiếu điện.",
+    "Các nhà máy nhiệt điện tiếp tục được huy động cao nhằm đảm bảo nguồn cung và hỗ trợ thủy điện tích nước."
    ],
    "du_an": [
-    "(3) Tháp Vàng đến hết Q3 cơ bản đã bàn giao gần xong, trong khi Q4/25 ghi nhận ~779 tỷ doanh thu từ dự án này.",
-    "Đối với GEG có danh mục thủy điện chiếm tỷ trọng nhỏ, kỳ vọng ghi nhận tăng trưởng LN nhờ có nhà máy mới ĐMT Đức Huệ 2 (49MW) đi vào vận hành.",
-    "Trong đó, sản lượng thủy điện giảm là nguyên nhân chính kìm hãm đà tăng trưởng, bù đắp từ một phần từ nhà máy điện gió mới đi vào vận hành;"
+    "Nhà máy ĐMT Đức Huệ 2 (49MW) đi vào vận hành giúp GEG tăng trưởng lợi nhuận.",
+    "Nhà máy mới Nhơn Trạch 3&4 bắt đầu đóng góp bổ sung sản lượng huy động điện khí cho POW.",
+    "Thủy điện Thượng Hà (13MW) mới đi vào vận hành bù đắp một phần sụt giảm mảng thủy điện PC1.",
+    "Dự án ĐMT Hồng Phong 4 (HDG) dự kiến hoàn tất CCA trong tháng 12/2026 để áp dụng lại giá FIT1 từ 2027."
    ],
-   "tin_moi": [],
-   "diem_xu_huong": 4,
+   "tin_moi": [
+    "Ban hành khung giá phát điện năm 2026 cho NLTT và điện khí LNG trong Q4/2026.",
+    "Đề xuất cập nhật quy hoạch điện tháng 11/2026 nhằm bổ sung nguồn điện than, NLTT và pin lưu trữ."
+   ],
    "pages": 3,
    "from": "pdf",
    "chars": 10345,
-   "ai": false
+   "ai": true
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/scl-khong-danh-gia-loi-nhuan-2026-du-bao-ky-luc-dong-luc-but-pha-2027-tu-nha-may-pha-lai-2-bao-cao-cong-ty",
@@ -55913,14 +55919,14 @@
   "https://www.mbs.com.vn/nganh-ngan-hang-nhom-ngan-hang-tu-nhan-ky-vong-dan-dat-tang-truong-loi-nhuan-q4-2026/": {
    "url": "https://www.mbs.com.vn/nganh-ngan-hang-nhom-ngan-hang-tu-nhan-ky-vong-dan-dat-tang-truong-loi-nhuan-q4-2026/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/Ngan-hang-_-20261224.pdf",
-   "done": "2026-12-25 18:32",
+   "done": "2026-12-28 15:09",
    "v": 3,
-   "ket_luan": "Chúng tôi kỳ vọng tỷ lệ nợ xấu bình quân của 13 ngân hàng giảm 10 điểm cơ bản so với quý trước xuống 2.02% vào cuối Q4/26 nhờ các ngân hàng đẩy mạnh",
+   "ket_luan": "MBS duy trì khuyến nghị Khả quan cho ngành ngân hàng với định giá thấp hơn 20% so với trung vị lịch sử và kỳ vọng LNST Q4/26 tăng 15.3% svck, dẫn dắt bởi nhóm NHTMCP.",
    "y_chinh": [
-    "LNST Q4/26 của các NH MBS Research theo dõi dự báo tăng 15.3% svck, với động lực chính đến từ nhóm NH tư nhân nhờ nền so sánh thấp và thu nhập ngoài lãi tăng mạnh.",
-    "Động lực chính là thu nhập lãi thuần (+16.9%), đóng góp khoảng 70% phần tăng của tổng thu nhập hoạt động, giúp hấp thụ mức tăng 29.7% của chi phí trích lập.",
-    "Chúng tôi ưa thích TCB, VPB và VCB vì (i) Đảm bảo được tiềm năng tăng trưởng nhờ xu hướng thúc đẩy đầu tư công, có hạn mức tín dụng cao hơn nhờ chính sách nhận chuyển giao hoặc tham gia cho vay các đại dự án hạ tầng không tính vào room tín dụng chung;",
-    "Thu nhập lãi thuần dự kiến tăng 6.6% svck, chủ yếu được hỗ trợ bởi tăng trưởng tín dụng cao, trong khi NIM giảm svck xuống quanh 3.0% do huy động tăng nhanh hơn tín dụng và chi phí vốn còn cao."
+    "LNST Q4/26 của 13 ngân hàng theo dõi dự báo tăng 15.3% svck, trong đó NHTMCP tăng 29.8% và NHTMQD tăng 1.8%.",
+    "Tăng trưởng tín dụng cả năm 2026 ước đạt 16.1%, NHTMCP (+21.3%) tăng gần gấp đôi NHTMQD (+11.8%) nhờ dư địa lớn.",
+    "NIM phân hóa khi NHTMQD tăng 21 bps svck lên 2.80%, trong khi NHTMCP giảm 37 bps svck về 3.43% do chi phí vốn cao.",
+    "Tỷ lệ nợ xấu dự kiến hạ nhiệt về 2.02%, nhưng bộ đệm dự phòng giảm còn 79.1% thu hẹp dư địa hỗ trợ lợi nhuận 2027."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Khả quan",
@@ -55928,46 +55934,56 @@
     "gia_hien_tai": null,
     "upside": null,
     "phuong_phap": "P/E, P/B",
-    "nhan_xet": []
+    "nhan_xet": [
+     "Định giá ngành điều chỉnh về vùng thấp hơn 20% so với mức trung vị 3 năm và 5 năm.",
+     "P/B toàn ngành dự báo ở mức 1.2x năm 2026F và 1.0x năm 2027F.",
+     "MBS ưu thích các mã TCB, VPB và VCB nhờ lợi thế hạn mức tín dụng, CASA cao và câu chuyện bán vốn."
+    ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Thu nhập lãi thuần dự kiến tăng 6.6% svck, chủ yếu được hỗ trợ bởi tăng trưởng tín dụng cao, trong khi NIM giảm svck xuống quanh 3.0% do huy động tăng nhanh hơn tín dụng và chi phí vốn còn cao.",
-    "Thu nhập lãi thuần dự kiến tăng 23.4% svck, chủ yếu được hỗ trợ bởi tăng trưởng tín dụng, trong khi NIM cải thiện nhẹ svck và duy trì quanh 3.4%.",
-    "Thu nhập lãi thuần dự kiến tăng 31.2% svck, được hỗ trợ bởi cả tăng trưởng tín dụng và NIM cải thiện khoảng 40 điểm cơ bản lên quanh 3.2%."
+    "LNST Q4/26 của 13 ngân hàng theo dõi dự báo đạt 69,616 tỷ đồng (+15.3% svck, +7.1% so với quý trước).",
+    "Cả năm 2026, LNST dự báo đạt 261,544 tỷ đồng (+18.5% svck), nhờ thu nhập lãi thuần tăng 16.9% svck.",
+    "Phần lớn ngân hàng hoàn thành kế hoạch 2026, ngoại trừ EIB, OCB, HDB và VIB chỉ đạt 70-86% kế hoạch.",
+    "Triển vọng tăng trưởng lợi nhuận toàn ngành năm 2027 dự báo tiếp tục khả quan ở mức 19-20% svck."
    ],
    "hien_tai": [
-    "Sau 9T26 TCB đã hoàn thành 77% kế hoạch, và LNTT Q3/26 vượt dự báo của chúng tôi 7%, nên khả năng hoàn thành kế hoạch khá cao.",
-    "LNTT Q3/26 bằng 101% dự báo của chúng tôi cho thấy dự báo đang bám sát thực tế, nhưng việc phụ thuộc vào thu ngoài lãi khiến kết quả dễ biến động."
+    "Tín dụng doanh nghiệp là động lực chính, đóng góp khoảng 80% dư nợ tăng thêm của NHTMCP trong 6T26.",
+    "NIM của nhóm NHTMCP đi ngang trong nửa cuối năm 2026 quanh mức 3.43% sau đợt điều chỉnh đầu năm.",
+    "Nợ xấu Q4/26 giảm 10 bps so với quý trước nhưng tăng 22 bps svck do quy mô nợ xấu tăng 29.6%.",
+    "Tỷ lệ bao phủ nợ xấu (LLR) toàn ngành giảm từ 88.5% cuối năm 2025 xuống 79.1% vào Q4/26."
    ],
    "kho_khan": [
-    "Với LLR 174%, cao thứ hai nhóm sau VCB, và NPL chỉ nhích 7 điểm cơ bản lên 1.17%, mức trích lập này mang tính chủ động gia cố bộ đệm hơn là phản ánh áp lực nợ xấu.",
-    "Tuy nhiên, thu nhập ngoài lãi dự báo giảm 6.2% svck do thu nhập từ kinh doanh ngoại hối suy giảm và hoạt động chứng khoán kinh doanh ghi nhận lỗ, dù lãi thuần từ dịch vụ tiếp tục tăng trưởng.",
-    "Chi phí dự phòng dự báo tăng 39.4% lên 8,557 tỷ đồng khi tỷ lệ nợ xấu tăng 17 điểm cơ bản lên 1.65% và LLR giảm còn 76%."
+    "Mặt bằng lãi suất huy động chưa hạ nhiệt rõ nét khiến NIM của nhóm tư nhân bị bào mòn so với cùng kỳ.",
+    "Bộ đệm dự phòng mỏng hơn (LLR 79.1%) làm giảm dư địa hạ chi phí trích lập để hỗ trợ lợi nhuận năm 2027.",
+    "Chi phí trích lập dự phòng toàn ngành năm 2026 tăng mạnh 29.7% svck do quy mô nợ xấu phình to.",
+    "Thanh khoản bất động sản ảm đạm khiến nguồn thu hồi nợ đã xử lý rủi ro gặp khó khăn."
    ],
    "tac_dong": [
-    "Động lực chính là thu nhập lãi thuần (+16.9%), đóng góp khoảng 70% phần tăng của tổng thu nhập hoạt động, giúp hấp thụ mức tăng 29.7% của chi phí trích lập.",
-    "Chúng tôi ưa thích TCB, VPB và VCB vì (i) Đảm bảo được tiềm năng tăng trưởng nhờ xu hướng thúc đẩy đầu tư công, có hạn mức tín dụng cao hơn nhờ chính sách nhận chuyển giao hoặc tham gia cho vay các đại dự án hạ tầng không tính vào room tín dụng chung;",
-    "Mức cải thiện svck chủ yếu nhờ chi phí trích lập giảm 69.8% (306 so với 1,011 tỷ đồng), thu ngoài lãi tăng gấp đôi từ nền thấp 152 tỷ đồng lên 316 tỷ đồng, và chi phí hoạt động giảm 13.5%."
+    "Lãi suất cho vay neo cao tiếp tục tạo áp lực lên khả năng trả nợ của khách hàng.",
+    "Xu hướng đẩy mạnh giải ngân đầu tư công tạo động lực tăng trưởng tín dụng cho các ngân hàng lớn.",
+    "Chính sách nới lỏng room tín dụng cho các ngân hàng nhận chuyển giao bắt buộc hoặc tài trợ đại dự án hạ tầng."
    ],
    "trien_vong": [
-    "Chúng tôi kỳ vọng tỷ lệ nợ xấu bình quân của 13 ngân hàng giảm 10 điểm cơ bản so với quý trước xuống 2.02% vào cuối Q4/26 nhờ các ngân hàng đẩy mạnh",
-    "Bộ đệm dự phòng cuối Q4/26 kỳ vọng mỏng hơn cùng kỳ, với tỷ lệ bao phủ nợ xấu dự báo đạt 79.1%, nhích lên từ 76.0% của Q3/26 nhưng thấp hơn mức 88.5% của cuối năm 2025.",
-    "Duy trì khuyến nghị KHẢ QUAN cho toàn ngành, chọn TCB, VPB và VCB Chúng tôi duy trì khuyến nghị KHẢ QUAN đối với toàn ngành chủ yếu nhờ định giá điều chỉnh về vùng thấp hơn 20% so với trung vị 3 năm và 5 năm, trong khi triển vọng tăng trưởng lợi nhuận năm 2027 vẫn tăng 19-20% svck."
+    "Triển vọng lợi nhuận toàn ngành năm 2027 duy trì tích cực với mức tăng trưởng 19-20% svck.",
+    "Nợ xấu được kỳ vọng tiếp tục hạ nhiệt nhờ các ngân hàng tích cực xử lý nợ vào cuối năm.",
+    "Ngân hàng có CASA cao và chất lượng tài sản tốt sẽ duy trì khả năng chống chịu và tăng trưởng bền vững."
    ],
-   "du_an": [],
+   "du_an": [
+    "Kỳ vọng kế hoạch bán vốn cho cổ đông chiến lược nước ngoài và huy động vốn ngoại qua vay hợp vốn.",
+    "Đẩy mạnh tài trợ các đại dự án hạ tầng không tính vào hạn mức tín dụng chung."
+   ],
    "tin_moi": [],
-   "diem_xu_huong": 3,
    "pages": 7,
    "from": "pdf",
    "chars": 24522,
-   "ai": false
+   "ai": true
   },
   "https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/": {
    "url": "https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf",
-   "done": "2026-12-25 18:32",
+   "done": "2026-12-28 15:09",
    "v": 3,
    "ket_luan": "Chúng tôi dự phóng tổng lợi nhuận (LN) ròng trong Q4/2026 tăng 26% svck, đóng góp chính từ tăng trưởng LN của IDC, GVR và PHR.",
    "y_chinh": [
@@ -56027,14 +56043,14 @@
   "https://www.mbs.com.vn/nganh-xay-dung-va-thep-xay-dung-ha-tang-tro-thanh-dong-luc-tang-truong-muc-do-huong-loi-phan-hoa/": {
    "url": "https://www.mbs.com.vn/nganh-xay-dung-va-thep-xay-dung-ha-tang-tro-thanh-dong-luc-tang-truong-muc-do-huong-loi-phan-hoa/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/Xaydunghatang_20261225.pdf",
-   "done": "2026-12-25 18:32",
+   "done": "2026-12-28 15:07",
    "v": 3,
-   "ket_luan": "Sản lượng và giá thép tăng trưởng nhờ tác động tích cực từ xây dựng hạ tầng.",
+   "ket_luan": "Xây dựng hạ tầng trở thành động lực tăng trưởng chính cho ngành xây dựng và thép trong Q4/2026 và cả năm 2026, tuy nhiên mức độ hưởng lợi có sự phân hóa rõ nét giữa các doanh nghiệp.",
    "y_chinh": [
-    "Chúng tôi cho rằng giai đoạn 2026 – 27, xây dựng hạ tầng bước vào giai đoạn thi công xây lắp của những dự án trọng điểm với chiến lược phát triển mạng lưới đường sắt nhờ động lực đến từ cải thiện liên kết vùng và nâng cao hạ tầng đô thị.",
-    "Trong năm 2026, chúng tôi cho rằng giải ngân vốn đầu tư công có thể hoàn thành mục tiêu của Chính phủ khi dự báo ghi nhận mức hơn 955,000 tỷ VNĐ, tương ứng tăng trưởng 11% svck.",
-    "Cụ thể hơn, giá xi măng đi ngang svck trong khi giá cát xây dựng giảm khoảng 20% svck nhờ nguồn cung ổn định hơn, chúng tôi kì vọng xu hướng này có thể kéo dài sang năm 2027 nhờ đó tác động tích cực tới biên gộp toàn ngành xây lắp.",
-    "Chúng tôi dự báo LNST Q1 NĐTC 2027 của HSG đạt 95 tỷ đồng (+52% svck, +71% QoQ) nhờ động lực tăng trưởng từ sản lượng và biên gộp tích cực ."
+    "Giải ngân đầu tư công đến 10/12/2026 đạt gần 842.000 tỷ đồng (+46% svck, hoàn thành 87% kế hoạch), dự báo cả năm đạt hơn 955.000 tỷ đồng (+11% svck).",
+    "Biên lợi nhuận gộp ngành xây lắp kỳ vọng cải thiện nhờ giá cát xây dựng giảm 20% svck và giá xi măng đi ngang.",
+    "Tiêu thụ thép nội địa Q4/2026 dự báo tăng 23% svck đạt hơn 9 triệu tấn; HRC tăng 45% svck nhờ thuế chống bán phá giá.",
+    "KQKD phân hóa: CTD và HPG bứt phá mạnh mẽ về lợi nhuận, trong khi VCG sụt giảm do áp lực chi phí lãi vay và trúng thầu ít hơn."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Khả quan",
@@ -56042,55 +56058,58 @@
     "gia_hien_tai": null,
     "upside": null,
     "phuong_phap": "P/E, P/B",
-    "nhan_xet": []
+    "nhan_xet": [
+     "Khuyến nghị Khả quan với HPG (mục tiêu 32.000 đ/cp), CTD (85.000 đ/cp), HSG (14.250 đ/cp), VCG (16.000 đ/cp), CII (14.000 đ/cp).",
+     "Khuyến nghị Trung lập với HHV (mục tiêu 10.000 đ/cp) và NKG (mục tiêu 10.600 đ/cp)."
+    ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Chúng tôi dự báo LNST Q1 NĐTC 2027 của HSG đạt 95 tỷ đồng (+52% svck, +71% QoQ) nhờ động lực tăng trưởng từ sản lượng và biên gộp tích cực .",
-    "Cụ thể hơn, HPG có thể ghi nhận LN ròng tăng 101% svck nhờ thị trường nội địa khả quan tác động tích cực tới doanh thu và biên gộp tăng trưởng.",
-    "Nhờ đó, doanh thu dự báo tiếp tục tăng trưởng khoảng 55% svck Bên cạnh đó nhờ giá bán khả quan và giá NVL ở mức thấp, biên gộp dự báo tăng 4 điểm % svck."
+    "Dự báo LNST cả năm 2026: HPG đạt 31.400 tỷ đồng (+103% svck), CTD đạt 870 tỷ đồng (+24% svck), HHV đạt 675 tỷ đồng (+11% svck).",
+    "VCG dự báo LN ròng cả năm 2026 đạt 1.060 tỷ đồng (-71% svck) do xây lắp kém khả quan và thiếu doanh thu thoái vốn.",
+    "Q4/2026 dự phóng LN ròng: HPG đạt 7.820 tỷ (+101% svck), CTD đạt 300 tỷ (+32% svck), HSG đạt 95 tỷ (+53% svck), NKG đạt 105 tỷ đồng."
    ],
    "hien_tai": [
-    "Tính đến ngày 10/12/2026, giải ngân đầu tư công đạt mức gần 842,000 tỷ VNĐ, tương ứng tăng trưởng 46% và hoàn thành 87% kế hoạch của Chính phủ."
+    "Backlog của CTD đạt mức cao trên 70.000 tỷ đồng (+100% svck) nhờ các dự án hạ tầng mới.",
+    "Tỷ trọng nhập khẩu thép HRC giảm mạnh về mức 31% từ mức 58% cùng kỳ năm 2025.",
+    "Giá thép xây dựng và HRC duy trì ở mức cao, đạt lần lượt 565 USD/tấn và 550 USD/tấn (+9% và +7% svck)."
    ],
    "kho_khan": [
-    "Nhóm xây dựng và hạ tầng có sự phân hóa rõ rệt khi CTD duy trì hiệu suất cao hơn thị trường khoảng 0.9 điểm %, trong khi CII, VCG và HHV giảm mạnh từ 35-52% YTD.",
-    "KHẢ QUAN Khả năng sinh lời của cổ phiếu từ 15% trở lên TRUNG LẬP Khả năng sinh lời của cổ phiếu nằm trong khoảng từ -15% đến 15% KÉM KHẢ QUAN Khả năng sinh lời của cổ phiếu thấp hơn 15%",
-    "Ngành thép tiếp tục duy trì tăng trưởng sản lượng ở mức cao trong Q4/26 trong bối cảnh tiêu thụ tích cực và áp lực từ thép Trung Quốc hạ nhiệt."
+    "Backlog năm 2027 của VCG dự kiến giảm 8% svck về 21.000 tỷ đồng do số lượng dự án mới trúng thầu suy giảm.",
+    "Chi phí tài chính và áp lực lãi vay vẫn ở mức cao gây áp lực lên một số doanh nghiệp xây lắp.",
+    "Thị trường bất động sản dân dụng nhìn chung vẫn trong quá trình ảm đạm."
    ],
    "tac_dong": [
-    "Đóng góp chính đối với mức tăng trưởng này đến từ thép HRC khi ghi nhận tăng trưởng 45% svck lên mức hơn 3 triệu tấn nhờ thuế Chống bán phá giá tác động tích cực tới khả năng cạnh tranh của HRC nội địa.",
-    "Sản lượng và giá thép tăng trưởng nhờ tác động tích cực từ xây dựng hạ tầng.",
-    "Giải ngân đầu tư công tích cực với sự động lực tăng trưởng đến từ đầu tư hạ tầng nhờ những dự án chiến lược như Metro Văn Cao – Hòa Lạc, Bến Thành – Tham Lương."
+    "Chính phủ đẩy mạnh giải ngân đầu tư công với kế hoạch giai đoạn 2026-2030 đạt 8,22 triệu tỷ đồng (+72% so với giai đoạn trước).",
+    "Thuế chống bán phá giá nâng cao năng lực cạnh tranh của thép HRC nội địa so với thép Trung Quốc.",
+    "Giá nguyên vật liệu đầu vào xây dựng hạ nhiệt hỗ trợ biên lợi nhuận gộp toàn ngành xây lắp."
    ],
    "trien_vong": [
-    "Trong năm 2026, chúng tôi cho rằng giải ngân vốn đầu tư công có thể hoàn thành mục tiêu của Chính phủ khi dự báo ghi nhận mức hơn 955,000 tỷ VNĐ, tương ứng tăng trưởng 11% svck.",
-    "Bên cạnh các dự án đầu tư theo vốn ngân sách, tổng mức đầu tư ước tính tại các dự án PPP đạt mức 4 triệu tỷ VNĐ với những dự án đường sắt chiến lược như 5 tuyến Metro Hà Nội, Metro Hà Nội – Quảng Ninh, Bến Thành – Cần Giờ hay những dự án nâng cao hạ tầng đô thị Trục Đại lộ cảnh quan sông Hồng, Khu liên hợp thể thao Rạch Chiếc.",
-    "Trong bối cảnh thị trường bất động sản trong quá trình ảm đạm, hạ tầng được cải thiện đồng bộ có thể góp phần giúp thị trường phục hồi trong dài hạn với dòng sản phẩm TOD, khi các dự án đường sắt đi vào vận hành."
+    "Giá trị tăng thêm toàn ngành xây dựng dự báo đạt gần 12% trong giai đoạn 2027-2030 theo kế hoạch Bộ Xây dựng.",
+    "Sản lượng ngành thép dự báo duy trì mức tăng trưởng 15% trong năm 2027 và 12% giai đoạn 2028-2030."
    ],
    "du_an": [
-    "Chúng tôi cho rằng giai đoạn 2026 – 27, xây dựng hạ tầng bước vào giai đoạn thi công xây lắp của những dự án trọng điểm với chiến lược phát triển mạng lưới đường sắt nhờ động lực đến từ cải thiện liên kết vùng và nâng cao hạ tầng đô thị.",
-    "Trong khi đối với VCG, LN ròng giảm do giá trúng thầu ít dự án hơn."
+    "Triển khai thi công các dự án đường sắt: Metro Văn Cao - Hòa Lạc, Bến Thành - Tham Lương, 5 tuyến Metro Hà Nội, Metro HN - Quảng Ninh.",
+    "Các dự án hạ tầng lớn: Cầu Cần Giờ, Trục Đại lộ cảnh quan sông Hồng, Khu liên hợp thể thao Rạch Chiếc, cao tốc Đồng Đăng - Trà Lĩnh."
    ],
    "tin_moi": [],
-   "diem_xu_huong": 54,
    "pages": 5,
    "from": "pdf",
    "chars": 13247,
-   "ai": false
+   "ai": true
   },
   "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-tang-truong-duy-tri-tich-cuc-ngoai-tru-pnj/": {
    "url": "https://www.mbs.com.vn/nganh-tieu-dung-ban-le-tang-truong-duy-tri-tich-cuc-ngoai-tru-pnj/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/Tieudung_20261225.pdf",
-   "done": "2026-12-25 18:32",
+   "done": "2026-12-28 15:07",
    "v": 3,
-   "ket_luan": "Ở mảng bán lẻ dược, FRT sẽ duy trì đà tăng trưởng với doanh thu và LNST Q4/26 tăng lần lượt 24% và 57% svck, với quy mô cửa hàng Long Châu tăng 17% svck và doanh thu bình quân/CH tăng 6% svck nhờ khả năng cạnh tranh vượt trội về độ phủ lẫn danh mục sản phẩm.",
+   "ket_luan": "Ngành Tiêu dùng - Bán lẻ trong Q4/2026 duy trì đà tăng trưởng tích cực với LNST dự phóng tăng 30.8% svck (loại trừ PNJ) nhờ mùa mua sắm cuối năm và lạm phát hạ nhiệt, ngoại trừ PNJ thua lỗ nặng.",
    "y_chinh": [
-    "Việc iPhone 18 và Duo ra mắt hỗ trợ doanh số tháng 10– 11/2026 tăng lần lượt 25%/18% svck (theo DMX), trong khi nắng nóng kéo dài khi El Nino đạt cường độ cực đại cũng thúc đẩy nhu cầu điện máy gia dụng.",
-    "Chúng tôi cho rằng mùa mua sắm cuối năm, tăng mức hỗ trợ quảng cáo và lạm phát hạ nhiệt sẽ hỗ trợ doanh số bán lẻ toàn thị trường trong Q4/26.",
-    "Lạm phát hạ nhiệt về vùng 3.0%–3.68%, phần nào sẽ hỗ trợ thu nhập khả dụng của người tiêu dùng, dù nhiều hoạt động kinh tế vẫn còn khó khăn.",
-    "Chúng tôi cho rằng các doanh nghiệp bán lẻ và tiêu dùng sẽ đẩy mạnh các chương trình khuyến mãi nhằm kích thích tiêu dùng."
+    "LNST các DN Tiêu dùng - Bán lẻ theo dõi (trừ PNJ) dự phóng Q4/26 tăng 30.8% svck, dẫn dắt bởi chuỗi bán lẻ hiện đại, dược phẩm và điện máy.",
+    "Doanh thu bán lẻ hàng hóa 11T26 tăng 13.9% svck; riêng tháng 11 tăng 15.6% svck nhờ mùa mua sắm cao điểm và lạm phát hạ nhiệt về 3.0%–3.68%.",
+    "PNJ dự kiến ghi nhận LNST Q4/26 âm 6,459 tỷ đồng do niềm tin thương hiệu giảm sút và áp lực trích lập dự phòng tồn kho kim cương.",
+    "Biên lợi nhuận nhóm chăn nuôi (DBC, HPA) bị thu hẹp do chi phí nguyên liệu đầu vào tăng 15%–20% trong khi giá heo hơi duy trì mức thấp."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
@@ -56098,43 +56117,52 @@
     "gia_hien_tai": null,
     "upside": null,
     "phuong_phap": null,
-    "nhan_xet": [
-     "Khuyến nghị đầu tư của MBS được xây dựng dựa trên khả năng sinh lời dự kiến của cổ phiếu, được tính bằng tổng của (i) chênh lệch phần trăm giữa giá mục tiêu và giá thị trường tại thời điểm công bố báo cáo, và (ii) tỷ suất cổ tức dự kiến."
-    ]
+    "nhan_xet": []
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Ở mảng bán lẻ dược, FRT sẽ duy trì đà tăng trưởng với doanh thu và LNST Q4/26 tăng lần lượt 24% và 57% svck, với quy mô cửa hàng Long Châu tăng 17% svck và doanh thu bình quân/CH tăng 6% svck nhờ khả năng cạnh tranh vượt trội về độ phủ lẫn danh mục sản phẩm.",
-    "MCH tiếp tục là động lực tăng trưởng chính của nhóm tiêu dùng, với doanh thu và LNST tăng ~15% svck trong Q4/26, nhờ: 1) giá bán tăng từ cao cấp hóa sản phẩm;",
-    "Ở mảng sữa, chúng tôi dự phóng doanh thu Q4/26 của VNM tăng 7.2% svck nhờ tăng trưởng ở cả nội địa (+5.4% svck) và nước ngoài (+15.0% svck) từ các sản phẩm mới cao cấp, giàu dinh dưỡng hơn, qua đó giúp LNST chỉ giảm nhẹ 2.7% svck dù giá bột sữa bình quân đã tăng 20% từ đầu năm."
+    "MWG: Dự phóng LNST Q4/26 đạt 3,126 tỷ đồng (+51% svck) và cả năm 2026 đạt 12,237 tỷ đồng (+74% svck).",
+    "MSN: LNST Q4/26 dự báo đạt 3,188 tỷ đồng (+116% svck) và cả năm 2026 đạt 11,229 tỷ đồng (+173% svck).",
+    "FRT: Dự báo LNST Q4/26 đạt 454 tỷ đồng (+57% svck); VNM ước đạt 2,764 tỷ đồng (-2.7% svck).",
+    "PNJ: Ước lỗ ròng Q4/26 là 6,459 tỷ đồng, đưa cả năm 2026 lỗ 5,989 tỷ đồng."
    ],
    "hien_tai": [
-    "PNJ đã công bố chính sách mới đối với hoạt động mua lại bằng voucher khuyến mãi, giúp giảm áp lực tồn kho và thanh khoản tiền mặt."
+    "Doanh thu bán lẻ hàng hóa 11 tháng năm 2026 ước đạt 5,522.6 nghìn tỷ đồng, tăng 13.9% svck.",
+    "Hai tháng đầu Q4/26, doanh thu Bách Hóa Xanh và WinMart tăng trưởng tích cực lần lượt 49% và 38% svck.",
+    "Dịch tả lợn châu Phi được kiểm soát tốt, số heo chết chỉ bằng 1/20 cùng kỳ, tạo nguồn cung dồi dào khiến giá heo giảm.",
+    "DMX duy trì biên lợi nhuận gộp Q4/26 quanh mức 20.4%, cải thiện so với mức 18.9% cùng kỳ 2025."
    ],
    "kho_khan": [
-    "KHẢ QUAN Khả năng sinh lời của cổ phiếu từ 15% trở lên TRUNG LẬP Khả năng sinh lời của cổ phiếu nằm trong khoảng từ -15% đến 15% KÉM KHẢ QUAN Khả năng sinh lời của cổ phiếu thấp hơn 15%",
-    "Nhu cầu tiêu thụ dự báo trầm lắng trong Q4 do tiêu dùng mặt hàng ổn định, thắt chặt quy định nồng độ cồn và cạnh tranh gay gắt.",
-    "Chính sách mới có thể giúp thu hẹp khoản lỗ theo kế hoạch cũ"
+    "PNJ chịu ảnh hưởng nặng từ niềm tin thương hiệu suy giảm và gánh nặng dự phòng hàng tồn kho kim cương.",
+    "Chi phí nguyên liệu thức ăn chăn nuôi (khô đậu tương, cám, bột cá) tăng 15%–20% đè nặng lên biên lợi nhuận mảng chăn nuôi.",
+    "Giá heo hơi bình quân Q4/26 giảm về 50,000–52,000 đồng/kg (-11% đến -12% so với quý trước).",
+    "Nhu cầu nhập hàng từ các nhà bán lẻ hạ nhiệt khiến mảng phân phối laptop và điện thoại của DGW giảm ~10% svck."
    ],
    "tac_dong": [
-    "Động lực chính đến từ mảng TACN và dầu ăn nhờ giá đậu nành tăng, nhà máy mới đi vào hoạt ođọng và nhu cầu nuôi tăng mạnh trong dịp cuối năm, giúp doanh thu mảng đạt khoảng 2,288 tỷ đồng (+27% svck).",
-    "Việc iPhone 18 và Duo ra mắt hỗ trợ doanh số tháng 10– 11/2026 tăng lần lượt 25%/18% svck (theo DMX), trong khi nắng nóng kéo dài khi El Nino đạt cường độ cực đại cũng thúc đẩy nhu cầu điện máy gia dụng.",
-    "Do giá bột sữa đầu vào nhập khẩu bình quân tăng 20% sv đầu năm, trong khi VNM chỉ hạn chế đà tăng giá bán để hỗ trợ khách hàng."
+    "Lạm phát hạ nhiệt về vùng 3.0%–3.68% hỗ trợ thu nhập khả dụng và kích thích nhu cầu mua sắm của người dân.",
+    "Mùa lễ hội cuối năm (Black Friday, Giáng Sinh, Tết) thúc đẩy doanh số tiêu dùng và bán lẻ toàn thị trường.",
+    "Sự kiện ra mắt iPhone 18 và hiện tượng El Nino thúc đẩy mạnh doanh số điện thoại và điện máy gia dụng.",
+    "Giá bột sữa đầu vào nhập khẩu bình quân tăng 20% làm giảm biên lợi nhuận gộp của VNM."
    ],
    "trien_vong": [
-    "Chúng tôi cho rằng giá nguyên liệu đầu vào như khô đậu tương, cám và bột cá tăng ~15%–20% so với đầu năm, sẽ thu hẹp biên lợi nhuận mảng chăn nuôi trong bối cảnh giá bán đầu ra tăng hạn chế dù đã vào mùa tiêu thụ cuối năm.",
-    "Chủ yếu, doanh thu bán lẻ dự báo giảm -23% svck do niềm tin thương hiệu suy giảm, dù quý 4 là mùa cao điểm cho mùa cưới, lễ hội, sẽ hỗ trợ tiêu thụ vàng 24k.",
-    "Chúng tôi cho rằng mùa mua sắm cuối năm, tăng mức hỗ trợ quảng cáo và lạm phát hạ nhiệt sẽ hỗ trợ doanh số bán lẻ toàn thị trường trong Q4/26."
+    "Xu hướng tiêu dùng dịch chuyển mạnh sang các kênh bán lẻ hiện đại (bách hóa, dược phẩm).",
+    "Chu kỳ nâng cấp, cao cấp hóa thiết bị công nghệ và gia dụng tiếp tục là động lực tăng trưởng doanh thu cửa hàng.",
+    "Chính sách đổi trả mua lại bằng voucher khuyến mãi kỳ vọng giúp PNJ giảm áp lực tồn kho và thanh khoản."
    ],
-   "du_an": [],
-   "tin_moi": [],
-   "diem_xu_huong": -5,
+   "du_an": [
+    "Bách Hóa Xanh ước tính nâng quy mô lên 4,704 cửa hàng trong Q4/26 (tăng 800 cửa hàng so với quý trước).",
+    "Trại heo Minh Đức của HPA bắt đầu cung ứng lứa heo thịt đầu tiên sau quá trình cải tạo vào cuối năm 2026.",
+    "DBC đưa nhà máy mới đi vào hoạt động giúp thúc đẩy doanh thu mảng TACN và dầu ăn trong dịp cuối năm."
+   ],
+   "tin_moi": [
+    "PNJ công bố chính sách mới đối với hoạt động mua lại bằng voucher khuyến mãi nhằm giảm áp lực dòng tiền."
+   ],
    "pages": 4,
    "from": "pdf",
    "chars": 15423,
-   "ai": false
+   "ai": true
   }
  },
- "updated": "03:44 28/12/2026"
+ "updated": "15:17 28/12/2026"
 }
