@@ -56233,7 +56233,44 @@
    "from": "pdf",
    "chars": 15423,
    "ai": true
+  },
+  "https://trading.vietcap.com.vn/iq/report-detail/vi/acv-de-xuat-dua-long-thanh-vao-khai-thac-thuong-mai-cuoi-nam-2027-cap-nhat-tien-do-boi-thuong-phu-quoc-va-thu-hoi-no-bamboo-bao-cao-dhcd-bat-thuong": {
+   "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/acv-de-xuat-dua-long-thanh-vao-khai-thac-thuong-mai-cuoi-nam-2027-cap-nhat-tien-do-boi-thuong-phu-quoc-va-thu-hoi-no-bamboo-bao-cao-dhcd-bat-thuong",
+   "doc": "https://trading.vietcap.com.vn/iq/report-detail/vi/acv-de-xuat-dua-long-thanh-vao-khai-thac-thuong-mai-cuoi-nam-2027-cap-nhat-tien-do-boi-thuong-phu-quoc-va-thu-hoi-no-bamboo-bao-cao-dhcd-bat-thuong",
+   "done": "2026-12-29 19:33",
+   "v": 3,
+   "ket_luan": "Tại ĐHĐCĐ bất thường, ACV đề xuất đưa sân bay Long Thành vào khai thác thương mại vào cuối năm 2027, đồng thời cập nhật tiến độ bồi thường Phú Quốc và thu hồi nợ Bamboo.",
+   "y_chinh": [
+    "Đề xuất đưa dự án Cảng hàng không quốc tế Long Thành vào vận hành thương mại vào cuối năm 2027.",
+    "Cập nhật tiến độ giải quyết vấn đề bồi thường tại Cảng hàng không quốc tế Phú Quốc.",
+    "Cập nhật tình hình thu hồi công nợ đối với hãng hàng không Bamboo Airways."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Trung tính",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [],
+   "hien_tai": [],
+   "kho_khan": [],
+   "tac_dong": [],
+   "trien_vong": [],
+   "du_an": [
+    "Dự án sân bay Long Thành được đề xuất đưa vào khai thác thương mại vào cuối năm 2027."
+   ],
+   "tin_moi": [
+    "ACV tổ chức ĐHĐCĐ bất thường thông tin về tiến độ Long Thành, bồi thường Phú Quốc và thu nợ Bamboo."
+   ],
+   "pages": 0,
+   "from": "web",
+   "chars": 1085,
+   "ai": true
   }
  },
- "updated": "15:23 29/12/2026"
+ "updated": "19:36 29/12/2026"
 }
