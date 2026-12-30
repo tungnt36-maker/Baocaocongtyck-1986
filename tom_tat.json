@@ -56574,7 +56574,7 @@
   "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf": {
    "url": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
    "doc": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
-   "done": "2026-12-30 18:54",
+   "done": "2026-12-30 21:45",
    "v": 3,
    "ket_luan": "LUẬN ĐIỂM ĐẦU TƯ Giá mục tiêu được xác định ở mức 33.000 đồng/cổ phiếu, dựa trên phương pháp định giá kết hợp: 60% theo P/E 2027F ở mức 10,5 lần và 40% theo P/B dựa trên ROE.",
    "y_chinh": [
@@ -56760,7 +56760,51 @@
    "from": "pdf",
    "chars": 16846,
    "ai": true
+  },
+  "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-30122026": {
+   "url": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-30122026",
+   "doc": "https://www.vpbanks.com.vn/trung-tam-phan-tich/bao-cao-cap-nhat-vi-mo-ngay-30122026",
+   "done": "2026-12-30 21:45",
+   "v": 3,
+   "ket_luan": "Tính đ ến ngày 30/12, lãi suất qua đêm gi ảm sâu xu ống còn 0,4%/năm, trong khi k ỳ hạn 1 tuần b ật",
+   "y_chinh": [
+    "Kỳ vọng Fed ti ếp t ục th ắt ch ặt chính sách ti ền tệ củng c ố đà tăng c ủa đ ồng USD",
+    "Vi ệc đi ều ch ỉnh cơ c ấu k ỳ hạn cho th ấy NHNN đang t ập trung",
+    "trong năm 2027, v ới xác su ất tăng lãi su ất ngay t ại cu ộc h ọp tháng 1 đ ạt",
+    "Dự báo trung v ị của Fed cho th ấy kh ả năng tăng thêm 50 bps"
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": null,
+    "gia_muc_tieu": null,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": null,
+    "nhan_xet": []
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [],
+   "hien_tai": [
+    "Vi ệc đi ều ch ỉnh cơ c ấu k ỳ hạn cho th ấy NHNN đang t ập trung"
+   ],
+   "kho_khan": [],
+   "tac_dong": [
+    "Tính đ ến ngày 30/12, lãi suất qua đêm gi ảm sâu xu ống còn 0,4%/năm, trong khi k ỳ hạn 1 tuần b ật",
+    "Tính đ ến ngày 30/12, NHNN đi ều ch ỉnh gi ảm tỷ giá trung tâm 17 đ ồng xu ống 25.702 VND/USD, trong khi t ỷ giá liên ngân hàng gi ảm 33",
+    "Tỷ giá trong nư ớc đ ồng lo ạt hạ nhiệt b ất ch ấp đà m ạnh lên c ủa đ ồng USD trong tu ần"
+   ],
+   "trien_vong": [
+    "Kỳ vọng Fed ti ếp t ục th ắt ch ặt chính sách ti ền tệ củng c ố đà tăng c ủa đ ồng USD",
+    "trong năm 2027, v ới xác su ất tăng lãi su ất ngay t ại cu ộc h ọp tháng 1 đ ạt"
+   ],
+   "du_an": [],
+   "tin_moi": [],
+   "diem_xu_huong": 100,
+   "pages": 9,
+   "from": "pdf",
+   "chars": 11459,
+   "ai": false
   }
  },
- "updated": "19:46 30/12/2026"
+ "updated": "21:46 30/12/2026"
 }
