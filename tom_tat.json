@@ -56285,7 +56285,7 @@
   "https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/": {
    "url": "https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf",
-   "done": "2026-12-29 17:14",
+   "done": "2026-12-30 14:55",
    "v": 3,
    "ket_luan": "Chúng tôi dự phóng tổng lợi nhuận (LN) ròng trong Q4/2026 tăng 26% svck, đóng góp chính từ tăng trưởng LN của IDC, GVR và PHR.",
    "y_chinh": [
@@ -56501,7 +56501,71 @@
    "from": "web",
    "chars": 1085,
    "ai": true
+  },
+  "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf": {
+   "url": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
+   "doc": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
+   "done": "2026-12-30 14:55",
+   "v": 3,
+   "ket_luan": "LUẬN ĐIỂM ĐẦU TƯ Giá mục tiêu được xác định ở mức 33.000 đồng/cổ phiếu, dựa trên phương pháp định giá kết hợp: 60% theo P/E 2027F ở mức 10,5 lần và 40% theo P/B dựa trên ROE.",
+   "y_chinh": [
+    "(1) Backlog tạo nền tảng cho khối lượng công việc năm 2027 Các gói thầu Lô B, trị giá khoảng 1,05 tỷ USD, cùng dự án Sư Tử Trắng 2B, ước tính trên 10.000 tỷ đồng, dự kiến bước vào giai đoạn triển khai cao điểm.",
+    "CẬP NHẬT KẾT QUẢ KINH DOANH 9T2026 Doanh thu thuần 9T2026 đạt 27.852 tỷ đồng, tăng 21% so với cùng kỳ.",
+    "Mức giá mục tiêu cao hơn 37,5% so với thị giá và 36,9% so với giá khuyến nghị mua.",
+    "RỦI RO ĐỐI VỚI KHUYẾN NGHỊ Biên lợi nhuận cơ khí và tiến độ nghiệm thu: Mỗi 1 điểm phần trăm thay đổi trong biên gộp năm 2027 tương ứng với khoảng 3.000 đồng/cổ phiếu giá trị."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Mua",
+    "gia_muc_tieu": 33000,
+    "gia_hien_tai": 28000.0,
+    "upside": 17.9,
+    "phuong_phap": "P/E, P/B",
+    "nhan_xet": [
+     "LUẬN ĐIỂM ĐẦU TƯ Giá mục tiêu được xác định ở mức 33.000 đồng/cổ phiếu, dựa trên phương pháp định giá kết hợp: 60% theo P/E 2027F ở mức 10,5 lần và 40% theo P/B dựa trên ROE.",
+     "Định giá: giá mục tiêu 33.000 đồng/cp, kết hợp P/E 2027F và P/B theo ROE"
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "tự động (luật)",
+   "loi_nhuan": [
+    "Với doanh thu 17.332 tỷ đồng, mỗi 1 điểm phần trăm thay đổi của biên lợi nhuận tương ứng khoảng 173 tỷ đồng lãi gộp, tương đương 10% LNTT 9 tháng.",
+    "CẬP NHẬT KẾT QUẢ KINH DOANH 9T2026 Doanh thu thuần 9T2026 đạt 27.852 tỷ đồng, tăng 21% so với cùng kỳ.",
+    "RỦI RO ĐỐI VỚI KHUYẾN NGHỊ Biên lợi nhuận cơ khí và tiến độ nghiệm thu: Mỗi 1 điểm phần trăm thay đổi trong biên gộp năm 2027 tương ứng với khoảng 3.000 đồng/cổ phiếu giá trị."
+   ],
+   "hien_tai": [
+    "Tình trạng này đã phần nào thể hiện trong 9T2026, khi nợ vay tăng 810 tỷ đồng.",
+    "(4) Rủi ro tài chính ở mức thấp PVS có 17.461 tỷ đồng tiền và tiền gửi, trong khi nợ vay ở mức 1.777 tỷ đồng."
+   ],
+   "kho_khan": [
+    "Do đó, trong kịch bản thận trọng, rủi ro giá giảm sâu dưới 23.000 đồng chủ yếu đến từ khả năng lợi nhuận năm 2027 thấp hơn dự kiến, thay vì áp lực tài chính.",
+    "Rủi ro thực thi gói Qatar giá cố định Trung bình Trung bình Biên ròng chỉ ~1,5%: vượt chi phí 2% có thể làm gói lỗ Tiến độ mua sắm; điều khoản ứng trước",
+    "Rủi ro chính là giá thuê tàu có thể biến động theo chu kỳ khoan."
+   ],
+   "tac_dong": [
+    "Ngược lại, lãi tài chính thuần giảm 165 tỷ đồng do lãi tỷ giá thu hẹp; lãi từ liên doanh giảm 54%, trong khi thuế suất hiệu dụng tăng lên 30,6%.",
+    "Doanh thu thuần tăng gần 1,7 lần trong giai đoạn 2023–2025, nhờ các hợp đồng EPC quy mô lớn và hợp đồng xuất khẩu điện gió.",
+    "USD/VND ảnh hưởng ~240 triệu USD ngoại tệ Thuyết minh thuế; tỷ giá"
+   ],
+   "trien_vong": [
+    "(1) Backlog tạo nền tảng cho khối lượng công việc năm 2027 Các gói thầu Lô B, trị giá khoảng 1,05 tỷ USD, cùng dự án Sư Tử Trắng 2B, ước tính trên 10.000 tỷ đồng, dự kiến bước vào giai đoạn triển khai cao điểm.",
+    "Theo dự phóng, lãi từ liên doanh có thể phục hồi lên 800 tỷ đồng năm 2027, từ mức đáy 615 tỷ đồng năm 2026.",
+    "Ban lãnh đạo ước tính backlog riêng cho năm 2027 vượt 20.000 tỷ đồng."
+   ],
+   "du_an": [
+    "Baltica 2 – 6 trạm biến áp Dự án tại Ba Lan ~300 triệu USD Hạ thủy, bàn giao 4 trạm ngày 12/09/2026 Hoàn tất 2026; hồ sơ năng lực cho thầu mới",
+    "Việc PTSC ký mua thiết bị ROV mới và sáp nhập PTSC G&S vào công ty mẹ từ đầu năm 2025 cho thấy định hướng mở rộng dịch vụ dưới nước trong cả lĩnh vực dầu khí và điện gió.",
+    "Vì vậy, báo cáo không lấy kế hoạch doanh nghiệp làm cơ sở chính cho dự phóng, mà dựa trên tiến độ triển khai dự án và biên lợi nhuận thực tế."
+   ],
+   "tin_moi": [
+    "Nhu cầu vốn và cổ tức: Kế hoạch đầu tư khoảng 32.000 tỷ đồng trong giai đoạn 2026– 2030 có thể đi kèm phương án phát hành thêm cổ phiếu.",
+    "KHÁC BIỆT SO VỚI ĐỒNG THUẬN Trung vị giá mục tiêu đã điều chỉnh cổ tức của bảy công ty chứng khoán có báo cáo phát hành trong giai đoạn tháng 8–11/2026 là 37.500 đồng/cổ phiếu."
+   ],
+   "diem_xu_huong": -3,
+   "pages": 16,
+   "from": "pdf",
+   "chars": 55690,
+   "ai": false
   }
  },
- "updated": "04:23 30/12/2026"
+ "updated": "14:56 30/12/2026"
 }
