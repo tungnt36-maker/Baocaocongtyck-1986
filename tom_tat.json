@@ -56285,7 +56285,7 @@
   "https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/": {
    "url": "https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/",
    "doc": "https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf",
-   "done": "2026-12-30 14:55",
+   "done": "2026-12-30 18:55",
    "v": 3,
    "ket_luan": "Chúng tôi dự phóng tổng lợi nhuận (LN) ròng trong Q4/2026 tăng 26% svck, đóng góp chính từ tăng trưởng LN của IDC, GVR và PHR.",
    "y_chinh": [
@@ -56505,7 +56505,7 @@
   "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf": {
    "url": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
    "doc": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
-   "done": "2026-12-30 14:55",
+   "done": "2026-12-30 18:54",
    "v": 3,
    "ket_luan": "LUẬN ĐIỂM ĐẦU TƯ Giá mục tiêu được xác định ở mức 33.000 đồng/cổ phiếu, dựa trên phương pháp định giá kết hợp: 60% theo P/E 2027F ở mức 10,5 lần và 40% theo P/B dựa trên ROE.",
    "y_chinh": [
@@ -56565,7 +56565,73 @@
    "from": "pdf",
    "chars": 55690,
    "ai": false
+  },
+  "https://masvn.com/api/attachment/file/1798617816085-Mirae_Asset_Securities_Strategy_Report_VN.pdf": {
+   "url": "https://masvn.com/api/attachment/file/1798617816085-Mirae_Asset_Securities_Strategy_Report_VN.pdf",
+   "doc": "https://masvn.com/api/attachment/file/1798617816085-Mirae_Asset_Securities_Strategy_Report_VN.pdf",
+   "done": "2026-12-30 18:54",
+   "v": 3,
+   "ket_luan": "Triển vọng vĩ mô 2027 duy trì tích cực với tăng trưởng GDP dự báo đạt 9,5%, dù chi phí vốn neo cao trong nửa đầu năm do mất cân đối nguồn vốn trung - dài hạn. Chiến lược đầu tư ưu tiên doanh nghiệp có dòng tiền vững mạnh, điểm rơi lợi nhuận từ chu kỳ đầu tư trước và đón đầu đảo chiều thanh khoản.",
+   "y_chinh": [
+    "Tăng trưởng GDP thực năm 2027 dự báo đạt 9,5%, lạm phát CPI bình quân duy trì ở mức 4,5%.",
+    "Tổng vốn đầu tư toàn xã hội 2027F ước đạt 6.021 nghìn tỷ đồng (+26% YoY, chiếm 36% GDP), chi đầu tư phát triển đạt 1.756 nghìn tỷ đồng (+40% YoY).",
+    "FDI giải ngân dự kiến đạt 33,7 tỷ USD (+10,8% YoY), tăng trưởng tín dụng ước đạt 15,0% với tỷ lệ LDR thuần neo cao 112,1%.",
+    "Áp lực thanh khoản hệ thống dự kiến hạ nhiệt trong nửa cuối năm 2027 khi các ngân hàng trung ương lớn kết thúc chu kỳ thắt chặt và giải ngân đầu tư công lan tỏa."
+   ],
+   "dinh_gia": {
+    "khuyen_nghi": "Bán",
+    "gia_muc_tieu": 25000.0,
+    "gia_hien_tai": null,
+    "upside": null,
+    "phuong_phap": "P/E, P/B",
+    "nhan_xet": [
+     "Định giá thị trường cổ phiếu ở vùng thấp lịch sử, tạo cơ hội tích lũy tài sản với tương quan lợi nhuận/rủi ro hấp dẫn.",
+     "Nhiều cổ phiếu đầu ngành như HPG (P/B 0,9x), MWG (P/E 7,0x), FPT (P/E 7,3x), CTR (P/E 10,4x) đang giao dịch ở mức chiết khấu sâu 25–60% so với lịch sử."
+    ]
+   },
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
+   "loi_nhuan": [
+    "Lợi nhuận cốt lõi HPG dự báo tăng 17,1% CK trong 2027F; FPT dự kiến tăng trưởng EPS 14,4% CK.",
+    "VCB dự báo LNTT 2027F tăng 18,3% CK; VPB dự báo lợi nhuận ròng tăng 13,3% CK; TNG dự báo LNST tăng 15,7% CK.",
+    "Doanh thu M&C của PVS dự kiến tăng 26% CK trong năm 2027F, lợi nhuận cốt lõi ước tăng 24% CK.",
+    "IDC dự kiến lợi nhuận ròng tăng 11% CK năm 2027F và 24% CK năm 2028F."
+   ],
+   "hien_tai": [
+    "Hệ thống ngân hàng đối mặt chênh lệch tín dụng và huy động dự kiến nới rộng lên khoảng 2,7 triệu tỷ đồng trong 2027F.",
+    "Thị trường vốn chịu áp lực bán ròng năm thứ tư liên tiếp của khối ngoại và biến động dòng vốn toàn cầu.",
+    "Tín dụng ngân hàng gánh vác tới 53% nhu cầu vốn đầu tư trung - dài hạn năm 2027F, trong đó 42% tài trợ vượt từ vốn ngắn hạn."
+   ],
+   "kho_khan": [
+    "Rủi ro Fed tăng lãi suất hoặc duy trì mức cao lâu hơn kỳ vọng, giữ DXY cao gây sức ép lên tỷ giá USD/VND.",
+    "Dòng tiền đầu tư công lan tỏa chậm, khu vực DNNVV bị lấn át vốn dẫn tới áp lực thanh khoản kéo dài.",
+    "Bộ đệm dự trữ ngoại hối mỏng làm hạn chế dư địa nới lỏng chính sách tiền tệ của NHNN trong nửa đầu 2027."
+   ],
+   "tac_dong": [
+    "Chính sách hỗ trợ tài khóa ban hành từ tháng 11/2026: giảm 30% thuế TNCN/TNDN cho hộ kinh doanh và DNNVV (doanh thu ≤10 tỷ đồng/năm), giữ ổn định giá điện.",
+    "Lãi suất tiền gửi 12 tháng dự kiến ở mức 5,5–7,0% vào cuối năm 2027 (giảm từ mức 6,0–7,5% năm 2026F).",
+    "Tỷ giá USD/VND dự báo đạt 26.700 vào cuối năm 2027 (+2,3% YoY).",
+    "Áp lực đáo hạn 4 tỷ USD hoán đổi ngoại tệ vào tháng 5 và tháng 6/2027 đòi hỏi NHNN hỗ trợ thanh khoản linh hoạt qua OMO."
+   ],
+   "trien_vong": [
+    "GDP 2027 dự báo đạt kịch bản cơ sở 9,5%, kịch bản tích cực đạt 10,6% nếu giải ngân vốn thuận lợi.",
+    "Kỳ vọng thanh khoản và dòng vốn ngoại phục hồi rõ nét trong nửa cuối 2027 khi các NHTW lớn dừng chu kỳ thắt chặt.",
+    "Lộ trình giải ngân từ các quỹ ETF thụ động mô phỏng chỉ số FTSE và mục tiêu nâng hạng tín nhiệm đầu tư (IG) năm 2030 hỗ trợ TTCK."
+   ],
+   "du_an": [
+    "IDC bổ sung 910 ha diện tích từ 4 KCN mới từ 2H27, gấp 2,8 lần diện tích hiện hữu cuối 2026.",
+    "PVN dự kiến đầu tư 14,2 tỷ USD vào hoạt động thượng nguồn giai đoạn 2026–2030 (CAGR ~21%), tạo việc làm dài hạn cho PVS.",
+    "MWG chuẩn bị tài trợ giai đoạn mở rộng tiếp theo cho chuỗi EraBlue và An Khang nhờ dòng tiền tự do dồi dào."
+   ],
+   "tin_moi": [
+    "Gói hỗ trợ giảm 30% thuế TNCN/TNDN cho DNNVV và hộ kinh doanh có hiệu lực từ tháng 11/2026 áp dụng cho 2026–2027.",
+    "Đáo hạn 4 tỷ USD các hợp đồng hoán đổi ngoại tệ của NHNN diễn ra trong tháng 5–6/2027."
+   ],
+   "pages": 164,
+   "from": "pdf",
+   "chars": 24196,
+   "ai": true
   }
  },
- "updated": "14:56 30/12/2026"
+ "updated": "19:01 30/12/2026"
 }
