@@ -56574,66 +56574,70 @@
   "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf": {
    "url": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
    "doc": "https://www.vbse.vn/wp-content/uploads/2026/12/PVS_2912_VBSE.pdf",
-   "done": "2026-12-31 14:59",
+   "done": "2026-12-31 19:20",
    "v": 3,
-   "ket_luan": "LUẬN ĐIỂM ĐẦU TƯ Giá mục tiêu được xác định ở mức 33.000 đồng/cổ phiếu, dựa trên phương pháp định giá kết hợp: 60% theo P/E 2027F ở mức 10,5 lần và 40% theo P/B dựa trên ROE.",
+   "ket_luan": "VBSE khuyến nghị MUA PVS với giá mục tiêu 33.000 đồng/cp nhờ nguồn việc dồi dào từ Lô B, lợi nhuận cốt lõi phục hồi mạnh và lượng tiền mặt ròng vượt thị giá.",
    "y_chinh": [
-    "(1) Backlog tạo nền tảng cho khối lượng công việc năm 2027 Các gói thầu Lô B, trị giá khoảng 1,05 tỷ USD, cùng dự án Sư Tử Trắng 2B, ước tính trên 10.000 tỷ đồng, dự kiến bước vào giai đoạn triển khai cao điểm.",
-    "CẬP NHẬT KẾT QUẢ KINH DOANH 9T2026 Doanh thu thuần 9T2026 đạt 27.852 tỷ đồng, tăng 21% so với cùng kỳ.",
-    "Mức giá mục tiêu cao hơn 37,5% so với thị giá và 36,9% so với giá khuyến nghị mua.",
-    "RỦI RO ĐỐI VỚI KHUYẾN NGHỊ Biên lợi nhuận cơ khí và tiến độ nghiệm thu: Mỗi 1 điểm phần trăm thay đổi trong biên gộp năm 2027 tương ứng với khoảng 3.000 đồng/cổ phiếu giá trị."
+    "Backlog năm 2027 vượt 20.000 tỷ đồng cùng doanh thu dịch vụ thường xuyên đảm bảo khoảng 83% kế hoạch doanh thu năm 2027.",
+    "Lợi nhuận cốt lõi phục hồi rõ rệt, dự phóng đạt 1.195 tỷ đồng năm 2027, chiếm 46% LNTT.",
+    "Lãi liên doanh kho nổi dự kiến chạm đáy năm 2026 và phục hồi lên 800 tỷ đồng năm 2027 nhờ FSO mới.",
+    "Tài chính rất an toàn với 17.461 tỷ đồng tiền và tiền gửi, nợ vay chỉ 1.777 tỷ đồng, tiền ròng đạt 25.560 đồng/cp."
    ],
    "dinh_gia": {
     "khuyen_nghi": "Mua",
     "gia_muc_tieu": 33000,
-    "gia_hien_tai": 28000.0,
-    "upside": 17.9,
-    "phuong_phap": "P/E, P/B",
+    "gia_hien_tai": 24100,
+    "upside": 36.9,
+    "phuong_phap": "60% P/E 2027F (10,5 lần) + 40% P/B dựa trên ROE",
     "nhan_xet": [
-     "LUẬN ĐIỂM ĐẦU TƯ Giá mục tiêu được xác định ở mức 33.000 đồng/cổ phiếu, dựa trên phương pháp định giá kết hợp: 60% theo P/E 2027F ở mức 10,5 lần và 40% theo P/B dựa trên ROE.",
-     "Định giá: giá mục tiêu 33.000 đồng/cp, kết hợp P/E 2027F và P/B theo ROE"
+     "Giá mục tiêu 33.000 đồng/cp mang lại mức sinh lời kỳ vọng 36,9% so với giá khuyến nghị mua 24.100 đồng/cp.",
+     "P/E mục tiêu 10,5 lần đã phản ánh các rủi ro, thấp hơn mức lịch sử khoảng 12 lần.",
+     "Thị giá 24.000 đồng/cp hàm ý LNST mẹ 2027 chỉ 1.110 tỷ đồng, chưa phản ánh kịch bản tăng trưởng."
     ]
    },
    "xu_huong": "Tích cực",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Với doanh thu 17.332 tỷ đồng, mỗi 1 điểm phần trăm thay đổi của biên lợi nhuận tương ứng khoảng 173 tỷ đồng lãi gộp, tương đương 10% LNTT 9 tháng.",
-    "CẬP NHẬT KẾT QUẢ KINH DOANH 9T2026 Doanh thu thuần 9T2026 đạt 27.852 tỷ đồng, tăng 21% so với cùng kỳ.",
-    "RỦI RO ĐỐI VỚI KHUYẾN NGHỊ Biên lợi nhuận cơ khí và tiến độ nghiệm thu: Mỗi 1 điểm phần trăm thay đổi trong biên gộp năm 2027 tương ứng với khoảng 3.000 đồng/cổ phiếu giá trị."
+    "9T2026: Doanh thu 27.852 tỷ đồng (+21% svck), LNST mẹ 1.262 tỷ đồng (+24,8% svck, gồm 462 tỷ bồi thường Formosa).",
+    "Dự phóng 2026F: Doanh thu thuần đạt 36.500 tỷ đồng, LNST công ty mẹ đạt 1.657 tỷ đồng.",
+    "Dự phóng 2027F: Doanh thu đạt 41.000 tỷ đồng (+12,3% svck), LNST công ty mẹ đạt 2.000 tỷ đồng (+20,7% svck).",
+    "Dự phóng 2028F: Doanh thu đi ngang ở mức 40.500 tỷ đồng, LNST công ty mẹ đạt 1.981 tỷ đồng."
    ],
    "hien_tai": [
-    "Tình trạng này đã phần nào thể hiện trong 9T2026, khi nợ vay tăng 810 tỷ đồng.",
-    "(4) Rủi ro tài chính ở mức thấp PVS có 17.461 tỷ đồng tiền và tiền gửi, trong khi nợ vay ở mức 1.777 tỷ đồng."
+    "Sở hữu lượng tiền và tiền gửi dồi dào đạt 17.461 tỷ đồng (gồm ~240 triệu USD ngoại tệ), nợ vay 1.777 tỷ đồng.",
+    "Phải thu ngắn hạn 9T2026 tăng 52% lên 11.280 tỷ đồng, kéo dài số ngày phải thu lên 111 ngày.",
+    "Giữ vị thế nhà thầu cơ khí M&C ngoài khơi lớn nhất Việt Nam, độc quyền vận hành kho nổi FSO/FPSO nội địa."
    ],
    "kho_khan": [
-    "Do đó, trong kịch bản thận trọng, rủi ro giá giảm sâu dưới 23.000 đồng chủ yếu đến từ khả năng lợi nhuận năm 2027 thấp hơn dự kiến, thay vì áp lực tài chính.",
-    "Rủi ro thực thi gói Qatar giá cố định Trung bình Trung bình Biên ròng chỉ ~1,5%: vượt chi phí 2% có thể làm gói lỗ Tiến độ mua sắm; điều khoản ứng trước",
-    "Rủi ro chính là giá thuê tàu có thể biến động theo chu kỳ khoan."
+    "Hiệu quả sử dụng vốn còn thấp khi ROE dự phóng chỉ duy trì ở mức 10-12% do nắm giữ lượng tiền mặt lớn.",
+    "Biên lợi nhuận mảng M&C biến động mạnh theo tiến độ nghiệm thu và chi phí; rủi ro đội chi phí dự án quốc tế.",
+    "Kế hoạch đầu tư lớn 32.000 tỷ đồng giai đoạn 2026-2030 có thể tạo áp lực phát hành thêm cổ phiếu."
    ],
    "tac_dong": [
-    "Ngược lại, lãi tài chính thuần giảm 165 tỷ đồng do lãi tỷ giá thu hẹp; lãi từ liên doanh giảm 54%, trong khi thuế suất hiệu dụng tăng lên 30,6%.",
-    "Doanh thu thuần tăng gần 1,7 lần trong giai đoạn 2023–2025, nhờ các hợp đồng EPC quy mô lớn và hợp đồng xuất khẩu điện gió.",
-    "USD/VND ảnh hưởng ~240 triệu USD ngoại tệ Thuyết minh thuế; tỷ giá"
+    "Giá dầu Brent duy trì mức cao (dự báo 75-90 USD/thùng năm 2027) đảm bảo tiến độ triển khai các mỏ dầu khí.",
+    "Chu kỳ đầu tư E&P của PVN tăng tốc đạt 14,23 tỷ USD giai đoạn 2026-2030 thúc đẩy nhu cầu dịch vụ kỹ thuật.",
+    "Thuế suất hiệu dụng và biến động lãi tỷ giá, lãi liên doanh gây ảnh hưởng đến lợi nhuận ròng ngắn hạn."
    ],
    "trien_vong": [
-    "(1) Backlog tạo nền tảng cho khối lượng công việc năm 2027 Các gói thầu Lô B, trị giá khoảng 1,05 tỷ USD, cùng dự án Sư Tử Trắng 2B, ước tính trên 10.000 tỷ đồng, dự kiến bước vào giai đoạn triển khai cao điểm.",
-    "Theo dự phóng, lãi từ liên doanh có thể phục hồi lên 800 tỷ đồng năm 2027, từ mức đáy 615 tỷ đồng năm 2026.",
-    "Ban lãnh đạo ước tính backlog riêng cho năm 2027 vượt 20.000 tỷ đồng."
+    "Khối lượng công việc thượng nguồn trong nước dự kiến đạt đỉnh vào năm 2027 với 7 mỏ mới khai thác.",
+    "Chất lượng lợi nhuận cải thiện rõ nét khi đóng góp từ mảng cốt lõi tăng lên và giảm phụ thuộc khoản bất thường.",
+    "Lợi nhuận năm 2028 có thể đi ngang nếu thiếu dự án lớn gối đầu sau khi hoàn thành Lô B."
    ],
    "du_an": [
-    "Baltica 2 – 6 trạm biến áp Dự án tại Ba Lan ~300 triệu USD Hạ thủy, bàn giao 4 trạm ngày 12/09/2026 Hoàn tất 2026; hồ sơ năng lực cho thầu mới",
-    "Việc PTSC ký mua thiết bị ROV mới và sáp nhập PTSC G&S vào công ty mẹ từ đầu năm 2025 cho thấy định hướng mở rộng dịch vụ dưới nước trong cả lĩnh vực dầu khí và điện gió.",
-    "Vì vậy, báo cáo không lấy kế hoạch doanh nghiệp làm cơ sở chính cho dự phóng, mà dựa trên tiến độ triển khai dự án và biên lợi nhuận thực tế."
+    "Đại dự án Lô B - Ô Môn (PVS trúng thầu ~1,05 tỷ USD) dự kiến đón dòng khí đầu tiên vào tháng 8/2027.",
+    "Dự án Sư Tử Trắng 2B (trên 10.000 tỷ đồng) dự kiến đón dòng khí đầu tiên cuối năm 2027.",
+    "FSO Lạc Đà Vàng vận hành từ 9/2026; FSO Lô B (600 triệu USD) vận hành từ quý 4/2027.",
+    "Trúng thầu gói EPCI-1 Maydan Mahzam (QatarEnergy) ký tháng 10/2026 và hợp tác phát triển điện gió xuất khẩu sang Singapore."
    ],
    "tin_moi": [
-    "Nhu cầu vốn và cổ tức: Kế hoạch đầu tư khoảng 32.000 tỷ đồng trong giai đoạn 2026– 2030 có thể đi kèm phương án phát hành thêm cổ phiếu.",
-    "KHÁC BIỆT SO VỚI ĐỒNG THUẬN Trung vị giá mục tiêu đã điều chỉnh cổ tức của bảy công ty chứng khoán có báo cáo phát hành trong giai đoạn tháng 8–11/2026 là 37.500 đồng/cổ phiếu."
+    "Tháng 10/2026, ký hợp đồng gói thầu quốc tế EPCI-1 Maydan Mahzam với QatarEnergy.",
+    "Cầu cảng số 2 tại PTSC Thanh Hóa đã chính thức đưa vào hoạt động từ tháng 5/2026.",
+    "Ghi nhận 462 tỷ đồng lợi nhuận trước thuế từ khoản bồi thường hủy hợp đồng chân đế Formosa trong 9T2026."
    ],
-   "diem_xu_huong": -3,
    "pages": 16,
    "from": "pdf",
    "chars": 55690,
-   "ai": false
+   "ai": true
   },
   "https://masvn.com/api/attachment/file/1798617816085-Mirae_Asset_Securities_Strategy_Report_VN.pdf": {
    "url": "https://masvn.com/api/attachment/file/1798617816085-Mirae_Asset_Securities_Strategy_Report_VN.pdf",
@@ -56808,7 +56812,7 @@
   "https://dms2stj3pztto.cloudfront.net/analysis/document/thep-chuyen-sau-trung-lap-giam-ap-luc/thep-chuyen-sau-trung-lap-giam-ap-luc.pdf": {
    "url": "https://dms2stj3pztto.cloudfront.net/analysis/document/thep-chuyen-sau-trung-lap-giam-ap-luc/thep-chuyen-sau-trung-lap-giam-ap-luc.pdf",
    "doc": "https://dms2stj3pztto.cloudfront.net/analysis/document/thep-chuyen-sau-trung-lap-giam-ap-luc/thep-chuyen-sau-trung-lap-giam-ap-luc.pdf",
-   "done": "2026-12-31 14:59",
+   "done": "2026-12-31 19:21",
    "v": 3,
    "ket_luan": "Như vậy, nhu cầu toàn cầu sẽphục hồi trong 2027F sau khi đi ngang trong 2026F (-0.1% n/n) (hình 1).",
    "y_chinh": [
@@ -56818,7 +56822,7 @@
     "20-30 ngàn căn/quý trong 2027F, trong khi chúng tôi cho rằng nhu cầu xây dựng dân dụng còn chịu nhiều áp lực từmôi trường lãi suất cao trong 2026"
    ],
    "dinh_gia": {
-    "khuyen_nghi": null,
+    "khuyen_nghi": "Trung lập",
     "gia_muc_tieu": null,
     "gia_hien_tai": null,
     "upside": null,
@@ -56865,127 +56869,137 @@
   "https://dms2stj3pztto.cloudfront.net/analysis/document/dau-khi-chuyen-sau-tang-ty-trong-tiem-nang-nam-o-nganh-khi-va-thuong-nguon/dau-khi-chuyen-sau-tang-ty-trong-tiem-nang-nam-o-nganh-khi-va-thuong-nguon.pdf": {
    "url": "https://dms2stj3pztto.cloudfront.net/analysis/document/dau-khi-chuyen-sau-tang-ty-trong-tiem-nang-nam-o-nganh-khi-va-thuong-nguon/dau-khi-chuyen-sau-tang-ty-trong-tiem-nang-nam-o-nganh-khi-va-thuong-nguon.pdf",
    "doc": "https://dms2stj3pztto.cloudfront.net/analysis/document/dau-khi-chuyen-sau-tang-ty-trong-tiem-nang-nam-o-nganh-khi-va-thuong-nguon/dau-khi-chuyen-sau-tang-ty-trong-tiem-nang-nam-o-nganh-khi-va-thuong-nguon.pdf",
-   "done": "2026-12-31 14:59",
+   "done": "2026-12-31 19:21",
    "v": 3,
-   "ket_luan": "Nhu cầu: tiêu thụkhí dựphóng tăng 53% n/n, trong đó các nhà máy điện tăng khoảng 74% n/n nhờtác động của El Nino.",
+   "ket_luan": "KIS khuyến nghị TĂNG TỶ TRỌNG ngành Dầu khí năm 2027 nhờ triển vọng tích cực ở mảng Khí và Thượng nguồn (E&P), trong khi giữ quan điểm trung lập với Lọc dầu và Phân phối xăng dầu.",
    "y_chinh": [
-    "TRIỂN VỌNG NGÀNH DẦU KHÍ 2027 TIỀM NĂNG Ở NGÀNH KHÍ VÀ THƯỢNG NGUỒN",
-    "Nguồn cung: LNG dẫn dắt tăng trưởng, dựphóng đạt 3-5 tỷm3 (gấp 2.5-4 lần 2026) khi kho LNG Cái Mép vận hành từ1Q27; khí nội địa tăng dưới 10% n/n.",
-    "LNST của BSR dựphóng giảm 75% n/n từmức nền rất cao của 2026F.",
-    "neo cao ởmốc 90-110 USD trong phần lớn thời gian còn lại của năm 2026, chỉriêng giai đoạn T6-T7 giá dầu vềlại mốc 70 USD/thùng nhờdòng chảy nối lại tạm thời do đình chiến"
+    "Giá dầu Brent dự phóng tiếp tục hạ nhiệt về mức bình quân 78 USD/thùng năm 2027F (so với 92 USD/thùng năm 2026).",
+    "Thượng nguồn sôi động với 34-44 dự án ĐNÁ thi công/ramp-up trong 2027-2028F; 2027 có thể là đỉnh doanh thu EPC tại Việt Nam.",
+    "Tiêu thụ khí dự phóng tăng 53% n/n, dẫn dắt bởi điện khí tăng 74% n/n nhờ El Nino và kho LNG Cái Mép vận hành.",
+    "Khuyến nghị MUA GAS (giá mục tiêu 86.400 đồng) và PVS (52.600 đồng); NẮM GIỮ CNG, PVD, PLX và BSR."
    ],
    "dinh_gia": {
-    "khuyen_nghi": null,
+    "khuyen_nghi": "Tăng tỷ trọng",
     "gia_muc_tieu": null,
     "gia_hien_tai": 29000.0,
     "upside": null,
     "phuong_phap": null,
     "nhan_xet": [
-     "Tổng thể, chúng tôi khuyến nghịTĂNG TỶ TRỌNG đối với ngành Dầu khí.",
-     "Vềcổphiếu, chúng tôi khuyến nghịMUA đối với GAS và PVS;"
+     "Khuyến nghị MUA đối với GAS (giá mục tiêu 86.400 đồng/cp) và PVS (giá mục tiêu 52.600 đồng/cp).",
+     "Khuyến nghị NẮM GIỮ đối với CNG (19.500 đồng/cp), PVD (12.100 đồng/cp), PLX (29.300 đồng/cp) và BSR (13.500 đồng/cp)."
     ]
    },
-   "xu_huong": "Trung tính",
-   "cach": "tự động (luật)",
+   "xu_huong": "Tích cực",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Sản lượng: dựphóng toàn ngành tăng khoảng 5% n/n;",
-    "LNST của BSR dựphóng giảm 75% n/n từmức nền rất cao của 2026F.",
-    "Sản lượng khí tiêu thụ2027 dựphóng tăng 53% n/n, dẫn dắt bởi nhu cầu phát điện cao:"
+    "GAS: LNST 2027F dự phóng đạt 22.582 tỷ đồng, tăng 16% n/n.",
+    "PVS: LNST 2027F dự phóng đạt 2.544 tỷ đồng, giảm nhẹ 3% n/n.",
+    "PVD: LNST 2027F dự phóng đạt 1.208 tỷ đồng, tăng trưởng 49% n/n.",
+    "BSR: LNST 2027F dự phóng đạt 6.297 tỷ đồng, giảm 75% n/n từ mức nền cao kỷ lục năm 2026."
    ],
    "hien_tai": [
-    "Sản lượng ngoài Iran trởlại mức trước xung đột vào cuối quý II/2027; tồn kho toàn cầu tăng khoảng 3,4 triệu thùng/ngày trong",
-    "Biên lợi nhuận: yếu tốđan xen giữa nghịđịnh xăng dầu mới (kỳvọng ban hành trong 1H27) và rủi ro tồn kho khi giá dầu giảm."
+    "Thị trường dầu trở lại trạng thái dư cung cuối năm 2026; kho SPR của Mỹ giảm sâu nhất kể từ 1982.",
+    "Nguồn cung dầu Vùng Vịnh lách phong tỏa qua eo Hormuz đã hồi phục về mức 80% trước xung đột.",
+    "Nguồn cung giàn khoan Jackup toàn cầu dịch chuyển khỏi Trung Đông và Mexico sang Đông Nam Á."
    ],
    "kho_khan": [
-    "Rủi ro chính đối với dựphóng: thoảthuận hoà bình có thểkhiến giá dầu điều chỉnh nhanh khi thịtrường đánh giá lại phụphí rủi ro chiến tranh.",
-    "(2) việc chuyển hướng dẫn đến đường đi dài hơn và chi phí vận tải cao hơn và (3) thịtrường yêu cầu phụphí rủi ro chiến tranh do rủi ro với hàng hoá và cơ sởvật chất tại khu vực.",
-    "vessels) vượt eo biển Hormuz thông qua hải phận Oman và dỡhàng ship-to-ship lên tàu VLCC đậu sẵn ởvùng an toàn bên ngoài (đường màu đỏ) giúp phân tán rủi ro bịtấn"
+    "Thoả thuận hoà bình Trung Đông có thể kích hoạt giá dầu giảm nhanh khi thị trường định giá lại phụ phí chiến tranh.",
+    "Biên lọc dầu bình thường hóa khi nguồn cung cải thiện khiến lợi nhuận nhóm lọc dầu sụt giảm mạnh.",
+    "Rủi ro El Nino kết thúc sớm làm giảm nhu cầu điện khí, cùng rủi ro giá LNG nhập khẩu duy trì mức cao."
    ],
    "tac_dong": [
-    "Nhu cầu: tiêu thụkhí dựphóng tăng 53% n/n, trong đó các nhà máy điện tăng khoảng 74% n/n nhờtác động của El Nino.",
-    "Phân tích ngành | Khí thiên nhiên và LNG Triển vọng nhu cầu khí: tăng trưởng mạnh nhờ tác động của hiện tượng El Nino",
-    "PLX và OIL tăng 7-10% n/n nhờtiếp tục chiếm thêm thịphần."
+    "Giá dầu Brent dự báo giảm về 78 USD/thùng năm 2027 kéo giảm phụ phí rủi ro chiến tranh và chi phí vận tải.",
+    "Tác động mạnh từ hiện tượng El Nino thúc đẩy nhu cầu huy động các nhà máy nhiệt điện khí tăng 74% n/n.",
+    "Nghị định xăng dầu mới kỳ vọng ban hành trong 1H27 tạo tác động đan xen với rủi ro tồn kho khi giá dầu giảm."
    ],
    "trien_vong": [
-    "TRIỂN VỌNG NGÀNH DẦU KHÍ 2027 TIỀM NĂNG Ở NGÀNH KHÍ VÀ THƯỢNG NGUỒN",
-    "Phân tích ngành | Giá dầu Kỳ vọng 2027: giá dầu tiếp tục hạ nhiệt",
-    "Tổng hợp dự phóng của một số tổ chức lớn về giá dầu 2027"
+    "LNG dẫn dắt tăng trưởng ngành khí, dự phóng đạt 3-5 tỷ m3 (gấp 2,5-4 lần năm 2026) khi kho Cái Mép vận hành.",
+    "Năm 2027 có thể là đỉnh doanh thu EPC dầu khí Việt Nam khi 4 dự án cùng đón first oil/gas trong 2H27.",
+    "Sản lượng tiêu thụ xăng dầu toàn ngành dự phóng tăng 5% n/n, PLX và OIL tăng 7-10% nhờ gia tăng thị phần."
    ],
    "du_an": [
-    "khi LNG Cái Mép (LNG Hải Linh) công suất thiết kế3 triệu tấn/năm dựkiến đi vào hoạt động chính thức từ1Q27.",
-    "Nguồn cung: LNG dẫn dắt tăng trưởng, dựphóng đạt 3-5 tỷm3 (gấp 2.5-4 lần 2026) khi kho LNG Cái Mép vận hành từ1Q27; khí nội địa tăng dưới 10% n/n.",
-    "Các dự án dầu khí ở Đông Nam Á triển khai dày đặc trong 2027-28, dự kiến tiếp tục mang lại khối lượng công việc lớn cho các nhà thầu trong khu vực, bao gồm PVD (cung cấp giàn khoan jackup) và PVS (EPC dầu khí, chủ yếu ở Việt Nam)"
+    "Kho LNG Cái Mép công suất 3 triệu tấn/năm dự kiến vận hành từ 1Q27, nâng khả năng cấp LNG lên 21,5 triệu m3/ngày.",
+    "4 dự án thượng nguồn đón first oil/gas trong 2H27: Lô B – Ô Môn, Đại Hùng Nam, Kình Ngư Vàng, Khánh Mỹ – Đầm Dơi.",
+    "Sư Tử Trắng 2B dự kiến first gas chính thức tháng 6/2028; Cá Voi Xanh có thể đạt FID giai đoạn 2027-2028."
    ],
-   "tin_moi": [],
-   "diem_xu_huong": -10,
+   "tin_moi": [
+    "Petronas thay thế ExxonMobil trở thành chủ đầu tư dự án Cá Voi Xanh.",
+    "Từ tháng 3 đến tháng 11/2026, Mỹ đã xả 145 triệu thùng dầu SPR và tồn kho OECD bị rút ròng 278 triệu thùng."
+   ],
    "pages": 32,
    "from": "pdf",
    "chars": 18771,
-   "ai": false
+   "ai": true
   },
   "https://dms2stj3pztto.cloudfront.net/analysis/document/khu-cong-nghiep-chuyen-sau-trung-lap-nguon-cung-lon-hay-ken-chon/kcn-chuyen-sau-trung-lap-nguon-cung-lon-hay-ken-chon.pdf": {
    "url": "https://dms2stj3pztto.cloudfront.net/analysis/document/khu-cong-nghiep-chuyen-sau-trung-lap-nguon-cung-lon-hay-ken-chon/kcn-chuyen-sau-trung-lap-nguon-cung-lon-hay-ken-chon.pdf",
    "doc": "https://dms2stj3pztto.cloudfront.net/analysis/document/khu-cong-nghiep-chuyen-sau-trung-lap-nguon-cung-lon-hay-ken-chon/kcn-chuyen-sau-trung-lap-nguon-cung-lon-hay-ken-chon.pdf",
-   "done": "2026-12-31 14:59",
+   "done": "2026-12-31 19:20",
    "v": 3,
-   "ket_luan": "Các chủđầu tư niêm yết: Tổng doanh thu tăng lên khoảng 14.8 nghìn tỷđồng trong Q3/2026 (+19% q/q, +17% n/n), nhưng doanh thu 9T/2026 vẫn đi",
+   "ket_luan": "KIS duy trì đánh giá TRUNG LẬP với ngành KCN năm 2027F do nguồn cung phê duyệt mới tăng vọt vượt nhu cầu hấp thụ. Tăng trưởng sẽ dựa vào diện tích cho thuê thay vì giá thuê, đòi hỏi sự chọn lọc kỹ lưỡng.",
    "y_chinh": [
-    "Đểđược tái định giá, ngành nhiều khảnăng cần mức thuếMỹcuối cùng từ20% trởxuống và chênh lệch thuếthu hẹp so với các nước xuất khẩu khác,",
-    "Tiền đặt cọc của khách hàng giảm 21% q/q xuống khoảng 0.94 nghìn tỷđồng, do các cam kết trước đó đã chuyển thành doanh thu nhưng",
-    "Nguồn cung đang vượt nhu cầu: Diện tích KCN được phê duyệt đạt đỉnh khoảng 24,000 ha trong năm 2025, hơn gấp đôi năm 2024, trước khi giảm còn",
-    "AI và giải ngân FDI cao nhất 5 năm, dù thuếMỹđối với hàng hóa thuộc diện áp thuếchưa ngã ngũ (kịch bản cơ sở20%, so với 12.5% hiện nay)."
+    "FDI đăng ký 11T/2026 tăng 72% n/n đạt 58.1 tỷ USD, nhưng tập trung vào bán dẫn, AI và trung tâm dữ liệu vốn ít thâm dụng đất hơn.",
+    "Nguồn cung phê duyệt đạt đỉnh ~24,000 ha năm 2025 và ~18,000 ha năm 2026, nguồn cung tương lai tương đương 62% diện tích hiện hữu ở miền Bắc và 43% ở miền Nam.",
+    "Doanh thu các DN KCN niêm yết Q3/2026 đạt 14.8 nghìn tỷ đồng (+17% n/n) nhờ bàn giao đất, nhưng tiền đặt cọc giảm 21% q/q xuống 0.94 nghìn tỷ đồng.",
+    "Giá thuê đất KCN 2027-2028F dự báo chỉ tăng nhẹ 0.5%/năm tại miền Bắc và 1-1.5%/năm tại miền Nam do áp lực cạnh tranh gay gắt."
    ],
    "dinh_gia": {
-    "khuyen_nghi": null,
+    "khuyen_nghi": "Trung lập",
     "gia_muc_tieu": null,
     "gia_hien_tai": null,
     "upside": null,
     "phuong_phap": "P/E, P/B",
     "nhan_xet": [
-     "Cổphiếu KCN giao dịch ởmức P/B trung vị1.2 lần so với trung bình 2020–26 là 2.2 lần, nhưng"
+     "Ngành KCN đang giao dịch ở mức P/B trung vị 1.2 lần, thấp hơn nhiều so với mức trung bình 2.2 lần giai đoạn 2020-2026.",
+     "Định giá thấp chưa đủ lý do để mua; ngành cần thuế Mỹ ≤20%, chi phí vốn hạ và bằng chứng nguồn cung mới được hấp thụ để tái định giá."
     ]
    },
    "xu_huong": "Trung tính",
-   "cach": "tự động (luật)",
+   "cach": "AI (gemini: gemini-3.8-flash)",
    "loi_nhuan": [
-    "Tiền đặt cọc của khách hàng giảm 21% q/q xuống khoảng 0.94 nghìn tỷđồng, do các cam kết trước đó đã chuyển thành doanh thu nhưng",
-    "Tổng doanh thu của các chủđầu tư KCN niêm yết tăng lên khoảng 14.8 nghìn tỷđồng trong Q3/2026 (+19% q/q, +17%",
-    "Giá trịhợp đồng chưa ghi nhận (backlog) đã tăng 14% kểtừđầu năm 2026, hỗtrợlợi nhuận tương lai."
+    "Doanh thu 9T/2026 của các chủ đầu tư niêm yết đi ngang svck, dù Q3/2026 phục hồi đạt 14.8 nghìn tỷ đồng (+19% q/q, +17% n/n).",
+    "Dự phóng LNST năm 2027F: IDC đạt 2,408 tỷ đồng (+32% n/n), PHR đạt 2,136 tỷ đồng (+17% n/n), SZC đạt 51 tỷ đồng (-24% n/n)."
    ],
    "hien_tai": [
-    "Các chủđầu tư niêm yết: Tổng doanh thu tăng lên khoảng 14.8 nghìn tỷđồng trong Q3/2026 (+19% q/q, +17% n/n), nhưng doanh thu 9T/2026 vẫn đi",
-    "Diện tích phê duyệt lũy kếtương đương 62% diện tích đang hoạt động tại miền Bắc, 75% tại miền Trung và 43% tại"
+    "Giải ngân FDI tại Việt Nam chỉ tăng 13% trong năm 2026 do các siêu dự án cần thời gian xây dựng.",
+    "Tiền khách hàng đặt cọc ngắn hạn sụt giảm 21% q/q còn 0.94 nghìn tỷ đồng, tiền cọc mới chưa bù đắp phần đã ghi nhận doanh thu.",
+    "Giá trị hợp đồng chưa ghi nhận (backlog) toàn ngành tăng 14% kể từ đầu năm 2026 hỗ trợ ghi nhận lợi nhuận tương lai."
    ],
    "kho_khan": [
-    "Hoạt động cho thuê hiện cạnh tranh vềvịtrí, chất lượng và giá.",
-    "Nhìn lại 2026 – FDI phục hồi, cho thuê đất vẫn chậm",
-    "Miền Nam: nhu cầu chậm, nhưng nguồn cung mới vừa phải giữtỷlệlấp đầy ổn định."
+    "Nguồn cung KCN và nhà xưởng xây sẵn tăng nhanh hơn nhu cầu hấp thụ, cạnh tranh gay gắt về vị trí, chất lượng và giá thuê.",
+    "Bất định chính sách thuế quan từ Mỹ với kịch bản xấu nhất lên tới 35% nếu thỏa thuận thương mại đổ vỡ (hạn Điều 301 là tháng 3/2027).",
+    "Rủi ro lớn đối với các chủ đầu tư sử dụng đòn bẩy tài chính cao và có quỹ đất lớn chưa giải phóng mặt bằng."
    ],
    "tac_dong": [
-    "Nhu cầu hàng điện tử nhờ AI và việc miễn thuế cho nhiều sản phẩm điện tử hỗ trợ xuất khẩu.",
-    "Xuất khẩu tiếp tục được hỗtrợbởi nhu cầu điện tửnhờ",
-    "Đểđược tái định giá, ngành nhiều khảnăng cần mức thuếMỹcuối cùng từ20% trởxuống và chênh lệch thuếthu hẹp so với các nước xuất khẩu khác,"
+    "Kịch bản cơ sở thuế nhập khẩu của Mỹ áp lên hàng hóa Việt Nam chịu thuế là 20% (so với 12.5% hiện hành).",
+    "Nhu cầu điện tử nhờ làn sóng AI và miễn thuế lao động cưỡng bức (chiếm 41% kim ngạch sang Mỹ) tiếp tục hỗ trợ xuất khẩu.",
+    "Làn sóng nguồn cung mới dồi dào từ các KCN được phê duyệt giai đoạn 2024-2026 hạn chế đà tăng giá thuê."
    ],
    "trien_vong": [
-    "chúng tôi kỳ vọng mức thuế cuối cùng đối với Việt Nam là 20%, bằng mức đã thỏa thuận theo IEEPA",
-    "Triển vọng KCN 2027F Nguồn cung dồi dào – Cần chọn lọc",
-    "Do xuất khẩu hàng điện tử phụ thuộc nhiều vào linh kiện nhập khẩu, chúng tôi kỳ vọng cán cân thương mại nhìn chung"
+    "Tăng trưởng năm 2027F chủ yếu đến từ diện tích cho thuê thực tế thay vì tăng giá thuê.",
+    "Cung cầu phân hóa mạnh: TP.HCM và Hà Nội khan hiếm quỹ đất; trong khi Thái Nguyên, Huế, Quảng Ninh đối mặt rủi ro dư cung.",
+    "Ưu tiên DN có tiền mặt ròng, đất sẵn sàng bàn giao tại Bắc Ninh, Hải Phòng, Thái Nguyên (VGC, KBC, PC1, TAL) và TP.HCM, Tây Ninh (IDC, SIP, KBC)."
    ],
    "du_an": [
-    "KCN được duyệt đã trừ KCN đi vào hoạt động trong 2024–2026; tổng diện tích KCN, thường 60–70% có thể cho thuê;",
-    "ngân tại Việt Nam chỉtăng 13%, do các siêu dựán cần thời gian xây dựng (Hình 2).",
-    "Các dựán sắp triển khai hứa hẹn nhưng tập trung ởít lĩnh vực: nhà máy chip và trung tâm dữliệu có thểcần ít đất"
+    "KCN, đô thị & dịch vụ Phú Bình (KBC) tại Thái Nguyên đang triển khai giải phóng mặt bằng và xây dựng.",
+    "Các dự án FDI lớn cam kết: Samsung OSAT Thái Nguyên (5.9 tỷ USD), LNG Quỳnh Lập (2.2 tỷ USD), TT dữ liệu AI Tân Phú (2.1 tỷ USD), Cảng Cần Giờ (4.9 tỷ USD)."
    ],
    "tin_moi": [
-    "Nguồn cung đang vượt nhu cầu: Diện tích KCN được phê duyệt đạt đỉnh khoảng 24,000 ha trong năm 2025, hơn gấp đôi năm 2024, trước khi giảm còn",
-    "Diện tích KCN được phê duyệt đạt đỉnh ~24,000 ha năm 2025, hơn gấp đôi 2024, rồi giảm còn khoảng 18,000 ha năm"
+    "Tuyên bố chung ngày 14/12/2026 xác định kịch bản thuế Mỹ cơ sở 20%, hạn ra phán quyết Điều 301 dự kiến vào tháng 3/2027."
    ],
-   "diem_xu_huong": -10,
    "pages": 26,
    "from": "pdf",
    "chars": 18467,
-   "ai": false
+   "ai": true
+  },
+  "https://www.ssi.com.vn/en/organization-customer/research-center/download/acv-vn-market-perform-tp-vnd-36000-runway-intact-but-long-thanh-trough-comes-first": {
+   "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/acv-vn-market-perform-tp-vnd-36000-runway-intact-but-long-thanh-trough-comes-first",
+   "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/acv-vn-market-perform-tp-vnd-36000-runway-intact-but-long-thanh-trough-comes-first",
+   "done": "2026-12-31 19:20",
+   "v": 3,
+   "error": "trang cần đăng nhập / chạy JavaScript",
+   "tries": 1
   }
  },
- "updated": "14:59 31/12/2026"
+ "updated": "19:26 31/12/2026"
 }
