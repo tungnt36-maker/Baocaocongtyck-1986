@@ -57393,10 +57393,10 @@
   "https://www.ssi.com.vn/en/organization-customer/research-center/download/acv-vn-market-perform-tp-vnd-36000-runway-intact-but-long-thanh-trough-comes-first": {
    "url": "https://www.ssi.com.vn/en/organization-customer/research-center/download/acv-vn-market-perform-tp-vnd-36000-runway-intact-but-long-thanh-trough-comes-first",
    "doc": "https://www.ssi.com.vn/en/organization-customer/research-center/download/acv-vn-market-perform-tp-vnd-36000-runway-intact-but-long-thanh-trough-comes-first",
-   "done": "2026-12-31 19:20",
+   "done": "2027-01-01 19:49",
    "v": 3,
    "error": "trang cần đăng nhập / chạy JavaScript",
-   "tries": 1
+   "tries": 2
   },
   "https://trading.vietcap.com.vn/iq/report-detail/vi/vn-index-giam-iem-thang-thu-ba-lien-tiep-trong-boi-canh-thanh-khoan-thap-va-lo-ngai-thue-quan-quay-tro-lai": {
    "url": "https://trading.vietcap.com.vn/iq/report-detail/vi/vn-index-giam-iem-thang-thu-ba-lien-tiep-trong-boi-canh-thanh-khoan-thap-va-lo-ngai-thue-quan-quay-tro-lai",
@@ -57407,5 +57407,5 @@
    "tries": 1
   }
  },
- "updated": "19:45 01/01/2027"
+ "updated": "19:49 01/01/2027"
 }
